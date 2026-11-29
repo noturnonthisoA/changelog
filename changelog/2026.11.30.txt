@@ -1,0 +1,10 @@
+# 2026.11.30
+## 通用功能 | General
+- 反突进: 修复失效问题 | AntiGapcloser: fixed not work issue
+## 英雄优化 | Champions
+- 剑姬: 调整格挡W预判 | Fiora: improve W BlockSpell Prediction
+- 亚索: 增加手动R后自动接双风选项, 优化新逻辑E目标判定, 增加敌人在E范围内仅他想逃跑才E选项 | Yasuo: Add Auto DoubleCast if Semi R Press Option, improve New Logic(E), Add if Target in E Range Use Only if Target Want Flee Option
+- 厄斐琉斯: 通碧Q闪增加仅敌人不在AA范围内使用选项, 修复通碧Q+闪会导致切枪错误问题, 增加单独控制切枪状态(根据走砍模式, 在W菜单里面) | Aphelios: Calibrum Q Flash Add Use Only Out of AA Range Option, fixed Q Flash will use W to switch other gun issue, Add standalone control Switch Gun Mode Option
+- 卢锡安: 增加屏蔽E按键, 优化E反突进范围判定, 优化R磁吸判定 | Lucian: Add Disable E Key, improve E AntiGapcloser Logic, improve R magnet
+## 活化剂优化 | Activator
+- 提亚马特/九头蛇/亵渎等: 修复AA后使用失效问题 | Tiamat/Hydra ect: fixed AfterAttack Usage not work issue
