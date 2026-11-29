@@ -1,0 +1,7 @@
+# 2026.11.25
+## 通用功能 | General
+- 目标选择: 优化目标锁定判定逻辑, 增加只能点锁定目标取消选择选项 | TargetSelector: improve Lock TS Logic, add Only Reset when Click Selected Target Option
+## 英雄优化 | Champions
+- 琪亚娜: 修复部分情况下会导致Q提早释放问题 | Qiyana: fixed some case will make Q cast early issue
+- 卡密尔: 优化W磁吸判定 | Camille: improve W Megent logic
+## 活化剂优化 | Activator

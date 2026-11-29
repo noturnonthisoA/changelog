@@ -1,0 +1,15 @@
+# 2026.11.29
+## 通用功能 | General
+## 英雄优化 | Champions
+- 阿萝拉: 增加E控制抵消逻辑' | Aurora: Add E AntiControl Logic
+- 刀妹: 优化Q藏E2逻辑 | Irelia: improve Q Hide E2 Logic
+- 诺手: 新增E拉敌人回塔下判定选项, 连招E增加仅敌人有逃跑意向, 增加敌人交闪自动跟闪选项 | Darius: improve Garb Target to turret Logic, Add Combo E Use Only if Target Wanna Flee Option, Add Auto Flash if Target Try Flash Avoid Q outer
+- 亚恒: 增加W仅敌人不在AA范围内使用选项, 增加R技能格挡选项, 增加新的连招R逻辑, 优化Q2释放判定 | Zaahen: Add W Use Only Outof AA Range option, Add R SpellBlock Option, Add new Combo R Logic, improve Q2 Cast Logic
+- 阿卡丽: 增加手动RE按键 | Akali: Add Semi RE Key
+- 格温: 增加屏蔽R按键, 增加连招R突进目标选项, 增加自动续R选项 | Gwen: Add Disbale R Key, Add Combo R On DashTarget Option, Add Auto R if Expire Option
+- 狮子狗: 优化清野技能释放逻辑 | Rengar: improve JungleClear SpellCast Logic
+- 狼母: 优化物品与技能的释放衔接, 增加R反突进选项 | Ambessa: improve Item&Spell Cast Smooth, Add Auto R AntiGapcloser Logic
+- 瞎子: 优化回旋踢终点判定位置 | LeeSin: Improve Insec EndPosition Judgement Logic
+## 活化剂优化 | Activator
+- 海克斯出装/天赋助手: 更换新的出装数据 | HexAram Augment&Item: Change new Item Suggest
+- 净化: 调整部分技能接口返回失败导致无效问题 | Cleanese: fixed Some Spell fallback error issue

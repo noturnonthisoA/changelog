@@ -1,0 +1,12 @@
+# 2026.11.23
+## 通用功能 | General
+- 格挡模块: 优化大虫子Q格挡时序 | SpellBlock:: improve Chogath Q evade timer
+- 目标选择: 优化目标锁定判定逻辑 | TargetSelector: improve Lock TS Logic
+## 英雄优化 | Champions
+- 剑姬: 修复物品释放失效问题 | Fiora: fixed Item not use issue
+- 卡密尔: 重写Q逻辑, 增加QW连招选项, 修复连招EW逻辑, 增加E控制抵消 | Camille: Rework Q Logic, Add Combo QW Option, fixed Combo EW Logic, Add E AntiControl Logic
+- 瞎子: 回旋踢新模式现在会预判敌人走位 | LeeSin: Insec New Mode now will Prediction Target Position
+- 梦魇: 修复R目标后E并未跟随目标释放问题 | Noctrune: fixed After R Cast wont be force on Main Target issue
+- 琪亚娜: 修复部分情况下会导致Q提早释放问题 | Qiyana: fixed some case will make Q cast early issue
+- 阿卡丽: 增加屏蔽E按键 | Akali: Add Disable E Key
+## 活化剂优化 | Activator

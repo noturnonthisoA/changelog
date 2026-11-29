@@ -1,0 +1,7 @@
+# 2026.11.28
+## 通用功能 | General
+## 英雄优化 | Champions
+## 活化剂优化 | Activator
+- 海克斯出装/天赋助手: 新增 | HexAram Augment&Item: Added
+- KDA卡片/真实伤害碎片位置: 新增 | KDACard/TrueDamage Position: Added
+- 惩戒: 调整预判时机 | Smite: Change Prediciton Timer

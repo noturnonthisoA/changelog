@@ -1,12 +1,56 @@
 {
-  "generatedAt": "2026-11-21T03:29:41+08:00",
-  "count": 58,
+  "generatedAt": "2026-11-29T12:11:25+08:00",
+  "count": 62,
   "versions": [
+    {
+      "id": "2026.11.29",
+      "file": "2026.11.29.txt",
+      "date": "2026.11.29",
+      "latest": true,
+      "mode": "rift",
+      "badge": null,
+      "version": null,
+      "summary": null,
+      "count": 11
+    },
+    {
+      "id": "2026.11.28",
+      "file": "2026.11.28.txt",
+      "date": "2026.11.28",
+      "latest": false,
+      "mode": "rift",
+      "badge": null,
+      "version": null,
+      "summary": null,
+      "count": 3
+    },
+    {
+      "id": "2026.11.25",
+      "file": "2026.11.25.txt",
+      "date": "2026.11.25",
+      "latest": false,
+      "mode": "rift",
+      "badge": null,
+      "version": null,
+      "summary": null,
+      "count": 3
+    },
+    {
+      "id": "2026.11.23",
+      "file": "2026.11.23.txt",
+      "date": "2026.11.23",
+      "latest": false,
+      "mode": "rift",
+      "badge": null,
+      "version": null,
+      "summary": null,
+      "count": 8
+    },
     {
       "id": "2026.11.21",
       "file": "2026.11.21.txt",
       "date": "2026.11.21",
-      "latest": true,
+      "latest": false,
       "mode": "rift",
       "badge": null,
       "version": null,
