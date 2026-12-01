@@ -1,0 +1,7 @@
+# 2026.12.01
+## 通用功能 | General
+## 英雄优化 | Champions
+- 刀妹: 优化Q藏E逻辑 | Irelia: improve Q Hide E Logic
+- 泽丽: 优化炮车清线计算, 修复补刀Q无法关闭 | Zeri: improve SiegeMinion Farm Prediction, fixed LastHit Q Option not wor
+- 亚索: 新逻辑增加只保留E追人功能选项 | Yasuo: NewLogic Add Only Keep Follow Enemy Logic Option
+## 活化剂优化 | Activator
