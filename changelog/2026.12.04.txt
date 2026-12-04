@@ -1,0 +1,13 @@
+# 2026.12.04
+## 通用功能 | General
+## 英雄优化 | Champions
+- 剑姬: 增加在敌人塔下时不跟随[普通破绽]选项 | Fiora: Add Disable Normal Vital if Under Enemy Turret Option
+- 泽丽: 优化炮车清线计算, 修复补刀Q无法关闭 | Zeri: improve SiegeMinion Farm Prediction, fixed LastHit Q Option not work
+- EZ: 优化补刀Q判定逻辑 | Ezreal: improve LastHit Q Judgement Logic
+- 刀妹: 优化Q藏E逻辑 | Irelia: improve Q Hide E Logic
+- 阿萝拉: 增加QE闪按键 | Aurora: Add QEFlash Key
+- 诺手: 修复反突进会导致连招EQ触发的BUG | Darius: fixed AntiGapcloser Logic will block Combo EQ Logic issue
+- 武器: 连招Q增加血量检查, 连招E2增加闪现跟闪选项 | Jax: Combo Q Add HealthPercent Check, Combo E2 Add Flash Follow Option
+- 芸阿娜: 优化爆发连招的E2释放位置判定 | Yunara: improve BurstCombo E2 Cast Position
+- 青钢影: 增加连招E2跟闪选项 | Camille: Add Combo E2 Follow Flash Option
+## 活化剂优化 | Activator
