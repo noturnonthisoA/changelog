@@ -1,0 +1,9 @@
+# 2026.12.11
+## 通用功能 | General
+- 预判: 优化Master预判判定 | Prediction: improve MasterPrediction Judgement
+## 英雄优化 | Champions
+- 金克丝: 修复QAQ罚站问题 | Jinx: fixed QAQ Stop Moving in some case issue
+- 亚非: 优化通碧AA以及白刀AA走砍逻辑(Master走砍) | Aphelios: Improve Calibrum AA & Crescendum AA Logic (Only MasterOrbwalker)
+- 德莱文: 优化捡斧头判定逻辑 | Draven: Improve Axe Catch Logic
+- 宝石: 优化磁吸判定逻辑, 增加E范围检查, 增加额外刷被动范围选项, 增加E目标选项 | Taric: improve Magnet Logic, Add E Range Check, Add Extra Passive Refresh Range Check Option, Add E Target Option
+## 活化剂优化 | Activator
