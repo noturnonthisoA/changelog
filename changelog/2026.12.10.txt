@@ -1,0 +1,10 @@
+# 2026.12.10
+## 通用功能 | General
+- 预判: 优化Master预判判定 | Prediction: improve MasterPrediction Judgement
+## 英雄优化 | Champions
+- 泽丽: 增加单独EW释放选项 | Zeri: Add Single EW Cast Option
+- 格温: 优化连招E释放逻辑, 增加Q闪跟闪逻辑 | Gwen: : improve Combo E Dash Logic, Add Q Flash follow Flash Logic
+- EZ: 优化WQ预判 | Ezreal: improve WQ Prediction
+- 诺手: 优化连招W逻辑, 修复部分E逻辑判定 | Darius: improve Combo W Logic, fixed Some E Logic Judgement
+## 活化剂优化 | Activator
+- 净化: 修复特殊技能失效 | Cleanese: fixed not work on Special Spell issue
