@@ -1,0 +1,11 @@
+# 2026.12.13
+## 通用功能 | General
+- 预判: : 优化Master预判判定 | Prediction: improve MasterPrediction Judgement
+## 英雄优化 | Champions
+- 机器人: 优化Q预判 | Blitzcrank: improve Q Prediction
+- 锤石: 优化Q预判 | Thresh: improve Q Prediction
+- 阿克尚: 优化AP阿克尚R伤害计算 | Akshan: Improve AP Akshan R Damage
+- 宝石: 连招A其他目标增加按键切换 | Taric: Combo AA Other Object to Rresh Add key to switch state
+## 活化剂优化 | Activator
+- 海克斯数据: 更新到12.24版本 | HexData: Update to 12.24 patch
+- 净化: 修复部分BUFF无法正常判定导致错误净化问题 | Cleanese: fixed some Buff cant judgement to waste it issue
