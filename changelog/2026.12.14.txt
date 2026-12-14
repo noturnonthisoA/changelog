@@ -1,0 +1,7 @@
+# 2026.12.14
+## 通用功能 | General
+- 走砍: 优化清线/塔刀逻辑 | Orbwalker: improve LaneClear/UnderTurret Farm Logic
+- 预判: 优化Master预判判定 | Prediction: improve MasterPrediction Judgement
+## 英雄优化 | Champions
+- 泽丽: 优化清线Q逻辑(包括塔刀) | Zeri: improve LaneClear Q Logic(include UnderTurret Farm
+## 活化剂优化 | Activator
