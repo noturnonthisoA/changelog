@@ -1,0 +1,9 @@
+# 2026.12.16
+## 通用功能 | General
+- 预判: 优化Master预判判定, 优化圆形/极限范围施法判定 | Prediction: improve MasterPrediction Judgement, improve Circle/MaxRange Judgement
+## 英雄优化 | Champions
+- 派克: 优化R伤害预判计算, 提高R释放速度, 增加自动E磁吸逻辑, 优化Q预判, 增加E控制抵消逻辑 | Pyke: improve R Damage Calculate, improve R Cast Speed, Add Auto E Magent Logic, improve Q Prediction, Add E AntiControl Logic
+- 发条: 优化Q预判 | Orianna: improve Q Prediction
+- 烬: 优化W预判 | Jhin: improve W Prediction
+## 活化剂优化 | Activator
+- 海克斯数据: 更新到12.16日数据 | HexData: Update to 12.16 Date Data
