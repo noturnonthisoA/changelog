@@ -1,0 +1,11 @@
+# 2024.11.02
+## 通用功能 | General
+## 英雄优化 | Champions
+- 泽丽: 修复Extend W抛错问题 | Zeri: fixed Extend W throw error issue
+- 塞拉斯: 新增“Flee E1”和“Flee E2”选项 | Sylas: added 'Flee E1' and 'Flee E2' option
+- 金克丝: 修复切换Rocket后首次攻击吸附目标的问题 | Jinx: fixed after switch rocket will magnet target issue (for first attack)
+- 艾瑞莉娅: 优化Q计算性能（提升30-40%，Q也会更快），优化连招Q突进逻辑，优化连招R逻辑，AoE E新增3种预判模式可切换 | Irelia: improve q calc performance (30-40% up, also it will make you q more faster), improve combo q dash logic, improve combo r logic, AOE E add 3 pred mode to switch
+- 普朗克: 优化双桶预判 | Gangplank: improve double barrel pred
+- 艾克: 优化Auto R Save受击伤害预判计算，提高Auto R Ks/连招R抢人头命中率 | Ekko: improve Auto R Save predict incoming damage calc, improve Auto R Ks / Combo R ks hitchance
+- 德莱厄斯: 连招EQ新增检查自身血量百分比的选项 | Darius: Combo EQ add an option to check player healthpercent
+## 活化剂优化 | Activator

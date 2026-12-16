@@ -1,0 +1,7 @@
+# 2024.02.08
+## 通用功能 | General
+- 通用功能: 现在自定义水印修改后不会自动重载了 | General: custom Permashow no longer auto-reloads after edits
+- 通用功能: 活化剂自动净化移除'减速'的开关 | General: add 'remove slow' toggle to activator auto Cleanse
+## 英雄优化 | Champions
+- EZ: Q命中率提升, 骚扰Q增加'Q目标模式'选项, '快速清线Q'增加鼠标左键按键设置(同时现在也会在水印上显示) | Ezreal: improve Q hit rate, add 'Q target mode' option to Harass Q, add left mouse button keybind for 'fast LaneClear Q' (also shown on Permashow)
+## 活化剂优化 | Activator

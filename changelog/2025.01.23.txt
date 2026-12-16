@@ -1,0 +1,9 @@
+# 2025.01.23
+## 通用功能 | General
+## 英雄优化 | Champions
+- 厄斐琉斯: 同步核心最新改动以避免吸附问题 | Aphelios: fixed with latest core change to avoid magnet issue
+- 黛安娜: 修复无法绘制菜单的问题 | Diana: fixed cant be draw menu issue
+- 梅尔: 优化Q施放距离判断 | Mel: improve Q cast range judge
+- 卡莉丝塔: 优化E伤害计算 | Kalista: improve E damage calculate
+- 图奇: 优化E伤害计算 | Twitch: improve E damage calculate
+## 活化剂优化 | Activator

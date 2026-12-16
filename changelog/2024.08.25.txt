@@ -1,0 +1,17 @@
+# 2024.08.25
+## 通用功能 | General
+- 通用功能: 修复大乱斗模式下部分检测无效问题 | General: fixed some detection failures in ARAM mode
+- 反突进: 修复日女E突进检测错误问题 | AntiGapcloser: fixed Leona E dash detection error
+## 英雄优化 | Champions
+- 千珏: 优化R释放逻辑, 优化Q安全判定 | Kindred: improve R cast logic, improve Q safety judgement
+- VN: 优化Q安全判定 | Vayne: improve Q safety judgement
+- 劫: 修复连招交换影子有概率抛错的问题 | Zed: fixed chance of throw error when combo swaps shadow
+- 韦鲁斯: 修复部分用户按V有概率抛错的问题(更新最新核心即可解决此问题) | Varus: fixed chance of throw error when some users press V (update latest core to solve)
+- EZ: 移除部分调试用的选项 | Ezreal: remove some debug options
+- 刀妹: 增加无脑Q按键(斗魂/无限火力专用) | Irelia: add brainless Q key (Arena/URF only)
+- 韦鲁斯: 连招/骚扰 模式移除'检查范围'模式 | Varus: remove 'check range' mode from combo/Harass
+## 活化剂优化 | Activator
+- 活化剂: 修复 '经济监控' 导致的所有崩溃问题 | Activator: fixed all crashes caused by 'economy monitor'
+- 活化剂: 修复大乱斗模式下部分检测无效问题 | Activator: fixed some detection failures in ARAM mode
+- 活化剂: 增加 '消失位置显示' | Activator: add 'show missing position'
+- 活化剂: '脚本检测' 优化判定参数, 修复部分英雄无脑提示的错误问题 | Activator: 'script detection' improved judgement parameters, fixed false hints for some champions

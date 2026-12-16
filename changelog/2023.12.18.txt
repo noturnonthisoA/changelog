@@ -1,0 +1,17 @@
+# 2023.12.18
+## 通用功能 | General
+- 通用功能: 1218-1 | General: 1218-1
+- 通用功能: 技能格挡对于某些技能会失效的问题 | General: fixed SpellBlock failing against some skills
+- 通用功能: 预判命中率 | General: improve Prediction hit rate
+- 通用功能: 反突进英雄名字现在也会自动显示为中文 | General: anti-gapcloser champion names now auto-display in Chinese
+## 英雄优化 | Champions
+- 韦鲁斯: 支持 | Varus: support
+- 泽丽: 罚站问题 | Zeri: fixed stuck-in-place issue
+- 金克斯: 切枪流畅度 | Jinx: improve switch gun smoothness
+- 卡莎: 智能W逻辑 | Kaisa: smart W logic
+- 卢锡安: 连招速度加快 | Lucian: increase combo speed
+- 萨米拉: 连招E逻辑 (秒S判定) | Samira: combo E logic (instant S judgement)
+- 小炮: 释放技能流畅度 | Tristana: improve skill cast smoothness
+- 霞: W逻辑 | Xayah: W logic
+- 泽丽: AA控制逻辑 (现在会自动屏蔽新走砍的泽丽Q) | Zeri: auto attack control logic (now auto-blocks new Orbwalker Zeri Q)
+## 活化剂优化 | Activator

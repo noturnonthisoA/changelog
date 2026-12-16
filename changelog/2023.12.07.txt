@@ -1,0 +1,7 @@
+# 2023.12.07
+## 通用功能 | General
+- 通用功能: 1207-1 | General: 1207-1
+- 通用功能: 技能格挡模块现在支持所有英雄技能设置 (必须加载躲避2.0或者躲避3.0才生效) | General: SpellBlock module now supports all champion skill settings (requires dodge 2.0 or 3.0 loaded to take effect)
+- 通用功能: 塞娜Q预判+R逻辑 | General: Senna Q Prediction + R logic
+## 英雄优化 | Champions
+## 活化剂优化 | Activator

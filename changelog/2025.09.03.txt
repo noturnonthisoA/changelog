@@ -1,0 +1,9 @@
+# 2025.09.03
+## 通用功能 | General
+## 英雄优化 | Champions
+- 厄斐琉斯: 新增“Disable Q When Lower Ammo and Not Cost First Gun”选项 | Aphelios: added 'Disable Q When Lower Ammo and Not Cost First Gun' option
+- 德莱厄斯: 修复EQ连招失效的问题 | Darius: fixed EQ combo broken issue
+- 艾瑞莉娅: 优化Q施放速度，新增E预判逻辑（均基于我的ensoulsharp插件） | Irelia: improve Q cast speed + new E Prediction Logic (all basic from my ensoulsharp plugin)
+- 金克丝: 优化E预判 | Jinx: improve E Prediction
+- 泽丽: 优化补刀逻辑 | Zeri: improve farm lasthit logic
+## 活化剂优化 | Activator

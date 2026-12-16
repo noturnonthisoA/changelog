@@ -1,0 +1,8 @@
+# 2024.11.17
+## 通用功能 | General
+## 英雄优化 | Champions
+- 普朗克: 优化Q炸药桶和普攻炸药桶预判 | Gangplank: improve Q barrel & AA barrel prediction
+- 艾瑞莉娅: 提高帧率，修复Q伤害计算偏低的问题，重写“AoE E”模式逻辑并移除旧逻辑的部分选项（现在会自动选择短E或长E） | Irelia: improve fps, fixed q damage calc too small issue, rewrite 'AoE E' Mode logic and remove some option about the old logic (now will auto choice to use short e or long e)
+- 李青: 修复清野不施放技能的问题 | LeeSin: fixed JungleClear not cast spell issue
+- 锐雯: 优化清线Q移动普攻（加快清线速度） | Riven: improve LaneClear q to move qa (for faster laneclear speed)
+## 活化剂优化 | Activator

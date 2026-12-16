@@ -1,0 +1,9 @@
+# 2023.11.17
+## 通用功能 | General
+- 通用功能: 1117-1 | General: 1117-1
+- 通用功能: 塞娜R保护队友逻辑 | General: Senna R protect ally logic
+## 英雄优化 | Champions
+- 塞拉斯: 新增支持 | Sylas: add support
+- EZ: 反突击逻辑 | Ezreal: AntiGapcloser logic
+- 皇子: E预判 | JarvanIV: E Prediction
+## 活化剂优化 | Activator

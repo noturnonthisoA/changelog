@@ -1,0 +1,40 @@
+# 2025.06.26
+## 通用功能 | General
+- 通用功能: 优化反突进&伤害预判库的逻辑计算 | General: improved AntiGapcloser & damage Prediction library calculation
+- 通用功能: 还有更多细节改动暂时不详细列出来 | General: more minor changes not listed
+- 通用功能: 同步到25.11版本所有改动 | General: synced all 25.11 changes
+- 反突进模块: 修复部分技能判定错误问题 | AntiGapcloser Module: fixed some skill logic errors
+## 英雄优化 | Champions
+- 亚飞: 优化通碧切枪的一些判定逻辑 | Aphelios: improve Calibrum switch logic
+- EZ: 增加E控制抵消逻辑(需要自行设置） | Ezreal: add 'Anti Crowd control' Logic (need to custom set the skillshot by yourself)
+- 男枪: 优化Q释放逻辑，优化E释放逻辑，E增加突进模式选择 | Graves: improve Q Cast Logic, improve E Cast Logic + add 'Dash Mode' Options
+- 杰斯: 增加手动Q按键 | Jayce: add 'Semi Q Key' option
+- 金克斯: 优化W预判，增加QAQ切换层数判定选项，提高Q切换流畅度 | Jinx: improve W Prediction, add 'QAQ Switch Stacks' option, improve Q Switch Speed (more smooth)
+- 滑板鞋: 增加逃跑Q使用逻辑 | Kalista: add Flee Q Logic + WallJump Spot Render
+- 瞎子: 大幅度优化回旋踢&明星连招逻辑，同时修复 | LeeSin: improve Insec + StarCombo Logic, also fixed some error cast case for Flash
+- 卢锡安: 优化连招技能衔接度 | Lucian: improve Combo Speed
+- 女枪: 优化拓展Q技能命中判定逻辑 | MissFortune: improve Extend Q Prediction Logic
+- 豹女: 优化豹形态下的W释放判定逻辑 | Nidalee: improved cougar form W cast logic
+- 奥拉夫: 增加R控制抵消逻辑（需要自行设置） | Olaf: add 'Anti Crowd control' Logic (need to custom set the skillshot by yourself)
+- 瑞文: 优化双技能释放的预判判定逻辑 | Riven: improve DoubleCast Prediction Logic
+- 轮子妈: 增加手动Q按键 | Sivir: add 'Semi Q Key' option
+- 锤石: 优化海克斯闪现/自己闪现后的Q预判判定逻辑 | Thresh: fixed After HexFlash or Normal Flash it will make Q miss issue
+- 小炮: 增加W控制抵消逻辑（需要自行设置） | Tristana: add 'Anti Crowd control' Logic (need to custom set the skillshot by yourself)
+- 卡牌: 增加w反突进选项 | TwistedFate: add 'AntiGapcloser W' Option
+- 老鼠: 修复隐身回城失效问题 | Twitch: fixed 'Steal Recall' not work issue
+- VN: 优化反突进Q释放逻辑 | Vayne: improve AntiGapcloser Q Cast Direction
+- 泽丽: 重写Q逻辑+普攻控制逻辑，增加E躲避技能逻辑(需要自行设置） | Zeri: overwrite Q Logic + Attack Control Logic, add E Evade Skillshot menu (need to custom set the skillshot by yourself)
+- 女警: 增加自动W对于部分能返回的技能释放选项, 修复连招E在某些情况下抛错的问题 | Caitlyn: added auto W option for skills that return, fixed Combo E throw error in some cases
+- 蜘蛛: 优化RAA的衔接速度 | Elise: improved RAA chaining speed
+- EZ: 优化W预判 | Ezreal: improve W Prediction
+- 金克斯: 优化QA的流畅度, QAQ增加攻速检测选项, 优化W预判, 优化E预判+增加WE连招选项 | Jinx: improved QA smoothness, added attack speed check option for QAQ, improved W Prediction, improved E Prediction + added WE combo option
+- 千珏: 现在在R范围内会等待普攻来进行A第三下 | Kindred: now waits for AA within R range to do third A
+- 妖姬: 修复W/RW格挡失效问题 | Leblanc: fixed W/RW SpellBlock failure
+- 萨米拉: 调整秒S的部分判定, 增加'吸血鬼有W时不对他秒S' 选项 | Samira: adjusted some instant-S logic, added 'no instant S on Vladimir with W' option
+- 泽丽: 优化Q释放 + 翻墙E的判定 | Zeri: improved Q cast + wall-jump E logic
+## 活化剂优化 | Activator
+- 活化剂净化: 优化负面状态判定逻辑，增加'假如无效果请打开我·选项（避免某些情况下失效的问题） | Activator Cleanse: improved debuff logic, added 'turn me on if no effect' option (avoid failures in some cases)
+- 活化剂LOGO: 增加顶部LOGO文字显示（可自定义，详情查看菜单） | Activator LOGO: added top LOGO text display (customizable, see menu)
+- 活化剂点燃: 增加'当友军能击杀时不使用'选项 | Activator Ignite: added 'do not use when ally can kill' option
+- 活化剂叠心之钢: 优化一些判定逻辑避免计算错误 | Activator Heartsteel: improved some logic to avoid calculation errors
+- 活化剂: 修复新模式下净化失效问题 | Activator: fixed Cleanse failure in new mode

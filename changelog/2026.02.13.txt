@@ -1,0 +1,10 @@
+# 2026.02.13
+## 通用功能 | General
+## 英雄优化 | Champions
+- 厄斐琉斯: R技能预判优化；修复R闪报错问题；优化绿刀攻击切换逻辑 | Aphelios: improve R Prediction; fixed R Flash throw error; improve Calibrum mark buff attack switching logic
+- 凯特琳: 技能逻辑优化；优化W预判 | Caitlyn: improve skill logic; improve W Prediction
+- 千珏: 技能逻辑优化 | Kindred: improve skill logic
+- 拉克丝: 技能逻辑优化 | Lux: improve skill logic
+- 韦鲁斯: 技能逻辑优化 | Varus: improve skill logic
+- 薇恩: 技能逻辑优化；新增W/R白名单目标选项；新增R连招AoE血量检查 | Vayne: improve skill logic; add W/R whitelist target option; add R combo AoE health check
+## 活化剂优化 | Activator

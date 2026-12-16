@@ -1,0 +1,6 @@
+# 2024.07.19
+## 通用功能 | General
+- 通用功能: 修复格挡模块导致的抛错问题 | General: fixed throw error caused by SpellBlock module
+## 英雄优化 | Champions
+- 阿萝拉: 优化QE的预判 | Aurora: improve QE Prediction
+## 活化剂优化 | Activator

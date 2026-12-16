@@ -1,0 +1,9 @@
+# 2025.01.24
+## 通用功能 | General
+## 英雄优化 | Champions
+- 亚飞: 兼容最新走砍改动防止吸附问题 | Aphelios: compatible with latest Orbwalker changes to prevent sticking
+- 皎月: 修复无法加载问题 | Diana: fixed load failure
+- 梅尔: 优化Q释放范围判定 | Mel: improved Q cast range logic
+- 滑板鞋: 优化E伤害计算 | Kalista: improve E damage calculation
+- 老鼠: 优化E伤害计算 | Twitch: improve E damage calculation
+## 活化剂优化 | Activator

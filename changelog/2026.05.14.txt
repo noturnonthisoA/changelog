@@ -1,0 +1,17 @@
+# 2026.05.14
+## 通用功能 | General
+- 预判: 新预判系统更新 | Prediction: new Prediction system update
+## 英雄优化 | Champions
+- 安蓓萨: 技能逻辑优化 | Ambessa: improve skill logic
+- 布兰德: 技能逻辑优化 | Brand: improve skill logic
+- 卡西奥佩娅: 修复Q/R阻挡bug；优化E对史诗/超级小兵的使用 | Cassiopeia: fixed Q/R block bug; improve E usage on epic/super minions
+- 伊泽瑞尔: 修复连招WQ不生效问题；优化W逻辑 | Ezreal: fixed combo WQ not working; improve W logic
+- 李青: 技能逻辑优化 | LeeSin: improve skill logic
+- 梅尔: 修复最大距离施放抖动问题；优化预判 | Mel: fixed max-range cast jitter; improve Prediction
+- 纳亚菲利: 技能逻辑优化 | Naafiri: improve skill logic
+- 瑞兹: 技能逻辑优化 | Ryze: improve skill logic
+- 斯莫德: 技能逻辑优化 | Smolder: improve skill logic
+- 泽拉斯: 技能逻辑优化 | Xerath: improve skill logic
+- 劫: 技能逻辑优化 | Zed: improve skill logic
+- 泽丽: 技能逻辑优化 | Zeri: improve skill logic
+## 活化剂优化 | Activator

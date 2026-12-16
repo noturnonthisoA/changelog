@@ -1,0 +1,11 @@
+# 2023.11.11
+## 通用功能 | General
+- 通用功能: 1111-1 | General: 1111-1
+- 通用功能: 技能格挡模块已经恢复到默认设置, 需要自己重新设置一下 | General: SpellBlock module restored to default settings, please reconfigure
+## 英雄优化 | Champions
+- 尼菈: 增加E反突进选项(默认关闭) | Nilah: add E AntiGapcloser option (off by default)
+- 格温: 清线E逻辑 | Gwen: LaneClear E logic
+- 皇子: E预判 | JarvanIV: E Prediction
+- 赵信: 连招逻辑 | XinZhao: combo logic
+- 泽丽: Q逻辑 | Zeri: Q logic
+## 活化剂优化 | Activator

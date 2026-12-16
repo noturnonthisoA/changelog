@@ -1,0 +1,16 @@
+# 2025.01.21
+## 通用功能 | General
+- 通用功能: 适配15.2版本改动 | General: update to 15.2 patch change
+- 预判: 新增“Ignore Cast for Just Visible Target”选项（默认关闭） | Prediction: add 'Ignore Cast for Just Visible Target' option (default OFF)
+- 通用功能: 现已支持Mel与Vladimir | General: Mel & Vladimir Support now
+## 英雄优化 | Champions
+- 卡西奥佩娅: 优化清线E/补刀E逻辑（避免取消普攻） | Cassiopeia: improve LaneClear E/Lasthit E logic (avoid aa cancel)
+- 黛安娜: 新增“Disable R Cast”按键绑定 | Diana: add 'Disable R Cast' keybind
+- 伊泽瑞尔: 新增“Auto R AoE”和“Auto R CC”选项（默认关闭） | Ezreal: add 'Auto R AoE' & 'Auto R CC' Option (default OFF)
+- 卡尔萨斯: 优化Auto R KS敌人检查逻辑 | Karthus: improve Auto R KS Enemy Check Logic
+- 拉克丝: 新增“Semi Q Key”按键绑定，修复“Auto E Ks”失效的问题 | Lux: add 'Semi Q Key' keybind, fixed 'Auto E Ks' not work issue
+- 女枪: 优化Extend Q逻辑 | MF: improve Extend Q logic
+- 奎因: 优化Q碰撞检查逻辑 | Quinn: improve Q collision check logic
+- 赵信: 新增“Allow Under Turret E”按键绑定 | XinZhao: add 'Allow Under Turret E' Keybind
+- 泽丽: 优化Q施放（R激活时） | Zeri: improve Q Cast (when R active)
+## 活化剂优化 | Activator

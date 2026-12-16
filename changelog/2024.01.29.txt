@@ -1,0 +1,9 @@
+# 2024.01.29
+## 通用功能 | General
+- 通用功能: 合集重新上传了一下, 只是修复英文版无法加载的问题, 无其他改动 | General: re-uploaded the collection, only fixed English version loading failure, no other changes
+- 通用功能: 活化剂增加真身标记功能 | General: add true form marker to activator
+- 通用功能: 活化剂闪现远离现在支持技能使用 (闪现以及技能都会有开关) | General: activator flash away now supports skill usage (toggle for flash and skills)
+## 英雄优化 | Champions
+- 泽拉斯: 反突进逻辑 | Xerath: AntiGapcloser logic
+- 狮子狗: & 莉莉娅 支持 | Rengar: & Lillia support
+## 活化剂优化 | Activator

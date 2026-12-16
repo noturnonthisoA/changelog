@@ -1,0 +1,9 @@
+# 2024.06.09
+## 通用功能 | General
+## 英雄优化 | Champions
+- 泽拉斯: 修改E预判数据, 优化连招E释放逻辑, 连招Q/骚扰Q现在当敌人在范围内就会直接开始蓄力 | Xerath: change E Prediction data, improve Combo E logic, Combo Q/Harass Q now start charging immediately when an enemy is in range
+- 琪亚娜: 增加强制爆发连招按键(不管是否能击杀直接打一套), 增加手动R闪按键 | Qiyana: add forced burst Combo key (full combo regardless of kill), add manual R-Flash key
+- 塞拉斯: '连招W当自身处于低血量' 选项现在会正常运行该逻辑(低血量时直接W) | Sylas: 'Combo W when self low HP' option now works (casts W directly at low HP)
+- 泽丽: 在2v2模式下现在优先Q花->再到Q人 | Zeri: in 2v2 mode, Q flower before Q champions
+- 萨米拉: 秒S按键现在支持按住左键触发 | Samira: instant S key now supports holding left click
+## 活化剂优化 | Activator

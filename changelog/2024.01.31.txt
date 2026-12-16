@@ -1,0 +1,9 @@
+# 2024.01.31
+## 通用功能 | General
+- 通用功能: 活化剂真身显示再某些情况失灵的问题 | General: fixed activator true form display failing in some cases
+- 通用功能: 英雄合集物品伤害计算(目前已计算全增伤物品) | General: champion collection item damage calculation (currently includes all damage boost items)
+- 通用功能: 一些调试信息输出 | General: add some debug info output
+## 英雄优化 | Champions
+- 塞拉斯: 窃取德莱文大招会抛错的问题 | Sylas: fixed stealing Draven R causing throw error
+- EZ: 大招释放判定 | Ezreal: R cast judgement
+## 活化剂优化 | Activator

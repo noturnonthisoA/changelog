@@ -1,0 +1,7 @@
+# 2025.09.05
+## 通用功能 | General
+## 英雄优化 | Champions
+- 伊泽瑞尔: 优化清线/补刀Q逻辑（避免浪费普攻或Q+普攻抽搐的问题） | Ezreal: improve Laneclear/Lasthit Q farm logic (avoid waste aa or q+aa twitch issue)
+- 莎弥拉: 新增“Use Sword Q Aoe”清线选项 | Samira: add 'Use Sword Q Aoe' Laneclear option
+- 泽丽: 优化Q连敌人逻辑（R激活时），为Q+AA补刀逻辑新增更多选项，优化Q+AA补刀计算逻辑，FastClear Q模式现已支持UnderTurret。 | Zeri: improve Q chain enemy logic (R active), add more option for Q+AA lasthit logic, improve Q+AA lasthit calc logic, FastClear Q Mode support UnderTurret now.
+## 活化剂优化 | Activator

@@ -1,0 +1,10 @@
+# 2026.03.23
+## 通用功能 | General
+## 英雄优化 | Champions
+- 阿狸: 技能逻辑优化 | Ahri: improve skill logic
+- 凯特琳: 技能逻辑优化 | Caitlyn: improve skill logic
+- 卡西奥佩娅: 技能逻辑优化 | Cassiopeia: improve skill logic
+- 蕾欧娜: R技能AoE预判优化 | Leona: improve R AoE Prediction
+- 泰隆: 技能逻辑优化 | Talon: improve skill logic
+- 亚恒: 连招W逻辑优化；修复打断技能报错 | Zaahen: improve Combo W logic; fixed InterruptSpell throw error
+## 活化剂优化 | Activator

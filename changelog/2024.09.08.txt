@@ -1,0 +1,5 @@
+# 2024.09.08
+## 通用功能 | General
+## 英雄优化 | Champions
+- 艾克: 新增支持 | Ekko: add support
+## 活化剂优化 | Activator

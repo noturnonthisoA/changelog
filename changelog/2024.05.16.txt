@@ -1,0 +1,8 @@
+# 2024.05.16
+## 通用功能 | General
+- 通用功能: 修复日女突进时抛错的问题 | General: fixed error throw when Leona gap closes
+- 通用功能: 增加飞机 | General: add Corki
+## 英雄优化 | Champions
+- 卡莎: 增加'连招 Q 当敌人低血量时' 选项 | Kaisa: add 'Combo Q when enemy is low HP' option
+## 活化剂优化 | Activator
+- 活化剂: 修复日女突进时抛错的问题 | Activator: fixed error throw when Leona gap closes

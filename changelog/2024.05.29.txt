@@ -1,0 +1,13 @@
+# 2024.05.29
+## 通用功能 | General
+- 通用功能: 优化卢锡安延长Q命中率 | General: improve Lucian extended Q hit rate
+- 通用功能: 优化光辉QER连招释放速度 | General: improve Lux QER combo cast speed
+- 通用功能: 更新同步到14.11版本改动(奥恩物品变化将于明天再开始测试同步) | General: sync 14.11 changes (Ornn item changes will be tested and synced tomorrow)
+## 英雄优化 | Champions
+- 飞机: 增加'连招E 限制使用' 以及'骚扰E 限制使用' 开关(避免浪费E的使用, 尽量在最大化输出E的伤害) | Corki: add 'Combo E restricted use' and 'Harass E restricted use' toggles (avoid wasting E, maximize E damage)
+- 萨米拉: 被动A人判定优化(骚扰以及清线模式下不会A突进到敌人塔下, 优化钩子技能后接被动的判定), 增加被动+秒S的逻辑判定 | Samira: improve passive AA logic (no longer dashes under enemy turret in Harass/LaneClear, improve passive after hook skills), add passive + instant S logic
+- 锤石: 减少QE同时释放的概率问题 | Thresh: reduce QE casting simultaneously
+- 瞎子: 增加'连招Q惩 当自己层数>x' 选项(方便留惩), 增加'连招 W 当自身血量比 <= x'选项 | LeeSin: add 'Combo Q+Smite when own stacks > x' option (to save Smite), add 'Combo W when own HP% <= x' option
+- 岩雀: 优化WE的预判算法 | Taliyah: improve WE Prediction algorithm
+## 活化剂优化 | Activator
+- 活化剂: 修复新底层抛错问题 | Activator: fixed throw error in new core

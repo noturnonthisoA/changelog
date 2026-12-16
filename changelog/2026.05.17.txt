@@ -1,0 +1,7 @@
+# 2026.05.17
+## 通用功能 | General
+## 英雄优化 | Champions
+- 伊泽瑞尔: 技能逻辑优化；优化W清野逻辑 | Ezreal: improve skill logic; improve W Farm logic
+- 布里茨: Q预判模式重构 | Blitzcrank: rework Q Prediction mode
+- 赫卡里姆: 技能逻辑优化 | Hecarim: improve skill logic
+## 活化剂优化 | Activator

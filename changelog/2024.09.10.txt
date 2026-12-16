@@ -1,0 +1,7 @@
+# 2024.09.10
+## 通用功能 | General
+## 英雄优化 | Champions
+- 猴子: 新增支持 | Wukong: add support
+- 妖姬: 技能格挡增加更多技能格挡 | Leblanc: SpellBlock now blocks more skills
+- 赛娜: 延长Q现在会根据目标选择去选目标释放 | Senna: extended Q now selects target based on target selection
+## 活化剂优化 | Activator

@@ -1,0 +1,11 @@
+# 2024.12.31
+## 通用功能 | General
+- 核心: 修复部分技能对于金身目标释放过早问题&伤害计算现在会正常计算大部分物品的护盾+伤害减免+部分技能的减免计算 | Core: fixed some spell will cast prepare with Zhonya's state
+## 英雄优化 | Champions
+- 寒冰: 修复连招R多人抛错问题 | Ashe: fixed Combo R AoE throw error issue
+- 卑尔维斯: 修复击杀/逃跑会打断E释放问题 | Belveth: fixed KillSteal&Flee will block E casting issue
+- 飞机: 修复整体逻辑错误问题(导致无法正常连招/骚扰等问题) | Corki: fixed not work issue
+- 刀妹: 优化连招R多人判定逻辑(目前已计算R拓展判定) | Irelia: improve Combo R AoE Logic (now will calc extend trigger hit)
+- 金克斯: 优化连招QAQ切换判定逻辑 | Jinx: improve Combo QAQ switch logic
+- 泽丽: 可能修复了部分乱E的问题(如果还有, 发送游戏录像文件给我) | Zeri: try to fixed some random cast for e (if you still have this issue, just send me the game reply file)
+## 活化剂优化 | Activator

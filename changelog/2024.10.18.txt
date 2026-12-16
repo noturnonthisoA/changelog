@@ -1,0 +1,7 @@
+# 2024.10.18
+## 通用功能 | General
+## 英雄优化 | Champions
+- 亚飞: 优化各种武器Q释放判定(部分武器添加了新选项) [葱鸭豆瓣酱反馈内容, 太长了所以不在公告写了] | Aphelios: improved Q cast logic for all weapons (new options for some weapons) [feedback from 葱鸭豆瓣酱, too long for changelog]
+- 诺狗: 优化Q磁吸位置判定, 增加最大磁吸Q判定范围滑条 | Darius: improved Q magnetize position logic, added max magnetize Q range slider
+- 劫: 优化E释放判定 | Zed: improved E cast logic
+## 活化剂优化 | Activator

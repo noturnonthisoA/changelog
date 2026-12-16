@@ -1,0 +1,16 @@
+# 2025.10.18
+## 通用功能 | General
+- 格挡模块: 增加'允许无视野格挡'选项 | SpellBlock: add 'Also use in Fow Spells' options
+## 英雄优化 | Champions
+- 阿木木/蜘蛛/格温/烬/瞎子/光辉/梅尔/莫甘娜/瑞兹/塞纳/岩雀: 优化预判计算 | Amumu & Elise & Gwen & Jhin & LeeSin & Lux & Mel & Morgana & Ryze & Senna & Taliyah: improved Prediction calculation
+- 亚飞: 修复叠飞轮失效+优化智能连招逻辑 | Aphelios: fixed stacks crescendum not work issue + improve Smart Combo logic
+- 德莱文: 重写捡斧头逻辑, 现在会更优先跟着鼠标方向去捡取斧头(不在合适路径上会自动无视), 关闭多斧头优化的话会强制捡取所有斧头(看个人需求) | Draven: Rework catch axe logic
+- 剑姬: 修复'仅用Q来打破绽'打开后会导致不Q的问题 | Fiora: fixed when Enabled 'Save Q When Can AA Hit Vital' option dont use Q issue
+- 滑板鞋: 优化Q技能预判参数 | Kalista: improve Q Prediction
+- 妖姬: 优化E技能预判+连招技能释放速度 | Leblanc: improve E Prediction + Combo Speed more faster
+- 狮子狗: 增加连招模式切换按键 | Rengar: add 'Combo Mode Switch' keybind
+- 锤石: 重写三套Q的预判判定逻辑, 优化其中的计算算法 | Thresh: Rewrite 3 Q Modes Prediction Logic
+- 韦鲁斯: 提高AP模式的RQ释放优先度为最高 | Varus: fixed APMode RQ will trigger more faster
+- 赵信: 增加'连招E释放模式' 选项 | XinZhao: add 'Combo E Cast Mode' option
+- 亚索: 单独增加E躲避选项, 优化叠Q逻辑, 增加 '集中R到选择目标'选项, 优化EQ释放逻辑 | Yasuo: add Single E evade Spell options
+## 活化剂优化 | Activator

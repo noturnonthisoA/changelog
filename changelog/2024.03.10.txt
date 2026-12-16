@@ -1,0 +1,6 @@
+# 2024.03.10
+## 通用功能 | General
+## 英雄优化 | Champions
+- 卡特: , 大嘴 | Katarina: , Kog'Maw
+- 萨米拉: 增加'击杀敌人后假如在抗塔, 自动E出去' 选项 | Samira: add 'auto E out after kill if tanking turret' option
+## 活化剂优化 | Activator

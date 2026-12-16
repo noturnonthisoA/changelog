@@ -1,0 +1,9 @@
+# 2024.01.01
+## 通用功能 | General
+- 通用功能: 0101-1 新年快乐 | General: 0101-1 Happy New Year
+## 英雄优化 | Champions
+- 寒冰: 抛错问题 | Ashe: error throw issue
+- 卡莎: 的Q小兵碰撞检测修复 | Kaisa: fixed Q minion collision detection
+- 瞎子: 清野W层数检测失效问题 | LeeSin: fixed JungleClear W stack detection not working
+- 泽拉斯: R预判 | Xerath: R Prediction
+## 活化剂优化 | Activator

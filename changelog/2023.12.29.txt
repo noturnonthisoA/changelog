@@ -1,0 +1,11 @@
+# 2023.12.29
+## 通用功能 | General
+- 通用功能: 1229-1 | General: 1229-1
+- 通用功能: 预判增加一个新的选项来让技能释放的更快(有需要自行打开) | General: add new Prediction option to cast skills faster (enable if needed)
+## 英雄优化 | Champions
+- 机器人: & 光辉 & 梦魇 & 派克 & 瑟提 & 锤石 & 泽拉斯 支持 | Blitzcrank: & Lux & Nocturne & Pyke & Sett & Thresh & Xerath support
+- 赛娜: 修复连招E抛错问题 | Senna: fixed combo E throw error
+- 永恩: 修复在某些情况下会导致无法正常清除E击杀目标列表问题 | Yone: fixed E kill target list not clearing in some cases
+- 金克斯: R碰撞检测逻辑 | Jinx: R collision detection logic
+- 赛娜: 尝试优化延长Q预判 | Senna: try to improve extended Q Prediction
+## 活化剂优化 | Activator

@@ -1,0 +1,11 @@
+# 2025.03.19
+## 通用功能 | General
+- 通用功能: 同步更新到15.6版本 | Both Update to 15.6 Game Patch
+- 通用功能: 活化剂增加卡斗魂BUG按钮(魔法转物理那个) | Activator Cleanese fixed not work on Suppression issue
+- 通用功能: 活化剂水银修复无法净化压制的问题 | Add some items usage to support new Arena Mode
+## 英雄优化 | Champions
+- 刀妹: 优化检测大龙buff状态下有概率断Q的问题 | Irelia: fixed when Minion get Baron Buff maybe reset q fail issue
+- 金克斯: 修复大招对风墙检测的判定 | Jinx: fixed R Check Windwall Collision
+- 纳亚菲利: 同步了一下15.6版本的技能变化改动 | Naafiri: now should work fine with 15.6 patch change
+- 瑞兹: 修复斗魂模式下会强制不A的问题 | Ryze: improve in Arena Mode AA Control logic
+## 活化剂优化 | Activator

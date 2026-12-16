@@ -1,0 +1,18 @@
+# 2025.11.09
+## 通用功能 | General
+- 技能格挡: 修复蛇女Q/R格挡失效问题 | SpellBlock: fixed Cassiopeia Q/R SpellBlock not working
+- 惩戒: 优化预判模式的计算时间 | Smite: improve Prediction Mode calculation time
+## 英雄优化 | Champions
+- Logo显示: 增加RGB显示模式 | Logo Display: add RGB display mode
+- 亚飞: 修复限制Q会导致某些情况下屏蔽掉主武器的Q使用问题 | Aphelios: fixed limiting Q blocking main weapon Q in some cases
+- EZ: 修复补刀Q抛错 | Ezreal: fixed LastHit Q throw error
+- 卢锡安: 修复前期某些情况下会导致连招释放过慢问题 | Lucian: fixed combo casting too slowly in early game in some cases
+- 诺手: 修复在某些情况下放完Q会导致不A的问题 | Darius: fixed not auto-attacking after Q in some cases
+- 豹女: 修复连招抛错问题 | Nidalee: fixed combo error throw issue
+- 派克: 优化Q预判 | Pyke: improve Q Prediction
+- 杰斯: 优化人形态连招E释放逻辑 | Jayce: improve human form combo E cast logic
+- 乌鸦: 增加R激活时屏蔽攻击选项, 增加小地图W显示范围 | Swain: add option to block attacks while R is active, add W range display on minimap
+- 老鼠: 增加'假如有目标要离开E范围强制E击杀'选项(仅针对AOE击杀), 增加'开R后自动切换目标假如当前目标可以E击杀'选项 | Twitch: add option to force E kill when a target is leaving E range (AOE kill only), add option to auto-switch target after R if current target can be E killed
+- 亚索: 修复清线Q抛错问题 | Yasuo: fixed LaneClear Q throw error
+## 活化剂优化 | Activator
+- 活化剂: 增加走砍优化-屏蔽普攻菜单 (每个英雄都需要单独设置, 默认全部关闭, 仅支持官方走砍/任意第三方可以完全接管官走的走砍) | Activator: add Orbwalker option - block basic attack menu (set per champion, default off, only supports official Orbwalker / third-party orbwalkers that fully take over official Orbwalker)

@@ -1,0 +1,16 @@
+# 2024.11.18
+## 通用功能 | General
+- 通用功能: 修复“Auto When Zhonya or Revive”失效的问题 | General: fix 'Auto When Zhonya or Revive' not work issue
+- 通用功能: 移除permashow中所有“Semi Key” | General: remove all 'Semi Key' in permashow
+- 通用功能: 优化插件帧率与性能 | General: improve Plugin FPS and Performance
+## 英雄优化 | Champions
+- 格雷福斯: 优化EQ连招施放位置，优化Q到墙体检查 | Graves: improve EQ combo cast position, improve Q to Wall Check
+- 金克丝: 优化连招E施放 | Jinx: improve combo E cast
+- 李青: 新增“绘制连招R状态”选项 | LeeSin: add 'Draw Combo R State' option
+- 波比: 优化E到墙体检查 | Poppy: improve E to Wall Check
+- 派克: 优化R预判施放 | Pyke: improve R Prediction cast
+- 塔里克: 修复连招攻击被动失效的问题 | Taric: fixed combo attack passive not work issue
+- 霞: 优化E预判检查 | Xayah: improve E prediction check
+## 活化剂优化 | Activator
+- 活化剂: 优化插件帧率与性能 | Activator: improve Plugin FPS and Performance
+- 活化剂: 修复关闭“Use Summoner Spell”后仍显示禁用状态或惩戒状态的问题 | Activator: fixed after turn off 'Use Summoner Spell' still render disable status or smite status issue

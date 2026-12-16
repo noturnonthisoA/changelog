@@ -1,0 +1,9 @@
+# 2025.04.01
+## 通用功能 | General
+## 英雄优化 | Champions
+- 飞机: W突进时现在会自动屏蔽攻击 | Corki: now will disable attack when W Dashing
+- 诺手: 现在R会计算所有符文的增益伤害+青龙刀的额外伤害 | Darius: now R will calculate all Runes and SpearOfShojin extra Damages
+- 奎因: 连招/骚扰 增加延长Q开关, 优化Q/E释放判定逻辑(避免在R的时候直接放), 增加屏蔽E释放按键, 增加'连招/骚扰/清线/逃跑'优先攻击被动目标 选项 | Quinn: Combo/Harass Q add 'Extend Q hit' option, improve Q/E Cast (check in R state), add 'Disable E Cast' key, add 'Combo/Harass/LaneClear/Flee' Force to Passive Target option
+- 轮子妈: 增加连招仅AQ选项, 增加自动Q当猫咪减速敌人选项 | Sivir: add 'Combo Q Only After AA' option, add 'Auto Q When Yuumi Slow Target' option
+- 老鼠: 优化斗魂模式下开大的目标判定(范围有人开R时禁止A果子) | Twitch: improve Arena Mode Attack Target logic (when R Active)
+## 活化剂优化 | Activator

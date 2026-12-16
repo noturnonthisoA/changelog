@@ -1,0 +1,13 @@
+# 2025.05.15
+## 通用功能 | General
+- 通用功能: 同步到25.10版本所有改动 | Update to 25.10 game patch change
+- 通用功能: 所有突进英雄现在会正确检查小法E的碰撞 | Now All Dash Champion will successful check Veigar E Collision
+## 英雄优化 | Champions
+- 安妮: 优化连招屏蔽普攻判定 | Annie: improve Combo Disable Attack Logic
+- 厄斐琉斯: 优化部分武器的Q技能释放判定 | Aphelios: improve some weapon Q Cast logic
+- 女警: 优化连招E安全人数判定 | Caitlyn: improve Combo E safely check
+- 皎月: 增加E闪R连招选项(ER以及E闪R现在都在单独菜单, 需要自行重新设置) | Diana: add E Flash R AoE Combo (now 'ER Combo' and 'E Flash R Combo' in single menu)
+- EZ: 修复部分抛错问题 | Ezreal: fixed some error throw issue
+- 瞎子: 优化回旋踢+R多人判定逻辑 | LeeSin: improve Insec + Multi R Logic
+- 波比: 修复击杀Q乱放问题 | Poppy: fixed KillSteal Q random cast issue
+## 活化剂优化 | Activator

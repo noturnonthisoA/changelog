@@ -1,0 +1,9 @@
+# 2024.08.27
+## 通用功能 | General
+- 通用功能: 所有支持英雄已添加无限火力逻辑 | General: added URF logic for all supported champions
+- 预判: 修复部分英雄计算错误问题 | Prediction: fixed calculation errors for some champions
+## 英雄优化 | Champions
+- 卢锡安: 增加无限火力单独连招逻辑 | Lucian: add separate URF combo logic
+## 活化剂优化 | Activator
+- 活化剂: '消失位置显示'仅在本地版本生效, 自动更新版本不带此功能, 增加阴影线圈显示颜色调整选项 | Activator: 'show missing position' only works in local version, not in auto-update version, add color adjustment option for shadow circle display
+- 活化剂: 斗魂->攻击瑟提 增加'判定范围内有敌方英雄则不攻击'选项 | Activator: Arena -> attack Sett: add 'do not attack if enemy champion in judgement range' option

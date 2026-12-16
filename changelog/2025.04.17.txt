@@ -1,0 +1,6 @@
+# 2025.04.17
+## 通用功能 | General
+- 通用功能: 同步到15.8游戏版本改动 | Update to 25.8 game patch change
+## 英雄优化 | Champions
+- 吴亦凡: 调整了一下正常控枪模式下的技能释放判定 (根据子弹数) | Aphelios: improve normal Control Gun mode for skillshot cast (will check on MainGun Ammo & Second Gun Ammo)
+## 活化剂优化 | Activator

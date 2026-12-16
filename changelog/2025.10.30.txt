@@ -1,0 +1,8 @@
+# 2025.10.30
+## 通用功能 | General
+- 技能格挡: 修复Neeko R + Heimerdinger E格挡 | SpellBlock: fixed Neeko R + Heimerdinger E Block
+- 目标选择: 修复无法关闭攻击无敌目标的问题 | TS: fixed attack invulnerable target cant be turn off issue
+## 英雄优化 | Champions
+- 卢锡安: 优化连招技能速度 | Lucian: improve Combo Spell Speed
+- 维克托: 优化E施放逻辑 | Viktor: improve E Cast logic
+## 活化剂优化 | Activator

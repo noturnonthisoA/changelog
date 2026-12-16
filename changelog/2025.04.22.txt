@@ -1,0 +1,7 @@
+# 2025.04.22
+## 通用功能 | General
+## 英雄优化 | Champions
+- 刀妹: 加快一部分的Q释放速度, 优化Q伤害计算 | Irelia: improve some Q cast Speed (a little), also improve Q damage calculate
+- 瞎子: 重构提多人逻辑, 重构回旋踢逻辑, 增加更多选项(Q/R/回旋踢), 更多详情自行查看菜单查看 | LeeSin: rewrite Mulit Kick Logic & Insec Logic, add more option on Q/R/Insec Menu
+- 永恩: 重构R多人逻辑(现在会精确判定E+R), 手动R现在也会判定E+R多人逻辑 | Yone: rewrite R Aoe Logic (now will calc with E cast), also Semi R Key will calc E + R hit logic
+## 活化剂优化 | Activator

@@ -1,0 +1,11 @@
+# 2024.08.29
+## 通用功能 | General
+- 通用功能: 同步到14.17版本游戏改动 | General: sync game changes from patch 14.17
+## 英雄优化 | Champions
+- 蜘蛛: 修复抛错问题 | Elise: fixed error throw issue
+- 卢锡安: 更好的无限火力E逻辑 | Lucian: better URF E logic
+- 剑姬: 无限火力Q优化释放判定 | Fiora: improve URF Q cast judgement
+- 船长: 移除调试信息 | Gangplank: remove debug info
+- 琪亚娜: 尝试修复抛错问题 | Qiyana: attempt to fix throw error
+- 小火龙: 增加'连招/骚扰使用延长Q命中敌人'选项, 优化W预判 | Smolder: add 'use extended Q to hit enemy in combo/Harass' option, improve W Prediction
+## 活化剂优化 | Activator

@@ -1,0 +1,11 @@
+# 2025.04.28
+## 通用功能 | General
+- 通用功能: 更新到25.09游戏版本改动 | Update to 25.09 game patch change
+## 英雄优化 | Champions
+- 飞机: R预判增加FX模式 (FX老师提供) | Corki: R Prediction Add 'FX Aio Mode' (From FxAio)
+- 格温: 增加屏蔽E使用按键 | Gwen: add 'Disable E Cast' keybind
+- 瞎子: 优化T多人/回旋踢判定, 增加部分设置选项(更多内容自行查看菜单) | LeeSin: improve R AoE Logic + Insec Logic (thanks Mike a tuns test feedback)
+- 狗子: 调整部分W使用判定逻辑 | Nasus: adjusted some W usage logic
+- 尼拉: 修复25.09游戏版本Q重置普攻失效问题 | Nilah: fixed latest game patch Q reset aa not work issue
+- 维克托: 增加连招Q多人情况下直接Q的选项 | Viktor: Combo Q add 'if Multi Target allow to Q another target' option
+## 活化剂优化 | Activator

@@ -1,0 +1,12 @@
+# 2024.07.09
+## 通用功能 | General
+## 英雄优化 | Champions
+- 寒冰: 现在'手动R按键'改变为2个(一个是根据目标选择去丢, 一个是反近战专用) | Ashe: 'manual R key' now has 2 keys (one casts at selected target, one dedicated anti-melee)
+- 蛇女: 增加支持 | Cassiopeia: add support
+- 皎月: 优化Q在敌人远离时的释放判定逻辑 | Diana: improve Q cast judgement logic when enemies are far away
+- EZ: 现在清线Q不计算普攻伤害, 只算Q直接去补刀, 快速Q清线模式现在激活后会增加文字提示 | Ezreal: LaneClear Q no longer counts AA damage, only Q direct LastHit; quick Q LaneClear mode now shows a text hint when activated
+- 死歌: 优化R的释放判定避免浪费 | Karthus: improve R cast judgement to avoid waste
+- 千珏: 优化连招E释放避免浪费 | Kindred: improve combo E cast to avoid waste
+- 小炮: 修复手动R按键释放失灵问题 | Tristana: fixed manual R key not casting
+- 泽丽: 增加'手动W按键', 增加'显示 R剩余时间'选项 | Zeri: add 'manual W key', add 'show R remaining time' option
+## 活化剂优化 | Activator

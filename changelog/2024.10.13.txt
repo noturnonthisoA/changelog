@@ -1,0 +1,10 @@
+# 2024.10.13
+## 通用功能 | General
+## 英雄优化 | Champions
+- 蜘蛛: 优化人形态E预判判定, 增加'连招人形态E惩'选项, 增加'手动人形态E闪按键', 增加'变成蜘蛛形态时尝试偷A一下'选项(仅敌人在适当范围内才生效) | Elise: improved human form E Prediction, added 'Combo human E Smite' option, added 'manual human E Flash' key, added 'try sneaky AA when transforming to spider' option (only within proper enemy range)
+- 金克斯: 优化W预判判定逻辑+参数 | Jinx: improved W Prediction logic + parameters
+- 卡莎: 优化按B回城进化判定逻辑, 增加E进化逻辑(手动按E/自动E都会自动进化技能) | Kaisa: improved B-recall evolve logic, added E evolve logic (manual E/auto E both auto-evolve skill)
+- 瞎子: 优化Q惩判定逻辑 | LeeSin: improved Q Smite logic
+- 豹女: 增加'逃跑人形态Q'选项, 调整连招豹形态W突进判定范围, 优化豹形态Q清野判定范围 | Nidalee: added 'escape human form Q' option, adjusted Combo cougar form W dash range, improved cougar Q JungleClear range
+- 滑板鞋: 优化Q预判参数, 优化AE的流畅度 | Kalista: improved Q Prediction parameters, improved AE smoothness
+## 活化剂优化 | Activator

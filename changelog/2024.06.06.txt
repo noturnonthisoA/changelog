@@ -1,0 +1,11 @@
+# 2024.06.06
+## 通用功能 | General
+- 通用功能: 预判优化大部分技能的释放速度 | General: Prediction: improve cast speed for most skills
+## 英雄优化 | Champions
+- 阿木木: 修复塔下Q显示错误问题 | Amumu: fixed wrong under-turret Q display
+- EZ: 修复不Q问题 | Ezreal: fixed Q not casting
+- 金克斯: 优化WE的预判数据 | Jinx: improve WE Prediction data
+- 萨米拉: 优化击杀E出塔判定 | Samira: improve Kill E leaving-turret logic
+- 塞拉斯: 修复艾克在对局时抛错问题 | Sylas: fixed Ekko throwing errors in-game
+- 泽拉斯: 优化Q蓄力判定逻辑, 优化Q释放时机(在W范围内优先W再Q, W范围外才是Q直接蓄力) | Xerath: improve Q charge logic and Q cast timing (prioritize W then Q within W range; outside W range, charge Q directly)
+## 活化剂优化 | Activator

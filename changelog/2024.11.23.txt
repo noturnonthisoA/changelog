@@ -1,0 +1,12 @@
+# 2024.11.23
+## 通用功能 | General
+- 通用功能: 本次更新改动较大。若有加载错误，请截图并在此反馈，谢谢。 | General: this update has a large changes. if there have any loading errors, please take a screenshot and report to here, thanks.
+- 通用功能: 修复Zhonya及其他特殊状态施放错误的问题 | General: fixed for Zhonya and other special state spell cast wrong issue
+- 通用功能: 现在所有按键permashow强制放置于新菜单（可选择哪些渲染到permashow） | General: now all key permashow force on a new menu (you can choice which one need to render in permashow)
+## 英雄优化 | Champions
+- 金克丝: 新增“Make W Cast More Slowly”选项（位于Prediction菜单） | Jinx: add 'Make W Cast More Slowly' option (in Prediction Menu)
+- 提莫: 新增“Semi R Key”，优化Q距离预判 | Teemo: add 'Semi R Key', improve q range pred
+- 图奇: 新增“JungleClear W”选项（默认关闭） | Twitch: add 'JungleClear W' option (default OFF)
+- 霞: 新增“Semi R Key”（默认未绑定，需要可自行设置） | Xayah: add 'Semi R Key' (default no key exist, if you need you can set it by yourself)
+- 泽丽: Control AA菜单新增“Always Use Q + AA to LaneClear”选项（默认关闭） | Zeri: Control AA Menu add 'Always Use Q + AA to LaneClear' option (default OFF)
+## 活化剂优化 | Activator

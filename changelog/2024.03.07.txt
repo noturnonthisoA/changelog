@@ -1,0 +1,9 @@
+# 2024.03.07
+## 通用功能 | General
+- 通用功能: 活化剂会在某些情况下导致游戏崩溃的问题 | General: fixed activator causing game crash in some cases
+- 通用功能: 活化剂净化移除束缚效果(蛇女W以及炼金W能触发此问题, 其他技能不会, 并无用处) | General: activator Cleanse removes Grounded (Cassiopeia W and Singed W trigger this; no other skills; not useful)
+## 英雄优化 | Champions
+- 泰坦: 修复在某些情况下会抛错的问题(不会影响脚本使用) | Nautilus: fixed throw error in some cases (does not affect script usage)
+- 小火龙: 修复出了火炮后会导致不Q跟不A人的问题 | Smolder: fixed not casting Q or auto attacking after Rapid Firecannon
+- 亚索: &剑姬格挡失效问题(3.0躲避) | Yasuo: fixed Fiora SpellBlock failure (3.0 dodge)
+## 活化剂优化 | Activator

@@ -1,0 +1,8 @@
+# 2024.10.11
+## 通用功能 | General
+## 英雄优化 | Champions
+- 吴亦凡: 增加显示子弹详情选项(屏幕顶部文字) | Aphelios: added bullet info display option (text at top of screen)
+- EZ: 优化连招W的释放判定(AA范围判定), 优化骚扰WQ释放判定逻辑(减少对非同一目标释放的问题) | Ezreal: improved Combo W cast logic (AA range check), improved Harass WQ cast logic (less casting on different targets)
+- 男枪: 移除EQ/QE连招选项(改为根据情况自动使用, 有概率会自动AQEA或者换弹EQ) | Graves: removed EQ/QE combo options (now used automatically based on situation; may auto AQEA or reload EQ)
+- 蛮子: 增加'有迅刃时无视连招E最小范围判定'选项 | Tryndamere: added 'ignore Combo E min range with Quickblades' option
+## 活化剂优化 | Activator

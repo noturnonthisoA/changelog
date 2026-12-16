@@ -1,0 +1,6 @@
+# 2024.09.09
+## 通用功能 | General
+## 英雄优化 | Champions
+- 卡萨丁: 新增支持 | Kassadin: add support
+- 烬: 优化W目标判定逻辑 | Jhin: improve W target judgement logic
+## 活化剂优化 | Activator

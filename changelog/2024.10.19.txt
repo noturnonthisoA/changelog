@@ -1,0 +1,12 @@
+# 2024.10.19
+## 通用功能 | General
+## 英雄优化 | Champions
+- 蛇女: 调整Q预判命中判定 | Cassiopeia: adjusted Q Prediction hit logic
+- EZ: 调整R命中率(现在近/中距离的命中率会比以前高, 远距离的话不保证命中情况, 有问题后续在调整) | Ezreal: adjusted R hit rate (higher at close/mid range now, long range not guaranteed; will tune later)
+- 男枪: 重写Q逻辑, 增加全新的Q菜单选项(多种Q释放判定), 修复上个版本男枪不会按照正常逻辑来释放Q/E的问题, 增加爆发按键(AQREW) | Graves: rewrote Q logic, added new Q menu options (multiple Q cast logics), fixed Graves not casting Q/E normally in last version, added burst key (AQREW)
+- 豹女: 连招豹形态增加击杀连招逻辑(自动判定), 逃跑Q增加豹形态Q使用, 清野人形态W增加等级使用判定 | Nidalee: added kill combo logic to cougar form Combo (auto), added cougar Q usage to escape Q, added level-based usage check to human form W JungleClear
+- 奥拉夫: 优化清野Q释放位置 | Olaf: improved JungleClear Q cast position
+- 发条: 修复AOE Q 抛错问题 | Orianna: fixed AOE Q throw error
+- 瑞兹: 修复部分低延迟用户会导致连招顺序错误问题, 增加连招/骚扰Q小兵进行拓展E命中选项 | Ryze: fixed combo order errors for low-latency users, added option to use Combo/Harass Q on minions for extended E hit
+- 阿萝拉: 修复W格挡模块抛错问题 | Aurora: fixed W SpellBlock module throw error
+## 活化剂优化 | Activator

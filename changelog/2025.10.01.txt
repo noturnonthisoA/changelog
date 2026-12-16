@@ -1,0 +1,9 @@
+# 2025.10.01
+## 通用功能 | General
+- 内置目标选择: 新增Select Tips Box选项（与Hanbot TS提示相同） | Internal TS: add Select Tips Box options (same with Hanbot TS tips)
+- 技能格挡: 修复部分法术格挡报错的问题 | SpellBlock: fixed some spell block error issue
+## 英雄优化 | Champions
+- 李青: 修复Multi R Cast后任意R会随机闪现的问题 | LeeSin: fixed after Multi R Cast it will random flash for any R issue
+- 锤石: 优化Q定身时施放 | Thresh: improve Q for immobile cast
+- 维克托: 优化E施放逻辑 | Viktor: improve E cast logic
+## 活化剂优化 | Activator

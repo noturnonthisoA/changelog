@@ -1,0 +1,12 @@
+# 2024.05.23
+## 通用功能 | General
+- 通用功能: 斗魂竞技场模式下, 所有英雄的技能释放速度加快100% | General: in Arena mode, all champions cast skills 100% faster
+- 通用功能: 格挡模块修复女警Q失效问题, 增加女警E格挡 | General: SpellBlock: fixed Caitlyn Q failing, add Caitlyn E blocking
+## 英雄优化 | Champions
+- 机器人: 修复不放Q的问题 | Blitzcrank: fixed Q not casting
+- 德莱文: 修复续Q释放会判定错误模式的问题, 优化捡斧头的判定范围 | Draven: fixed Q recast using the wrong mode, improve axe pickup range
+- 小炮: 修复打断技能R会强制吸过去的问题 | Tristana: fixed R interrupt forcing pull-in
+- 梦魇: RQ释放的判定更加频繁 | Nocturne: RQ cast checks are now more frequent
+## 活化剂优化 | Activator
+- 活化剂: 修复部分用户无法正常获取走砍按键的问题导致无法正常使用 | Activator: fixed some users not getting the Orbwalker key, preventing normal use
+- 活化剂: 自动中亚增加躲避技能菜单(需要搭配躲避3.0使用) | Activator: auto Zhonya's: add Evade skills menu (requires Evade 3.0)

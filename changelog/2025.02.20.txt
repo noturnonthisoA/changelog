@@ -1,0 +1,6 @@
+# 2025.02.20
+## 通用功能 | General
+- 通用功能: 同步更新到15.3-15.4双版本更新改动 | Update to 15.4 patch change
+- 格挡模块: 轮子妈E提高释放速度 | SpellBlock: for Sivir it will cast more faster with E block Spell..
+## 英雄优化 | Champions
+## 活化剂优化 | Activator

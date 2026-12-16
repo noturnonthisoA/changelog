@@ -1,0 +1,8 @@
+# 2024.12.19
+## 通用功能 | General
+## 英雄优化 | Champions
+- 女枪: 修改弹射Q的判定逻辑, 增加'切换目标'菜单(连招/清线快速切换目标刷新被动, 默认关闭) | MissFortune: changed bouncing Q logic, added 'switch target' menu (Combo/LaneClear quick target switch to refresh passive, off by default)
+- 发条: 修复R闪过慢的问题(连招&手动), 优化连招技能流畅衔接度 | Orianna: fixed slow R-Flash (Combo & manual), improved combo skill chaining smoothness
+- 瑞文: 修复普通骚扰模式下Q1突进失效问题 | Riven: fixed Q1 dash failing in normal Harass mode
+- 女警: 优化连招EW释放逻辑, 修复连招W仅AA范围内释放失效问题(并且改名为仅AWA) | Caitlyn: improved Combo EW cast logic, fixed Combo W 'only in AA range' not working (renamed to AWA only)
+## 活化剂优化 | Activator

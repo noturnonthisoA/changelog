@@ -1,0 +1,17 @@
+# 2024.05.27
+## 通用功能 | General
+- 通用功能: 重构底层框架调用, 优化整体性能+运行速度 | General: refactor low-level framework calls, improve overall performance and run speed
+- 通用功能: 目标选择优化一些细节判定 | General: Target Selection: improve some detail logic
+- 通用功能: 修复瞎子&萨米拉&亚索 加载出错问题 | General: fixed Lee Sin, Samira and Yasuo loading errors
+- 通用功能: 优化萨米拉远距离W释放判定, 优化远距离秒S的释放判定逻辑(加载第一次释放可能会失败, 后续不影响, 怕的话自己手动丢一次QE, 后面即可正常), 增加'显示秒S状态'选项 | General: improve Samira long-range W cast logic, improve long-range instant S logic (first cast after loading may fail, later ones are fine; manually use QE once if worried), add 'show instant S state' option
+- 通用功能: 优化死歌Q释放频率 | General: improve Karthus Q cast frequency
+## 英雄优化 | Champions
+- 萨米拉: 优化在加载躲避的情况下导致秒S有很多时候不正常执行的问题 | Samira: improve instant S often not executing when Evade is loaded
+- 梦魇: &格温&永恩的格挡释放时机会比之前的版本提早一些(避免格挡部分技能失败) | Nocturne: Gwen and Yone SpellBlock now triggers a bit earlier than before (to avoid failing to block some skills)
+- 皎月: 增加'击杀E'白名单使用列表, '连招E+AA击杀'改为开关调整, 增加'连招E+AA击杀判定敌人数'选项, 增加'连招E+R多人允许断E' 选项 | Diana: add 'Kill E' whitelist, change 'Combo E+AA kill' to a toggle, add 'Combo E+AA kill enemy count' option, add 'Combo E+R multi-target allows E cancel' option
+- 德莱文: 修复加载躲避后会抛错的问题(导致捡斧头会不正常运行) | Draven: fixed throw error after loading Evade (which broke axe pickup)
+- 死歌: 优化打断平A判定逻辑 | Karthus: improve AA interrupt logic
+- 金克斯: 优化切枪流畅度 | Jinx: improve switch gun smoothness
+- 卢锡安: 加快QW后腰取消速度 | Lucian: faster QW recovery cancel
+## 活化剂优化 | Activator
+- 活化剂: 重构底层框架调用, 优化整体性能+运行速度 | Activator: refactor low-level framework calls, improve overall performance and run speed

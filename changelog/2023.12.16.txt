@@ -1,0 +1,21 @@
+# 2023.12.16
+## 通用功能 | General
+- 通用功能: 1216-1 | General: 1216-1
+- 通用功能: 当猫咪附体的时候不会放技能的问题 | General: fixed skills not casting when Yuumi is attached
+- 通用功能: 技能格挡模块在某些时候会抛错的问题 | General: fixed SpellBlock module error throw in some cases
+- 通用功能: 格挡模块现在英雄名字也是显示中文 | General: SpellBlock module now also displays champion names in Chinese
+- 通用功能: 预判命中率 | General: improve Prediction hit rate
+- 通用功能: AA检测判定优化 | General: improve AA check judgement
+- 通用功能: 1216-2 | General: 1216-2
+- 通用功能: 预判命中率 | General: improve Prediction hit rate
+## 英雄优化 | Champions
+- 老鼠: 自动Q释放太慢的问题 | Twitch: fixed auto Q cast being too slow
+- EZ: &小炮 反钩子逻辑 | Ezreal: & Tristana anti-hook logic
+- 萨米拉: 秒S逻辑 | Samira: instant S logic
+- 塞纳: R逻辑 | Senna: R logic
+- 诺手: '连招EQ层数检测' 选项 | Darius: 'Combo EQ stack detection' option
+- 永恩: E2 格挡模块 | Yone: E2 SpellBlock module
+- 泽丽: 连招&清线也会Q果子了 (2v2模式) | Zeri: combo & LaneClear now also Q plants (2v2 mode)
+- EZ: W预判数据 | Ezreal: W Prediction data
+- 永恩: 连招W逻辑, 骚扰Q3逻辑(现在应该不会往敌人塔下Q了) | Yone: combo W logic, Harass Q3 logic (should no longer Q under enemy tower)
+## 活化剂优化 | Activator

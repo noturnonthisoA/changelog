@@ -1,0 +1,20 @@
+# 2026.01.21
+## 通用功能 | General
+## 英雄优化 | Champions
+- 阿卡丽: 技能逻辑优化；优化连招R2施法逻辑 | Akali: improve skill logic; improve Combo R2 cast logic
+- 厄斐琉斯: 技能逻辑优化；优化KS伤害检查；手动R施法更快 | Aphelios: improve skill logic; improve KS damage check; faster Semi R cast
+- 布里茨: Q预判数据优化 | Blitzcrank: improve Q Prediction data
+- 伊泽瑞尔: 技能逻辑优化；优化W逻辑 | Ezreal: improve skill logic; improve W logic
+- 艾瑞莉娅: 技能逻辑优化 | Irelia: improve skill logic
+- 金克丝: 优化连招QAQ重置逻辑；优化W预判 | Jinx: improve Combo QAQ reset logic; improve W Prediction
+- 卡莎: 技能逻辑优化 | Kaisa: improve skill logic
+- 卡尔萨斯: 技能逻辑优化 | Karthus: improve skill logic
+- 乐芙兰: 技能逻辑优化 | Leblanc: improve skill logic
+- 蕾欧娜: 技能逻辑优化 | Leona: improve skill logic
+- 拉克丝: 技能逻辑优化 | Lux: improve skill logic
+- 墨菲特: R技能AoE预判优化 | Malphite: improve R AoE Prediction
+- 韦鲁斯: 技能逻辑优化；Q充能优化 | Varus: improve skill logic; improve Q charge
+- 薇恩: 技能逻辑优化 | Vayne: improve skill logic
+- 亚索: 技能逻辑优化；新增EQ闪逻辑；优化清野E逻辑 | Yasuo: improve skill logic; add EQ Flash to forceTarget logic; improve JungleClear E logic
+- 泽丽: 技能逻辑优化 | Zeri: improve skill logic
+## 活化剂优化 | Activator

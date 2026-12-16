@@ -1,0 +1,7 @@
+# 2024.02.03
+## 通用功能 | General
+## 英雄优化 | Champions
+- 塞拉斯: 现在支持慧的R以及斯莫德的R窃取 | Sylas: now supports stealing Hwei R and Smolder R
+- 韦鲁斯: 优化AP模式的Q释放逻辑判定 | Varus: improve AP mode Q cast logic judgement
+- 赵信: 优化连招W释放逻辑 | XinZhao: improve combo W cast logic
+## 活化剂优化 | Activator

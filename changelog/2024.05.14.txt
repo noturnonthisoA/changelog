@@ -1,0 +1,7 @@
+# 2024.05.14
+## 通用功能 | General
+- 通用功能: 技能清线菜单增加'附近有敌人时不使用技能' 选项(默认关闭, 可以自己调整) | General: skill LaneClear menu: add 'don't use skills when enemies are nearby' option (off by default, adjustable)
+## 英雄优化 | Champions
+- 武器: &瞎子修复摸眼判定 | Jax: fixed Lee Sin ward-hop logic
+- 赛娜: 修复Q眼击杀或者Q眼打人逻辑失效问题 | Senna: fixed Q-ward kill and Q-ward hit logic failing
+## 活化剂优化 | Activator

@@ -1,0 +1,9 @@
+# 2024.07.07
+## 通用功能 | General
+- 预判: 优化圆形技能极限范围判定 | Prediction: improve circular skill max range judgement
+- 目标选择: '允许攻击无敌目标' 优化判定 | TargetSelector: improve judgement for 'allow attacking invulnerable targets'
+## 英雄优化 | Champions
+- EZ: 优化高技能急速情况下QAWA的流畅度 | Ezreal: improve QAWA smoothness at high ability haste
+- 卢锡安: 优化延长Q对突进目标的判定 | Lucian: improve extended Q judgement for dashing targets
+- 泽丽: Q增加'连招续R' 选项, 自动R增加详细菜单选项, 优化R检测防止空大 | Zeri: add 'combo continues R' option to Q, add detailed menu options for auto R, improve R check to avoid wasting R
+## 活化剂优化 | Activator

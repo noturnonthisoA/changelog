@@ -1,0 +1,20 @@
+# 2023.12.26
+## 通用功能 | General
+- 通用功能: 1226-1 | General: 1226-1
+- 通用功能: 目标选择模块, 此目标选择也会同时修改走砍的目标, 第一次使用请检查菜单的选项后自行稍微调整即可 | General: target selection module also changes the Orbwalker target; on first use, check the menu options and adjust slightly
+- 通用功能: 自动对无法移动目标释放技能模块对于锤石Q会导致乱放的问题 | General: fixed auto cast on immobile targets module causing random Thresh Q casts
+- 通用功能: 预判优化释放频率以及命中率 | General: improve Prediction cast frequency and hit rate
+- 通用功能: 1226-2 | General: 1226-2
+- 通用功能: 伤害预判模块释放 | General: damage Prediction module cast
+- 通用功能: 突进判定库当对面有小法的时候会抛错的问题 | General: fixed gapcloser judgement library throwing errors against Veigar
+- 通用功能: 自带目标选择FPS优化 | General: improve built-in target selection FPS
+## 英雄优化 | Champions
+- 男枪: & 格温 & 卢锡安 & 萨米拉 & 亚索 & 永恩 -> 增加 '允许直接突进' 选项 (无视突进位置是否有技能, 打开后会释放的更快) | Graves: & Gwen & Lucian & Samira & Yasuo & Yone -> add 'allow direct gapclose' option (ignore whether a skill is available at the gapclose location; casts faster when enabled)
+- 格温: 增加 '连招 R 多人' 选项, 优化清野E逻辑, 优化Q的伤害计算判定 | Gwen: add 'combo R multiple targets' option, improve JungleClear E logic, improve Q damage calculation judgement
+- 尼菈: 优化连招R逻辑判定, 增加 '连招W' 选项 (判定敌人数量以及范围) | Nilah: improve combo R logic judgement, add 'combo W' option (checks enemy count and range)
+- 韦鲁斯: 的Q技能优化释放判定 | Varus: improve Q cast judgement
+- 滑板鞋: '临死前E' 逻辑 | Kalista: 'E before death' logic
+- 凯隐: 连招R逻辑 | Kayn: combo R logic
+- 尼菈: 连招W释放判定 | Nilah: combo W cast judgement
+- 老鼠: '临死前E' 逻辑 | Twitch: 'E before death' logic
+## 活化剂优化 | Activator

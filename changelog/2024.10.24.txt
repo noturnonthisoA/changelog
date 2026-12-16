@@ -1,0 +1,10 @@
+# 2024.10.24
+## 通用功能 | General
+## 英雄优化 | Champions
+- 菲奥娜: SpellBlock模块新增“使用QW格挡”选项 | Fiora: SpellBlock Module Add "Use QW Block" option
+- 艾瑞莉娅: 优化AoE E预判 | Irelia: Improve AoE E Prediction
+- 金克丝: 优化切换武器后漏掉部分攻击的问题 | Jinx: Improve After Switch Gun will miss some attack issue
+- 卡尔萨斯: 优化清野Q预判 | Karthus: Improve JungleClear Q Prediction
+- 卢锡安: E模式新增“Kite Mode”替换“Closer Enemy(Short)” | Lucian: E Mode Add 'Kite Mode' to replace 'Closer Enemy(Short)'
+- 塞拉斯: 修复R窃取优先级失效的问题 | Sylas: fixed R Steal Priority not work issue
+## 活化剂优化 | Activator

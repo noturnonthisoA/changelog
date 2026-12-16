@@ -1,0 +1,5 @@
+# 2023.10.03
+## 通用功能 | General
+- 通用功能: 修复泽丽加载失败 | General: fixed Zeri load failure
+## 英雄优化 | Champions
+## 活化剂优化 | Activator

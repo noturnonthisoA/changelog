@@ -1,0 +1,15 @@
+# 2024.09.18
+## 通用功能 | General
+- 核心: 现在所有英雄的清线逻辑都会同时计算敌方召唤物+敌方小兵 | Core: all champions' LaneClear logic now counts both enemy summons and enemy minions
+- 目标选择: 修复自带目标选择的'攻击无敌目标'失效问题 | TargetSelector: fixed 'allow attacking invulnerable targets' failing on champions with built-in target selection
+## 英雄优化 | Champions
+- 机器人/锤石: Q菜单增加'预判参数模式'选项, 可以根据自身游戏情况来进行选择哪一种Q的预判模式来适应当前对局 | Blitzcrank & Thresh: add 'Prediction parameter mode' option to Q menu, choose which Q Prediction mode fits your current match
+- 锤石: 修复2v2模式下不A果子问题 | Thresh: fixed not attacking plants in 2v2 mode
+- 蛇女/发条: 修复开启'防止空大'选项后, R闪功能无效问题 | Cassiopeia & Orianna: fixed R-Flash not working with 'prevent missed R' option enabled
+- 武器: 增加'允许塔下Q'按键, 增加'显示塔下Q状态'选项 | Jax: added 'allow Q under tower' key, added 'show Q under tower status' option
+- 烬: 增加'击杀W 仅不在攻击范围内'选项 | Jhin: added 'W on kill only when not in attack range' option
+- 卡莎: 移除'秒进化按键', 现在只要按一下B就会自动进化技能, 无需其他设置 | Kaisa: removed 'instant evolve key', now pressing B auto-evolves skill without other setup
+- 妖姬: 修复击杀E抛错问题, 增加W/RW突进墙体判定检测, 增加W/RW剩余时间显示 | Leblanc: fixed E-on-kill throw error, added W/RW dash wall detection, added W/RW remaining time display
+- 豹女: 清野人形态W现在只会根据预判位置释放 | Nidalee: JungleClear human form W now only casts at predicted position
+- 剑姬: 格挡模块单独增加'格挡直接RW'选项 | Fiora: added 'SpellBlock direct RW' option to SpellBlock module
+## 活化剂优化 | Activator

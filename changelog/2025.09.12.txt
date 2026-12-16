@@ -1,0 +1,6 @@
+# 2025.09.12
+## 通用功能 | General
+- 通用功能: 为TwsitedFate R新增定身时施放（包括Sylas R窃取） | General: add Immobile cast for TwsitedFate R (include Sylas R steal)
+## 英雄优化 | Champions
+- 艾瑞莉娅: 优化E施放预判 | Irelia: improve E Cast pred
+## 活化剂优化 | Activator

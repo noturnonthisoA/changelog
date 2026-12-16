@@ -1,0 +1,18 @@
+# 2024.02.23
+## 通用功能 | General
+- 通用功能: 格挡模块对于特殊技能血量检测失效问题(导致不格挡) | General: fixed SpellBlock health check failing on special skills (causes no block)
+- 通用功能: 击杀模块判定现在对于机器人的被动检测计算更加准确 | General: kill module judgement now calculates Blitzcrank passive more accurately
+- 通用功能: 格挡模块对于特殊技能血量检测失效问题(导致不格挡) | General: fixed SpellBlock health check failing on special skills (causes no block)
+- 通用功能: 击杀模块判定现在对于机器人的被动检测计算更加准确 | General: kill module judgement now calculates Blitzcrank passive more accurately
+## 英雄优化 | Champions
+- 女枪: 骚扰延长Q再度优化 | MissFortune: improve Harass delayed Q again
+- 发条: 逻辑优化 | Orianna: improve logic
+- 萨米拉: 现在开R的时候默认屏蔽躲避(经测试躲避会导致开R的时候抽搐) | Samira: dodge is now disabled by default while R is active (tests show dodge causes stutter when casting R)
+- 卡牌: 增加手动Q按键 | TwistedFate: add manual Q key
+- 永恩: 优化塔下Q3检测判定 | Yone: improve under-turret Q3 check judgement
+- 女枪: 骚扰延长Q再度优化 | MissFortune: improve Harass delayed Q again
+- 发条: 逻辑优化 | Orianna: improve logic
+- 萨米拉: 现在开R的时候默认屏蔽躲避(经测试躲避会导致开R的时候抽搐) | Samira: dodge is now disabled by default while R is active (tests show dodge causes stutter when casting R)
+- 卡牌: 增加手动Q按键 | TwistedFate: add manual Q key
+- 永恩: 优化塔下Q3检测判定 | Yone: improve under-turret Q3 check judgement
+## 活化剂优化 | Activator

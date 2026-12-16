@@ -1,0 +1,7 @@
+# 2024.04.20
+## 通用功能 | General
+- 通用功能: 格挡模块优化一些判定逻辑, 修复在某些情况下失效 | General: SpellBlock: improve some logic, fix failure in certain cases
+## 英雄优化 | Champions
+- 滑板鞋: 优化Q释放逻辑, 修复E野怪血量判定错误问题 | Kalista: improve Q cast logic, fixed E jungle monster HP judgement error
+- 琪亚娜: 增加'连招 R'按键(总开关, 控制所有连招R的释放), 增加'额外墙体检测范围'选项(可以自行设置来防止某些情况下空大) | Qiyana: add 'Combo R' key (master toggle for all Combo R casts), add 'extra wall detection range' option (customize to prevent missed ults)
+## 活化剂优化 | Activator

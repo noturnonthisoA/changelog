@@ -1,0 +1,15 @@
+# 2024.07.23
+## 通用功能 | General
+- 格挡模块: 修复卡米尔Q格挡失效问题 | SpellBlock: fixed Camille Q SpellBlock not working
+- 预判: 优化命中判定, 修复新路径预判模式会让脚本错误释放问题 | Prediction: improve hit judgement, fixed wrong casts caused by new path Prediction mode
+## 英雄优化 | Champions
+- 阿萝拉: 优化Q的预判 | Aurora: improve Q Prediction
+- 亚飞: 手动R现在可以自由设置只允许哪一把枪释放 | Aphelios: manual R can now freely set which gun may cast it
+- 刀妹: 优化两种模式的E预判释放 | Irelia: improve E Prediction cast for both modes
+- 瞎子: 优化回旋踢Q兵T人的判定速度 | LeeSin: improve kick-Q-minion-into-champion judgement speed
+- 莉莉娅: 优化WE预判 | Lillia: improve WE Prediction
+- 锤石: 优化Q以及E的释放判定逻辑, 现在会更加契合实际情况去判定先Q还是先E, 修复Q途中会直接E的问题 | Thresh: improve Q and E cast judgement logic, now better decides Q vs E order, fixed casting E during Q
+- 老鼠: 增加'自动Q隐身判定范围'滑条 | Twitch: add 'auto Q stealth judgement range' slider
+## 活化剂优化 | Activator
+- 活化剂: 优化血量预判的计算, 目前可以计算的更加准确一些 | Activator: improve health Prediction calculation, now more accurate
+- 活化剂: 修复部分用户崩溃问题 | Activator: fixed crash for some users

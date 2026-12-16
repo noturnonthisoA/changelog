@@ -1,0 +1,11 @@
+# 2025.02.19
+## 通用功能 | General
+## 英雄优化 | Champions
+- 金克斯: 优化R碰撞检测逻辑(现在会正常检测小丑R等召唤物判定), 优化QAQ切换在某些情况下会导致稍微磁吸的问题 | Jinx: improve R Collision Check (for some pets check), improve QAQ switch in some case will make champion magnet issue
+- 泰坦: 增加'最小Q范围'选项 | Nautilus: add 'Cast Min Range' option
+- 豹女: 优化Q预判 | Nidalee: improve Q prediction
+- 狮子狗: 增加连招'优先W'模式, 增加'跳跃时尝试更快的取消后腰'选项 | Rengar: add Combo AP Rengar Mode(Combo Mode -> W), add 'Try to More Faster to Cancel Jump Animation' option
+- 岩雀: 增加'人性化磁吸Q'选项 | Taliyah: add 'Humanizer Stick Q' option
+- 吸血鬼: 增加'开W后屏蔽躲避'选项 | Vladimir: add 'Disable Evade when W Active' option
+- 亚索: 优化连招E目标判定逻辑 | Yasuo: improve Combo E Target Search logic
+## 活化剂优化 | Activator

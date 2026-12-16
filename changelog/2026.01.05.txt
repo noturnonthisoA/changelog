@@ -1,0 +1,19 @@
+# 2026.01.05
+## 通用功能 | General
+## 英雄优化 | Champions
+- 机器人: 更换Q预判参数 | Blitzcrank: change Q Prediction parameters
+- 发条: 优化QR多人预判 | Orianna: improve QR multi-target Prediction
+- 瑞兹: 优化连招E小兵溅射逻辑 | Ryze: improve combo E minion splash logic
+- 亚恒: 优化E释放预判 | Zaahen: improve E cast Prediction
+- 亚飞: 修复抛错问题, 优化绿刀BUFF攻击目标切换逻辑 | Aphelios: fixed throw error, improve green gun buff attack target switching
+- 轮子妈: E格挡释放会更加的极限 | Sivir: E SpellBlock cast now more precise
+- VN: 连招E钉墙现在会更加的频繁 | Vayne: combo E wall-stun now more frequent
+- 滑板鞋: BUG模式移动到被动菜单(跳跃模式), 重做BUG双跳逻辑(触发会更加频繁) | Kalista: moved BUG mode to Passive menu (jump mode), reworked BUG double jump logic (triggers more often)
+- 萨米拉: 重写秒S判定逻辑 | Samira: rewrite instant S logic
+- 塞纳: 优化连招Q逻辑(对于AA目标) | Senna: improve combo Q logic (for AA target)
+- 薇恩: 修复海克斯大乱斗中拿了某些增加攻击距离的天赋后会不放E的问题 | Vayne: fixed not casting E in Hex ARAM after taking certain attack range augments
+- 泽丽: 优化手动W按键目标获取, 优化QAA逻辑, 现在QAA任意目标会更加流畅, 优化各种延迟下的Q补刀计算 | Zeri: improve manual W keybind target acquisition, improve QAA logic, now QAA on any target is smoother, improve Q LastHit calculation under various delays
+- 塞拉斯: 优化永恩R多人的释放判定 | Sylas: improve Yone R multi-target cast logic
+- 亚索: 优化E逻辑, 移动部分EQ选项到E菜单, 增加Q3清线开关, 优化R逻辑 | Yasuo: improve E logic, moved some EQ options to E menu, add Q3 LaneClear toggle, improve R logic
+## 活化剂优化 | Activator
+- 活化剂: 虚弱增加自动对突进目标使用选项, 中亚的状态刷新频率会更加频繁 | Activator: add option to auto-use Exhaust on gapclosing targets, Zhonya's state refresh will be more frequent

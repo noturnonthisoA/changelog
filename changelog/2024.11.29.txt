@@ -1,0 +1,12 @@
+# 2024.11.29
+## 通用功能 | General
+## 英雄优化 | Champions
+- 寒冰: 优化R预判 | Ashe: improve R Prediction
+- 金克斯: 增加'强制切换到火炮'按键(按住后无论任何情况都会强制火炮, 需要自己设置按键) | Jinx: Add 'Force on Rocket State' key (after hold on it will keep on Rocter state in all case, need yourself set the keybind)
+- 瞎子: 优化Q预判, 修复回旋踢在某些情况下不会工作的问题(近距离下会优先使用摸眼W闪T回[非强制]), 优化回旋踢的T回目标位置判定, 修复W闪偶尔失效的问题, 现在回旋踢可以跟连招一起按(他会正常运行逻辑) | LeeSin: improve Q Prediction, fixed Insec not work in some case, improve Insec back Position calculate, fixed 'W Flash Key' not work in some case issue, now Insec Key can press with Combo Key (still work)
+- 小火龙: 稍微提高了一下延长Q的预判释放速度 | Smolder: now Extend Q cast rate have little improve
+- 劫: 稍微提高了一下连招/骚扰的技能释放速度 | Zed: now Combo/Harass run more fast
+## 活化剂优化 | Activator
+- 活化剂: 移除野区监控 (请使用官方版本 已经一致) | Remove 'Jungle Tracker' (use Hanbot Awareness one enough)
+- 净化: 增加'负面状态过期时间'滑条 (不会修改者别乱动, 否则会导致不净化) | Cleanese: add 'Debuff Expire Time >= x' option
+- 经验检测: 修复某些情况下乱显示的问题+一些细节的优化判定避免错误提示 | ShareExpensive: fixed it render wrong in some case, also improve some judgement logic to avoid calc wrong

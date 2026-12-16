@@ -1,0 +1,6 @@
+# 2024.09.14
+## 通用功能 | General
+- 预判: 优化衔接控制后的释放位置(例如机器Q, 锤石Q等技能, 但是并没有详细测试, 有问题反馈) | Prediction: improve cast position after chaining control (e.g. Blitz Q, Thresh Q, not fully tested, report issues)
+## 英雄优化 | Champions
+- 老鼠: 移除隐身回城按键(改为开关) | Twitch: remove stealth recall key (changed to toggle)
+## 活化剂优化 | Activator

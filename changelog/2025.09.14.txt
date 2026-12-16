@@ -1,0 +1,20 @@
+# 2025.09.14
+## 通用功能 | General
+- General: 厄斐琉斯：更新“小秋”个人资料 | General: Aphelios: updated "Xiaoqiu" profile
+- General: 金克丝：优化W技能预测 | General: Jinx: improved W Prediction
+- General: 卡莎：优化W技能预测 | General: Kai'Sa: improved W Prediction
+- General: 梅尔：提升Q技能施放速度 | General: Mel: increased Q cast speed
+- General: 奈德丽：优化豹W技能预测 | General: Nidalee: improved cougar W Prediction
+- General: 希维尔：添加“Q预判模式”选项 | General: Sivir: added 'Q Prediction mode' option
+- General: 韦鲁斯：重做Q/E技能施放逻辑 | General: Varus: reworked Q/E cast logic
+- General: 云阿娜：优化W技能预测 | General: Yunara: improved W Prediction
+## 英雄优化 | Champions
+- 厄斐琉斯: 更新“XiaoQiu”配置文件 | Aphelios: update 'XiaoQiu' profile
+- 金克丝: 优化W预判 | Jinx: improve W Prediction
+- 卡莎: 优化W预判 | Kaisa: improve W Prediction
+- 梅尔: 优化Q施放速度 | Mel: improve Q Cast Speed
+- 奈德丽: 优化Cougar W施放预判 | Nidalee: improve Cougar W Cast Prediction
+- 希维尔: 新增“Q Prediciton Mode”选项 | Sivir: add 'Q Prediciton Mode' option
+- 韦鲁斯: 重做Q/E施放逻辑 | Varus: rework Q/E Cast logic
+- 芸阿娜: 优化W预判 | Yunara: improve W Prediction
+## 活化剂优化 | Activator

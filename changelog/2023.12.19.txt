@@ -1,0 +1,11 @@
+# 2023.12.19
+## 通用功能 | General
+- 通用功能: 1219-1 | General: 1219-1
+- 通用功能: 最后一个版本会导致预判释放技能很慢或者不放的问题 | General: fixed last version causing Prediction skills to cast very slowly or not at all
+- 通用功能: 1219-2 | General: 1219-2
+- 通用功能: 预判命中率提升(测试人员反馈说比上个版本好) | General: improve Prediction hit rate (testers report better than last version)
+## 英雄优化 | Champions
+- 韦鲁斯: 连招速度加快 | Varus: increase combo speed
+- 永恩: 清线Q逻辑 | Yone: LaneClear Q logic
+- 韦鲁斯: Q现在会检测风墙 | Varus: Q now detects wind wall
+## 活化剂优化 | Activator

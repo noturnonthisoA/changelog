@@ -1,0 +1,6 @@
+# 2024.10.27
+## 通用功能 | General
+## 英雄优化 | Champions
+- 艾克: 重写连招Q/E逻辑，新增“使用Hextech Rocketbelt爆发连招”选项（会自动禁用激活器中HR的使用逻辑） | Ekko: rewrite combo q/e logic, added 'Use Hextech Rocketbelt to Burst Combo' option (it will auto disable any activator HR usage logic)
+- 卢锡安/薇恩: 风筝模式更流畅 | Lucian/Vayne: more smooth Kite Mode
+## 活化剂优化 | Activator

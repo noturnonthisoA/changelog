@@ -1,0 +1,17 @@
+# 2024.05.13
+## 通用功能 | General
+- 通用功能: 全面适配2v2模式 | General: full support for 2v2 mode
+- 通用功能: 格挡模块所有躲避的技能增加'有闪现时不格挡此技能' 选项 | General: SpellBlock: add 'don't block this skill while Flash is ready' option for all evaded skills
+## 英雄优化 | Champions
+- 机器人: Q预判优化 | Blitzcrank: improve Q Prediction
+- 锤石: Q预判调整, 现在出手速会更加快 | Thresh: adjust Q Prediction, cast is now faster
+- 武器: 优化逃跑摸眼判定 | Jax: improve escape ward-hop logic
+- 滑板鞋: 修复开启'集中取消E后腰'选项后会导致清线E失效问题 | Kalista: fixed enabling 'focus-cancel E recovery' breaking LaneClear E
+## 活化剂优化 | Activator
+- 活化剂: 物品使用增加 '狂风之力', '永霜', '海克斯科技枪刃', '涡轮炼金罐', '石像鬼石板甲', '至高天诺言', '幸运骰子' 使用逻辑(2v2专属) | Activator: add item usage logic for Galeforce, Everfrost, Hextech Gunblade, Turbo Chemtank, Gargoyle Stoneplate, Empyrean Promise, Loaded Dice (2v2 only)
+- 活化剂: 修复物品获取在2v2模式下有可能失效的问题 | Activator: fixed item detection potentially failing in 2v2
+- 活化剂: 修复2v2下在某些情况下可能导致崩溃的问题 | Activator: fixed crash under certain conditions in 2v2
+- 活化剂: 自动进草插眼已适配2v2的饰品使用 | Activator: auto brush ward now works with 2v2 trinkets
+- 活化剂: 2v2模式下会正常获取友军的判定逻辑(避免获取到其他单位导致菜单臃肿) | Activator: 2v2 mode now correctly detects allies (avoid other units bloating the menu)
+- 活化剂: 自动插眼灯笼增加'仅附近有敌人能点到时才插眼' 选项 | Activator: auto ward lantern: add 'only ward when nearby enemies can click it' option
+- 活化剂: 修复新增的物品反突进导致出错的bug问题 | Activator: fixed errors caused by newly added item gapclosers

@@ -1,0 +1,18 @@
+# 2024.02.10
+## 通用功能 | General
+- 通用功能: 慢速预判的一些判定逻辑 | General: judgement logic for slow Prediction
+- 通用功能: 极限距离A人拉扯判定 | General: max range AA kite judgement
+- 通用功能: 慢速预判的一些判定逻辑 | General: judgement logic for slow Prediction
+- 通用功能: 极限距离A人拉扯判定 | General: max range AA kite judgement
+## 英雄优化 | Champions
+- 萨米拉: 秒S开关打开后会更频繁的释放技能(更多逻辑去尝试秒S) | Samira: after enabling instant S switch, skills will be cast more frequently (more logic tries instant S)
+- 女枪: 延长Q逻辑优化 | MissFortune: improve delayed Q logic
+- 滑板鞋: 的BUG选项现在仅当高攻速的时候才生效 | Kalista: the BUG option now only takes effect at high attack speed
+- 武器: 逃跑Q优化摸眼速度 | Jax: escape Q optimizes ward hop speed
+- 船长: E预判优化 | Gangplank: improve E Prediction
+- 萨米拉: 秒S开关打开后会更频繁的释放技能(更多逻辑去尝试秒S) | Samira: after enabling instant S switch, skills will be cast more frequently (more logic tries instant S)
+- 女枪: 延长Q逻辑优化 | MissFortune: improve delayed Q logic
+- 滑板鞋: 的BUG选项现在仅当高攻速的时候才生效 | Kalista: the BUG option now only takes effect at high attack speed
+- 武器: 逃跑Q优化摸眼速度 | Jax: escape Q optimizes ward hop speed
+- 船长: E预判优化 | Gangplank: improve E Prediction
+## 活化剂优化 | Activator

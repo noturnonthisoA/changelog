@@ -1,0 +1,6 @@
+# 2025.04.07
+## 通用功能 | General
+- 通用功能: 最新核心仍有部分问题, 目前仍在排查问题中 | General: latest core still has some issues, currently investigating
+## 英雄优化 | Champions
+- 诺手: 移除青龙刀额外伤害检测(官方核心BUG, 等待官方修复后再恢复) | Darius: removed Spear of Shojin bonus damage check (official core bug, restore after official fix)
+## 活化剂优化 | Activator

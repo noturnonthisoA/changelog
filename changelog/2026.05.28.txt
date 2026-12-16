@@ -1,0 +1,15 @@
+# 2026.05.28
+## 通用功能 | General
+## 英雄优化 | Champions
+- 艾尼维亚: 技能逻辑优化 | Anivia: improve skill logic
+- 伊泽瑞尔: 技能逻辑优化 | Ezreal: improve skill logic
+- 普朗克: 新增Prediction设置菜单；优化桶子连接计算逻辑 | Gangplank: add Prediction settings menu; improve barrel chain calculation
+- 杰斯: 新增"纯粹主义者"符文支持；重构Q/W/E技能伤害计算；优化EQ连招延迟计算，集成新预判系统；优化控制攻击节奏；优化E技能释放条件判断；重构R技能切换逻辑，支持更多智能切换场景；新增防御塔下/血量斩杀等智能判断 | Jayce: add "Purist" augment support; rework Q/W/E skill damage calculation; improve EQ combo delay calculation and integrate new Prediction system; improve control attack timing; improve E cast condition check; rework R weapon switch logic supporting more smart switching scenarios; add smart checks for under turret/low health execute
+- 烬: 技能逻辑优化 | Jhin: improve skill logic
+- 梅尔: 技能逻辑优化 | Mel: improve skill logic
+- 斯莫德: 技能逻辑优化 | Smolder: improve skill logic
+- 薇古丝: 技能逻辑优化 | Vex: improve skill logic
+- 弗拉基米尔: 技能逻辑优化 | Vladimir: improve skill logic
+- 赵信: 技能逻辑优化 | XinZhao: improve skill logic
+- 亚恒: 技能逻辑优化 | Zaahen: improve skill logic
+## 活化剂优化 | Activator

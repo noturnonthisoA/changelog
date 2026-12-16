@@ -1,0 +1,10 @@
+# 2025.04.16
+## 通用功能 | General
+- 通用功能: 青龙刀伤害计算问题官方已修复, 现在回调到老的计算方案 | recover 'Spear of Shojin' damage calculate logic (OFFICIAL FIXED)
+- 通用功能: 所有支持技能推塔的英雄现在也会对水晶等建筑释放 | now all support BuildClear champion also work on inhib or nexus
+- 通用功能: 格挡模块增加一些缺少的技能格挡 | SpellBlock add some miss spell to block
+## 英雄优化 | Champions
+- 吴亦凡: 调整Q预判参数, 重写卡三刀逻辑, 现在即使关闭也不会强制卡三刀, 重写正常情况下的切刀逻辑 | Aphelios: change Q prediction data, fully rewrite Control Gun logic
+- 卡密尔: 优化W释放逻辑, 调整击杀W判定释放逻辑避免浪费, 修复清线Q释放频率低的问题, 优化连招Q3释放判定逻辑 | Camille: improve combo W cast logic + ks w cast logic, fixed laneclear q not work well issue, improve Combo Q3 cast logic
+- 刀妹: 优化Q伤害计算 | Irelia: improve Q damage calculate
+## 活化剂优化 | Activator

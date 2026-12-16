@@ -1,0 +1,13 @@
+# 2024.07.31
+## 通用功能 | General
+- 格挡模块: 修复格挡某些技能会抛错的问题 | SpellBlock: fixed throw error when SpellBlock blocks some skills
+## 英雄优化 | Champions
+- 阿克尚: 连招E增加突进安全检测逻辑(避免E到一些无法移动的位置) | Akshan: add dash safety check to combo E (avoid E into unwalkable spots)
+- 船长: 修复不A/Q桶问题, 优化桶子爆炸判定, 优化火刀/磁吸的走位判定逻辑 | Gangplank: fixed not AA/Q barrel, improve barrel explosion judgement, improve fire blade/magnet movement judgement
+- 刀妹: 增加'塔下Q'开关显示 | Irelia: add 'under-turret Q' toggle display
+- 潘森: 加快爆发连招的速度, 修复短Q释放过快导致伤害丢失的问题, 修复'连招E'开关失效问题 | Pantheon: speed up burst combo, fixed damage loss from short Q casting too fast, fixed 'combo E' toggle not working
+- 鳄鱼: 自己闪现后连招会按照你当前预想的逻辑来进行连招(避免浪费) | Renekton: after own Flash, combo follows your current intended logic (avoid waste)
+- 锤石: 优化Q的一些预判判定逻辑 | Thresh: improve some Q Prediction judgement logic
+- 劫: 优化Q的预判判定, 优化'连招RW'的释放判定位置来优先打最大伤害, 优化骚扰W释放位置(更容易打更多伤害), 增加'骚扰时使用Q补刀'选项, 增加 '连招R 仅R左键选择的目标'选项 | Zed: improve Q Prediction judgement, improve 'combo RW' cast position to prioritize max damage, improve Harass W cast position (more damage), add 'use Q LastHit during Harass' option, add 'combo R only on left-click selected target' option
+## 活化剂优化 | Activator
+- 活化剂: 尝试修复崩溃问题 | Activator: attempt to fix crash

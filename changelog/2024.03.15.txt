@@ -1,0 +1,6 @@
+# 2024.03.15
+## 通用功能 | General
+- 通用功能: 活化剂 3.8 | General: Activator 3.8
+- 通用功能: 现在物品使用会调用另外单独的接口 不会被英雄脚本影响导致无法正常释放 | General: item usage now calls a separate interface so champion scripts cannot block casting
+## 英雄优化 | Champions
+## 活化剂优化 | Activator

@@ -1,0 +1,24 @@
+# 2023.12.30
+## 通用功能 | General
+- 通用功能: 1230-1 | General: 1230-1
+- 通用功能: 1229-2 | General: 1229-2
+- 通用功能: 预判增加一些内置逻辑来优化判定 | General: add built-in Prediction logic to improve judgement
+- 通用功能: 目标选择现在支持老走砍 | General: target selection now supports old Orbwalker
+## 英雄优化 | Champions
+- 岩雀: 支持 | Taliyah: support
+- 机器人: 以及 派克 会优先Q已选择目标 | Blitzcrank: and Pyke now prioritizes Q on selected target
+- 派克: 增加 '只释放满蓄力Q'按键 | Pyke: add 'only cast full-charge Q' keybind
+- 韦鲁斯: 的Q释放速度加快 | Varus: faster Q cast
+- 霞: 的E现在会检测风墙的判定 | Xayah: E now detects wind wall judgement
+- 岩雀: 需要等待官方修复BUG后才能发布, 目前没法发(因为没法控制W抬的方向) | Taliyah: must wait for official bug fix before release; cannot release now (cannot control W knock-up direction)
+- 寒冰: 支持 | Ashe: support
+- 格温: '连招 R AOE' 释放时会目标比设置少的问题 | Gwen: fixed 'combo R AOE' hitting fewer targets than set
+- 派克: '连招E闪' 释放时会目标比设置少的问题 | Pyke: fixed 'combo E flash' hitting fewer targets than set
+- 光辉: W&赛娜R&锤石W 保护队友有时候会随便丢的问题 | Lux: fixed W & Senna R & Thresh W sometimes randomly cast for teammate protection
+- 男枪: &格温&武器&卢锡安&锤石&赵信&永恩 现在会检测突进终点防止突进途中会有一些技能打断 | Graves: & Gwen & Jax & Lucian & Thresh & Xin Zhao & Yone now check gapclose endpoint to prevent skills interrupting during gapclose
+- 赛娜: 增加 '逃跑W' 以及 '逃跑E' 使用 | Senna: add 'escape W' and 'escape E' usage
+- 锤石: E 反突进逻辑 | Thresh: E AntiGapcloser logic
+- 泽拉斯: W&E预判优化, 现在清线Q会蓄力到最大范围才释放(命中更多小兵优先) | Xerath: improve W & E Prediction; LaneClear Q now charges to max range before casting (prioritizes hitting more minions)
+- 瑟提: '连招E眩晕'敌人逻辑优化 | Sett: improve 'combo E stun' enemy logic
+- 霞: 的E判定宽度增大 | Xayah: increased E judgement width
+## 活化剂优化 | Activator

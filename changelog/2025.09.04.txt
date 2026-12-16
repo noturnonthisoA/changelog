@@ -1,0 +1,8 @@
+# 2025.09.04
+## 通用功能 | General
+## 英雄优化 | Champions
+- 厄斐琉斯: 修复部分特殊情况下不施放Q的问题，优化Infernum Q预判 | Aphelios: fixed in some special case it wont be cast q issue, improve Infernum Q pred
+- 塞拉斯: 新增“Semi W Key”选项 | Sylas: add 'Semi W Key' option
+- 芸阿娜: 优化W预判，新增爆发连招逻辑（更多细节请查看菜单），并优化连招W施放逻辑 | Yunara: improve W pred, add Burst Combo logic (check menu get more details), also improve combo w cast logic
+- 泽丽: 修复连招隐身Q会施放到错误目标的问题 | Zeri: fixed combo invisible q will cast with wrong target issue
+## 活化剂优化 | Activator

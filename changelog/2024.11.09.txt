@@ -1,0 +1,14 @@
+# 2024.11.09
+## 通用功能 | General
+- 通用功能: 适配v14.22版本更新 | General: Compare with v14.22 patch change
+- 通用功能: 几乎所有英雄新增“使用Zhonya/Stopwatch等自动解控”选项 | General: Almost champion add 'Auto CC with Zhonya/Stopwatch ect' option
+## 英雄优化 | Champions
+- 菲奥娜: 现在道具使用不会再被MasterActivator破坏 | Fiora: now item usage wont be broken with MasterActivaror
+- 普朗克: 优化E预判 | Gangplank: improve E prediction
+- 千珏: 新增“JungleClear W始终施放”选项、新增“E Targets”选项，优化强制E目标逻辑，新增“目标有R增益且3层时忽略”选项 | Kindred: Add "JungleClear W Always Cast" option, Add 'E Targets' Options, improve Force E Target logic, Add 'Ignore if Target have r buff and have 3 stacks' option
+- 锐雯: BETA版发布，欢迎反馈或提出建议 | Riven: BETA released, welcome to feedback or any suggestion
+- 辛德拉: 优化中距离EQ预判 | Syndra: improve middile range EQ prediction
+- 锐雯: 新增“KS W”和“KS R”选项，优化TS选择逻辑（现在始终强制作用于选中目标），优化连招中的道具使用 | Riven: Add 'KS W' and 'KS R' option, improve TS select logic (Always force on select target now), improve Item usage in combo
+## 活化剂优化 | Activator
+- 活化剂: 雪球和HexGate现在可正常兼容新版ARAM模式 | Activator: Snowball and HexGate now work fine with new ARAM mode
+- 活化剂: 修复AutoCleanese部分情况下失效的问题，并新增“Lissandra W”和“Lissandra R”解控选项 | Activator: fixed AutoCleanese broken with some case, also add 'Lissandra W' and 'Lissandra R' cleanese option

@@ -1,0 +1,9 @@
+# 2024.12.27
+## 通用功能 | General
+- 核心: 再度优化直线预判对于突进技能的判定, 优化压起身时间判定 | Core: further improved linear Prediction against dash skills, improved get-up timing logic
+- 目标选择: 增加权重模式(假如没用过ENS, 那么个人建议不要使用此目标选择模式, 很复杂), 目标选择会同时覆盖全体脚本(包括走砍) | TargetSelector: added weight mode (if you haven't used ENS, don't use this target selection mode; complex), target selection applies to whole script (including Orbwalker)
+## 英雄优化 | Champions
+- EZ: 优化清线Q/补刀Q判定(更大的减少罚站概率, 增加流畅度) | Ezreal: improve LaneClear Q / Lasthit Q logic (avoid stuck issue + more smooth)
+- 金克斯: 优化连招QAQ切换判定逻辑 | Jinx: improve Combo QAQ switch logic
+- 韦鲁斯: 重写连招/骚扰技能衔接+释放判定逻辑(现在打被动速度会更快一些) | Varus: rewrite Combo/Harass Skillshot cast logic (now should more faster to cast spell)
+## 活化剂优化 | Activator

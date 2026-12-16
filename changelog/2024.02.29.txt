@@ -1,0 +1,6 @@
+# 2024.02.29
+## 通用功能 | General
+- 通用功能: 走砍极限A人范围判定逻辑 | General: Orbwalker max auto attack range judgement logic
+- 通用功能: 走砍清线速度提升 | General: faster Orbwalker LaneClear
+## 英雄优化 | Champions
+## 活化剂优化 | Activator

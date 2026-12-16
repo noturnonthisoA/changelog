@@ -1,0 +1,9 @@
+# 2025.03.09
+## 通用功能 | General
+## 英雄优化 | Champions
+- 金克斯: 优化连招E对减速目标释放判定逻辑 | Jinx: improve Combo E Slowly Target cast logic
+- 卢锡安: 连招模式增加W优先选项(强制W先手连招) | Lucian: Combo Mode add W Proirity (Force Use W Combo First)
+- 吸血鬼: 修复部分人开W后会导致躲避一直显示暂停问题 | Vladimir: fixed some case will make Evade show pause issue
+- 霞: 修复屏蔽E显示文字错误(菜单) | Xayah: Fix 'Disable E Cast' key Render error in menu
+- 亚索: 斗魂模式增加BUGQ按键 | Yasuo: Add Exploit Q Key in Arena Mode
+## 活化剂优化 | Activator

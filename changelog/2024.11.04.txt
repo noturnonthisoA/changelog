@@ -1,0 +1,11 @@
+# 2024.11.04
+## 通用功能 | General
+- 预判: 同步核心最新改动，优化所有突进预判施放位置检查 | Prediction: compare with core latest change, improve all dash prediction cast position check.
+## 英雄优化 | Champions
+- 菲奥娜: 修复QW/RW法术格挡失效的问题 | Fiora: fixed QW/RW block spell not work issue
+- 泽丽: 修复按V抛错的问题，移除“Harass E”选项，优化W穿墙预判 | Zeri: fixed press V will throw error issue, remove 'Harass E' option, improve W cross with wall prediction
+- 辛德拉: 修复中距离QE抛错的问题，提高中/远距离QE命中率 | Syndra: fixed in middle range QE throw error issue, improve middle/far range QE hit rate
+- 艾瑞莉娅: 尝试修复切换LC后首个Q延迟的问题，优化Q施放（不再取消普攻） | Irelia: try to fixed any more switch to LC will make first q delay issue, improve q cast (wont be cancel aa anymore)
+- 德莱厄斯: “Semi Q Flash”按键现在优先强制作用于选中目标 | Darius: 'Semi Q Flash' key now will force on select target first
+- 金克丝: R新增两种预判模式（可自行选择），修改默认R预判数据 | Jinx: Add two prediction Mode for R (choice it by yourself), change default R prediction data
+## 活化剂优化 | Activator

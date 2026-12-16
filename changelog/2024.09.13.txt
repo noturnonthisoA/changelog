@@ -1,0 +1,13 @@
+# 2024.09.13
+## 通用功能 | General
+- 核心: 修复一个错误会导致某些技能释放无法在正常时间内释放(或者过于延长时间释放) | Core: fixed a bug causing some skills to be cast outside normal timing (or delayed too long)
+## 英雄优化 | Champions
+- 安妮: 新增支持 | Annie: add support
+- 女警: 修改连招W的预判判定释放逻辑(不会与自动W冲突) | Caitlyn: change combo W Prediction cast logic (no conflict with auto W)
+- 卡米尔: 连招E增加释放点位选择选项, 连招Q现在检测敌人可击杀时会直接Q不再等待, 优化E的预判参数 | Camille: add cast position selection option to combo E, combo Q now casts directly when enemy is killable instead of waiting, improve E Prediction parameters
+- 德莱文: 调整屏蔽捡斧头的显示状态 | Draven: adjust axe pickup block status display
+- 豹女: 增加'连招豹形态Q 仅AA后使用' 选项 | Nidalee: add 'combo cougar form Q only after AA' option
+- 狮子狗: 增加R隐身剩余时间显示 | Rengar: add R stealth remaining time display
+- 亚索: 修复莫名其妙Q的bug(第二点已处理) | Yasuo: fixed random Q bug (second point addressed)
+- 永恩: 增加'连招Q3+E'选项, 自动E2逻辑重做(增加多个选项设置) | Yone: add 'combo Q3+E' option, rework auto E2 logic (add several option settings)
+## 活化剂优化 | Activator

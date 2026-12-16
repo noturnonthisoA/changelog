@@ -1,0 +1,14 @@
+# 2024.11.21
+## 通用功能 | General
+- 通用功能: 适配14.23版本全部改动 | General: compare to 14.23 patch all change
+- 自动CC: 修复与Thresh Q及其他钩子技能配合不佳的问题 | Auto CC: fixed it not work well with Thresh Q and other hook spells issue
+## 英雄优化 | Champions
+- 库奇: 修复R AoE抛错的问题 | Corki: fixed r aoe error throw issue
+- 德莱厄斯: 新增“Disable R Cast”选项及绘制 | Darius: add 'Disable R Cast' option and drawing
+- 伊泽瑞尔: 优化“Keep Passive Active”逻辑，并新增可设置开始保持所需最低层数的选项 | Ezreal: improve 'Keep Passive Active' logic and add an option to let you set the min stacks to start keep
+- 金克丝: 重做连招E逻辑（部分情况新增更多选项），优化Auto E对控制技能和钩子技能的施放 | Jinx: rework Combo E logic (add more option for some case), improve Auto E for CC spell & hook spell cast
+- 璐璐: 修复“Semi WE Key”无法施放的问题 | Lulu: fixed 'Semi WE Key' wont be cast issue
+- 锐雯: 优化爆发连招逻辑，优化BuildClear Q施放，优化连招Q + X组合逻辑 | Riven: improve Combo Burst logic, improve BuildClear Q cast, improve Combo Q + X combo logic
+- 塞拉斯: 优化“Combo Wait Passive”选项关闭时的连招速度，新增“Force E2 + Q”选项，新增“Force E2 Cast”选项（需要时请先查看菜单） | Sylas: improve when 'Combo Wait Passive' option off combo speed, add 'Force E2 + Q' option, add 'Force E2 Cast' option (check menu first if you needed)
+- 提莫: 重做Q逻辑，现在有更多模式应对大量情况 | Teemo: rework Q logic, now have more mode to work on a lots case
+## 活化剂优化 | Activator

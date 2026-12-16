@@ -1,0 +1,16 @@
+# 2025.07.30
+## 通用功能 | General
+- 通用功能: 同步更新到25.15版本 | Update to 25.15 Game Patch
+- 通用功能: 活化剂斗魂模式下会检测老鼠开大状态 | Activator now will detect Twitch R in Arena Mode
+- 通用功能: 净化调整最大BUFF持续时间判定状态 | Cleanese Change Max Buff Finish time detect
+- 通用功能: 虚弱增加猫咪自动使用判定逻辑 | Exhaust add Yuumi W Attach usage logic
+- 预判: 增加目标不动时间等待判定, 优化圆形技能在极限范围释放判定逻辑 | Prediction: add "Disable Cast when Target not moving", improve Circle Prediction in MaxRange Cast judgement
+## 英雄优化 | Champions
+- 亚飞: 优化Q预判 | Aphelios: improve Q Prediction
+- 火男: 优化Q预判 | Brand: improve Q Prediction
+- 皎月: 优化QE释放逻辑 | Diana: improve QE Cast logic
+- 金克斯: 优化W预判 | Jinx: improve W Prediction
+- 塞拉斯: 修复原地E的时候会导致自动转向出问题的bug | Sylas: fixed Auto E TurnAround some bugs cast issue
+- 维克托: 增加多种E预判模式选项 | Viktor: add 'E Prediction Mode' option
+- 泽丽: 增加QEQ连招逻辑 | Zeri: add 'QEQ Combo' option
+## 活化剂优化 | Activator

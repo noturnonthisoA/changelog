@@ -1,0 +1,12 @@
+# 2024.09.07
+## 通用功能 | General
+- 所有英雄: 优化击杀判定 | All Champions: improve kill judgement
+- 反突进: 逃跑模式下不再运行此逻辑 | AntiGapcloser: stop running this logic in escape mode
+## 英雄优化 | Champions
+- 妖姬: 新增支持 | Leblanc: add support
+- 龙王: 增加'连招Q无视碰撞' 按键 | AurelionSol: add 'combo Q ignore collision' key
+- 滑板鞋: 优化大乱斗E伤害计算 | Kalista: improve ARAM E damage calculation
+- 瑞兹: 修复抛错问题, 增加'连招Q无视碰撞' 按键 | Ryze: fixed throw error, add 'combo Q ignore collision' key
+- 纳亚菲利: 增加'连招E击杀'选项 | Naafiri: add 'combo E kill' option
+- 发条: 增加'自动R击杀'选项 | Orianna: add 'auto R kill' option
+## 活化剂优化 | Activator

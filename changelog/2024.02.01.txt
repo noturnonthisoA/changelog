@@ -1,0 +1,12 @@
+# 2024.02.01
+## 通用功能 | General
+- 通用功能: 大幅度优化2个脚本的FPS占用率+运行速度 | General: greatly improve FPS usage and speed of 2 scripts
+- 通用功能: 这次改动优化FPS以及优化脚本速度后, 可能会导致一些抛错问题或者其他奇奇怪怪的问题, 假如碰到了可以直接私聊我反馈或者在群里头说都可以 | General: improve FPS and script speed; may cause some error throws or other strange issues, feel free to DM me or report in the group if encountered
+- 通用功能: 活化剂的自动中亚在某些情况下抛错的问题 | General: fixed activator auto Zhonya throwing errors in some cases
+- 通用功能: 某些英雄突然无法释放技能的bug | General: fixed some champions suddenly unable to cast skills
+- 通用功能: 增加小火龙斯莫德, 有优化意见可以私聊我反馈或者直接群里面艾特我 | General: add Smolder; send improvement feedback via private message or tag me in the group
+- 通用功能: 优化小火龙W预判+连招E击杀判定 | General: improve Smolder W Prediction + combo E kill judgement
+## 英雄优化 | Champions
+- 船长: 在某些情况下会抛错的问题(不会影响游戏) | Gangplank: fixed throw error in some cases (does not affect gameplay)
+- 萨米拉: 无法加载的bug | Samira: fixed loading failure
+## 活化剂优化 | Activator

@@ -1,0 +1,9 @@
+# 2026.05.26
+## 通用功能 | General
+## 英雄优化 | Champions
+- 艾尼维亚: 技能逻辑优化 | Anivia: improve skill logic
+- 布里茨: Q技能预判数据优化 | Blitzcrank: improve Q Prediction data
+- 伊泽瑞尔: 技能逻辑优化 | Ezreal: improve skill logic
+- 塞拉斯: 技能逻辑优化 | Sylas: improve skill logic
+- 亚索: 优化E技能评分系统，优化Q技能范围判断 | Yasuo: improve E skill scoring, improve Q range check
+## 活化剂优化 | Activator

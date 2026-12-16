@@ -1,0 +1,8 @@
+# 2024.04.02
+## 通用功能 | General
+- 通用功能: 月重心在于支持更多的英雄, 目标是一天一个, 目前2/30 | General: this month's focus is supporting more champions, goal is one per day, currently 2/30
+- 通用功能: 增加 鳄鱼 | General: add Renekton
+## 英雄优化 | Champions
+- 寒冰: A塔的时候抛错问题 | Ashe: fixed throw error when attacking turrets
+- 泽拉斯: R预判更加精准 | Xerath: R Prediction is more accurate
+## 活化剂优化 | Activator

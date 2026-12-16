@@ -1,0 +1,11 @@
+# 2024.03.01
+## 通用功能 | General
+- 通用功能: 减少走砍的最大范围A人有几率导致磁吸的问题 | General: fixed Orbwalker max-range auto attack sometimes causing magnet pull
+## 英雄优化 | Champions
+- 奎因: 锁定被动目标抛错问题 | Quinn: fixed locked passive target throw error
+- 金克斯: 优化Q的范围判定逻辑(跟走砍优化同步) | Jinx: improve Q range judgement logic (synced with Orbwalker improvements)
+- 女枪: 连招E增加蓝量检测开关 | MissFortune: add mana check toggle to combo E
+- 狮子狗: 增加开R的时候仅R锁定的目标开关 | Rengar: add toggle for R cast to only target R-locked target
+- 泽丽: 反突进E在某些情况抛错的问题(并不影响脚本逻辑) | Zeri: fixed AntiGapcloser E throwing errors in some cases (does not affect script logic)
+- 狐狸: 连招Q的释放逻辑 | Ahri: combo Q cast logic
+## 活化剂优化 | Activator

@@ -1,0 +1,8 @@
+# 2024.05.01
+## 通用功能 | General
+## 英雄优化 | Champions
+- 泽丽: 修复不会A 2v2果子的问题, 增加'自动Q 2v2果子'选项(关闭的话仅在清线才Q) | Zeri: fixed not AA-ing 2v2 fruit, add 'auto Q 2v2 fruit' option (when off, only Q during LaneClear)
+- 皎月: 修复E在某些情况下会导致乱丢的问题, 增加反突进R选项 | Diana: fixed E sometimes casting randomly, add AntiGapcloser R option
+- 萨米拉: 的E现在释放的更快了 | Samira: E now casts faster
+- 维克托: 修复报错问题 | Viktor: fixed throw error
+## 活化剂优化 | Activator

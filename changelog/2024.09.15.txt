@@ -1,0 +1,9 @@
+# 2024.09.15
+## 通用功能 | General
+- 核心: 修复某些冲突导致的一些技能连招顺序失效或者运行不当(包括萨米拉秒S, 亚索EQ闪, 各种英雄R闪等) | Core: fixed some conflicts causing combo order failure or misbehavior (including Samira instant-S, Yasuo EQ-Flash, various champions' R-Flash, etc.)
+- 预判: 优化衔接各种控制技能的预判位置释放逻辑(包括所有钩子+大部分控制技能) | Prediction: improve Prediction position cast logic after chaining various control skills (all hooks + most control skills)
+## 英雄优化 | Champions
+- 人马: 新增支持 | Hecarim: add support
+- 火男: 修复屏蔽普攻失效问题 | Brand: fixed 'block attacks' not working
+- 大嘴: 增加连招EAP模式 | KogMaw: add combo E AP mode
+## 活化剂优化 | Activator

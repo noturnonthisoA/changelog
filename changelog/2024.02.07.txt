@@ -1,0 +1,11 @@
+# 2024.02.07
+## 通用功能 | General
+- 通用功能: QWER释放模式的说明改变 | General: changed QWER cast mode description
+- 通用功能: 预判菜单每种模式增加一些说明文字提示 | General: add description hints for each mode in Prediction menu
+- 通用功能: 现在预判调整为默认模式, 可以根据自己需求来进行调整模式释放 | General: Prediction now defaults to Default mode; adjust mode as needed
+- 通用功能: 格挡模块对莫甘娜Q以及亚索Q失效问题 (有其他格挡有问题, 反馈后会处理) | General: fixed SpellBlock failing against Morgana Q and Yasuo Q (report other SpellBlock issues and I'll fix them)
+## 英雄优化 | Champions
+- 船长: 连招速度加快 | Gangplank: increase combo speed
+- 女枪: 延长Q判定优化, 增加'检测小兵碰撞' 开关 | MissFortune: improve extended Q judgement, add 'detect minion collision' toggle
+- 小火龙: 优化W释放判定, 增加'骚扰W 有夺萃之镰后无脑丢' 开关 | Smolder: improve W cast judgement, add 'Harass W always cast with Essence Reaver' toggle
+## 活化剂优化 | Activator

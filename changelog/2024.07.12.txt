@@ -1,0 +1,11 @@
+# 2024.07.12
+## 通用功能 | General
+## 英雄优化 | Champions
+- 发条: 修复清线Q导致抽搐问题 | Orianna: fixed LaneClear Q causing twitching
+- 鳄鱼: 优化连招E 以及 连招E先手 的释放判定逻辑 | Renekton: improve cast judgement logic for combo E and combo E opener
+- 狮子狗: 增加逃跑E使用 | Rengar: add escape E usage
+- 泽丽: 修复打开控制普攻后不A水晶的问题 | Zeri: fixed not attacking nexus after enabling attack control
+## 活化剂优化 | Activator
+- 脚本检测: 优化计算判定逻辑 | ScriptDetect: improve calculation judgement logic
+- 救赎: 修复抛错问题 | Redemption: fixed error throw issue
+- 中亚: 修复大虫子R格挡失效问题 | Zhonya: fixed Cho'Gath R SpellBlock not working

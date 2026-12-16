@@ -1,0 +1,8 @@
+# 2024.02.16
+## 通用功能 | General
+## 英雄优化 | Champions
+- 卡牌: 支持 | TwistedFate: support
+- 皇子: EQ闪在某些情况失效的问题(必须要按住才生效 按一下不行) | JarvanIV: fixed EQ flash failing in some cases (must be held, press once doesn't work)
+- 卡牌: 支持 | TwistedFate: support
+- 皇子: EQ闪在某些情况失效的问题(必须要按住才生效 按一下不行) | JarvanIV: fixed EQ flash failing in some cases (must be held, press once doesn't work)
+## 活化剂优化 | Activator

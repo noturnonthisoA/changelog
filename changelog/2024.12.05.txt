@@ -1,0 +1,14 @@
+# 2024.12.05
+## 通用功能 | General
+## 英雄优化 | Champions
+- 阿木木: 增加手动Q按键 (需要自行设置按键) | Amumu: add Semi Q Key (you need to set key by yourself)
+- 蜘蛛: 优化清野W的状态检测(避免过早切回导致浪费W) | Elise: improve JungleClear W trace (avoid waste w speed buff)
+- 船长: 优化三连桶释放判定+提高释放频率 | Gangplank: improve thrid barrel cast logic + cast rate
+- 卢锡安: 稍微提升一点点的连招速度 | Lucian: little improve combo speed
+- 老鼠: 修复清野W失效问题 | Twitch: fixed JungleClear W not work issue
+- 韦鲁斯: 连招E/R 增加一些开关来适配高攻速/高端局使用(默认关闭) | Varus: add some option on Combo E/R Menu (default off)
+- 亚索: 优化连招目标选择判定 | Yasuo: improve Combo TS selected
+## 活化剂优化 | Activator
+- 活化剂: 版本号现在修改为当前游戏版本(方便识别适配于哪个游戏版本) | change Version same with the current game patch (easy to know support to which game patch)
+- 活化剂: 大龙时间提示现在也会同时监测远古龙的剩余时间 | Baron Time Notice now also support Elder Dragon Buff
+- 活化剂: 增加眼泪堆叠提示(默认关闭) | Add Tear Stacks Notice (default OFF)

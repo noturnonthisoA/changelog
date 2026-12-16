@@ -1,0 +1,14 @@
+# 2024.11.28
+## 通用功能 | General
+- 通用功能: 修复狐狸/阿卡丽无法加载的问题 | fixed Ahri & Akali load fail issue
+## 英雄优化 | Champions
+- 蛇女: 修改连招技能顺序 | Cassiopeia: change combo skillshot priority
+- 艾克: 调整自动R保命判定逻辑, 增加'计算即将到来伤害' 选项 | Ekko: change Auto R Save logic, add 'Calculate Future Damage' option
+- 船长: 修复三连桶释放几率极低的问题, 优化EQE/EEQ连招的释放速度 | Gangplank: fixed Thrid barrel cast rate too lower issue, improve EQE/EEQ combo speed
+- 烬: 自动WCC增加'仅敌人不在攻击范围内'选项 | Jhin: Auto W CC add 'Only Enemy Out of AA Range' option
+- 塞拉斯: 修复窃取泽拉斯R会导致抛错问题 | Sylas: fixed after steal Xerath R will throw error issue
+- 亚索: 优化Q3预判 | Yasuo: improve Q3 Prediction
+## 活化剂优化 | Activator
+- 活化剂: 增加末日大招提示以及经验检测(Q老师制作) | Add 'FiddleSticks R Notice' & 'Share Expensive' (by Q-AIO)
+- 活化剂: 增加大龙剩余时间提示 | Add 'Baron Buff Expire Render'
+- 活化剂: 屏障/治疗现在会检测烈娜塔的buff避免浪费 | now Barrel and Heal will check 'Renata W' buff to avoid waste

@@ -1,0 +1,12 @@
+# 2024.10.28
+## 通用功能 | General
+- 预判: 优化突进预判（现在基本在目标突进终点位置施放而非空中），优化对AurelionSol W的预判施放 | Prediction: improve DashPrediction (now almost cast on target dash endPosition not in air), improve vs AurelionSol W Pred Cast
+- 突进: 修复对MasterYi Q/Rell W施放过早的问题 | Gapcloser: fixed to MasterYi Q / Rell W cast too early issue
+## 英雄优化 | Champions
+- 艾克: “使用Hextech Rocketbelt爆发连招”选项改为按键绑定，修复高攻速下失效的问题 | Ekko: 'Use Hextech Rocketbelt to Burst Combo' option now change to KeyBind, fixed in high attackSpeed not work issue
+- 格雷福斯: 新增“禁用R使用”热键，新增“绘制R禁用状态”选项 | Graves: add 'Disable R Usage' Hotkey, add 'Draw Disable R State' option
+- 金克丝: 降低目标锁定频率，减少部分情况下不攻击的问题 | Jinx: reduce the frequency of target lock to reduce the problem of not attacking in some cases
+- 崔丝塔娜: 连招Q/E新增“拥有Navori Quickblades时始终施放”选项，E菜单新增“目标将在X次攻击内死亡时不切换目标”选项 | Tristana: Combo Q/E add 'Always Cast if Have Navori Quickblades' option, E Menu add 'If Target will Dead on X Attacks Dont Switch Target' option
+- 霞: 连招W新增“拥有Navori Quickblades时始终施放”选项 | Xayah: Combo W add 'Always Cast if Have Navori Quickblades' option
+- 薇恩: 优化Q风筝模式对远程英雄的施放位置 | Vayne: improve Q Kite Mode vs Range Champion Cast Position
+## 活化剂优化 | Activator

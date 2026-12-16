@@ -1,0 +1,20 @@
+# 2023.11.25
+## 通用功能 | General
+- 通用功能: 1125-1 | General: 1125-1
+- 通用功能: 所有英雄的命中率提升以及释放速度更快 | General: improve hit rate and cast speed for all champions
+- 通用功能: 1125-2 | General: 1125-2
+- 通用功能: 移除控制台调试信息(之前会在某些英雄上会一直刷) | General: remove console debug info (previously spammed on some champions)
+- 通用功能: 塞娜加载会抛错的问题 | General: fixed Senna load error throw
+- 通用功能: 1125-3 | General: 1125-3
+- 通用功能: 优化 | General: improve
+## 英雄优化 | Champions
+- 塞拉斯: 逃跑逻辑 | Sylas: escape logic
+- 永恩: E击杀血量判定 | Yone: E kill health judgement
+- EZ: Q数据 | Ezreal: Q data
+- 小炮: 新增支持 | Tristana: add support
+- 格温: 清线的时候有时候会丢W的问题 | Gwen: fixed W sometimes missed in LaneClear
+- 刀妹: , 武器, 凯隐在某些情况抛错的问题 | Irelia: , Jax, Kayn error throw in some cases
+- 塞拉斯: 偷取维克托大招不会跟随敌人的问题 | Sylas: fixed stolen Viktor R not following enemies
+- 男枪: 加载出错问题 | Graves: loading error issue
+- 金克斯: 补刀Q判定 | Jinx: LastHit Q judgement
+## 活化剂优化 | Activator

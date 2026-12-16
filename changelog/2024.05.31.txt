@@ -1,0 +1,9 @@
+# 2024.05.31
+## 通用功能 | General
+- 通用功能: 反突进的判定现在会更加灵敏 | General: AntiGapcloser logic is now more responsive
+## 英雄优化 | Champions
+- 韦鲁斯: 修复Q释放过快导致放错位置的问题 | Varus: fixed Q casting too fast and landing in the wrong place
+- 泽拉斯: 近距离E判定优化 | Xerath: improve close-range E logic
+## 活化剂优化 | Activator
+- 活化剂: 修复大乱斗模式下金钱显示错误问题 | Activator: fixed wrong gold display in ARAM
+- 活化剂: 金身/净化等使用部分已经转移到'自动物品'菜单里面, 有些本来有的功能也转移到了其他菜单里面, 请自行点开查看(避免太长过长导致某些分辨率无法查看) | Activator: Zhonya's/Cleanse usage moved to 'Auto Items' menu, some other features moved to other menus, check them yourself (to avoid menus being too long for some resolutions)

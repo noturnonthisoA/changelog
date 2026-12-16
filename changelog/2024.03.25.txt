@@ -1,0 +1,8 @@
+# 2024.03.25
+## 通用功能 | General
+## 英雄优化 | Champions
+- 杰斯: 反突进逻辑范围判定太死的问题导致不释放 | Jayce: fixed AntiGapcloser not casting due to overly strict range logic
+- 杰斯: 增加手动E按键(锤形态), 增加技能冷却显示(文字版), 增加'自动 E 当被诺手E'开关 | Jayce: add manual E key (hammer form), add skill cooldown display (text), add 'auto E when E'd by Darius' option
+- 凯隐: 增加WQ击杀逻辑判定(仅蓝凯), 连招近距离现在会优先WQ同时释放(当自身是蓝凯并且假如可以的话) | Kayn: add WQ kill logic (blue Kayn only), Combo now prioritizes casting WQ together at close range (when blue Kayn and possible)
+- VN: 增加'自动 E 当被诺手E'开关 | Vayne: add 'auto E when E'd by Darius' option
+## 活化剂优化 | Activator

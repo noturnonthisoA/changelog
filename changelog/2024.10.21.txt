@@ -1,0 +1,14 @@
+# 2024.10.21
+## 通用功能 | General
+- 通用功能: 清线清野的水印显示现在更加的明显并且更加契合菜单显示 | General: LaneClear/JungleClear Permashow display now clearer and matches menu
+## 英雄优化 | Champions
+- 蛇女: 优化连招目标选择判定逻辑 | Cassiopeia: improved Combo target selection logic
+- 飞机: 优化多人情况下连招E的限制判定逻辑 | Corki: improved Combo E restriction logic with multiple enemies
+- 诺狗: 增加血怒Q闪判定逻辑选项(默认全关) | Darius: added Bloodrage Q-Flash logic option (all off by default)
+- 蜘蛛: 修改蜘蛛形态下的W释放逻辑(强制AW) | Elise: changed spider form W cast logic (force AW)
+- 卡莎: 修复大乱斗模式下自动进化(E/B)判定没有正常运行的问题 | Kaisa: fixed auto-evolve (E/B) not working in ARAM
+- 死歌: 屏蔽普攻模式下增加'清野拉扯逻辑', 优化清线/清野Q预判 | Karthus: added 'JungleClear kiting logic' to AA-disable mode, improved LaneClear/JungleClear Q Prediction
+- 泰坦: 优化Q对于冰墙的判定逻辑 | Nautilus: improved Q logic against Ice Wall
+- 派克: 优化Q蓄力的时候会使用E打断的问题 | Pyke: improved Q being interrupted by E while channeling
+- 塞拉斯: 修复窃取兰博R抛错问题, 增加连招E2选项 | Sylas: fixed throw error after stealing Rumble R, added Combo E2 option
+## 活化剂优化 | Activator

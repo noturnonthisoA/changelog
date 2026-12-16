@@ -1,0 +1,12 @@
+# 2024.09.01
+## 通用功能 | General
+## 英雄优化 | Champions
+- 诺手: 修复一处连招E的错误问题, 部分按键在水印上移除 | Darius: fixed a combo E error, removed some keys from Permashow
+- 千珏: 尝试修复抛错问题(不确定问题点在哪) | Kindred: attempt to fix throw error (not sure of the cause)
+- 俄洛伊: 新增支持 | Illaoi: add support
+- 冰女: 新增支持 | Lissandra: add support
+- 狗头: 优化Q补刀判定 | Nasus: improve Q LastHit judgement
+- 波比: 修复连招释放频率过低问题 | Poppy: fixed combo cast rate too low
+- 小火龙: 延长Q现在支持25层后的溅射效果 | Smolder: extended Q now supports splash effect after 25 stacks
+## 活化剂优化 | Activator
+- 活化剂: 修复 自动心之钢&焚天 同时启动时会无视焚天的问题 | Activator: fixed auto Heartsteel & Sundered Sky ignoring Sundered Sky when both active

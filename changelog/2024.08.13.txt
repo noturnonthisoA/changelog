@@ -1,0 +1,8 @@
+# 2024.08.13
+## 通用功能 | General
+- 框架: 调整部分底层框架避免崩溃 | Framework: adjust some underlying framework to avoid crashes
+## 英雄优化 | Champions
+- 诺狗: 优化手动Q后使用Q闪按键的判定逻辑, 增加'连招Q闪 判定自己血量'滑条(现在Q闪当触发菜单的2个条件其中之一就会生效), 连招WE增加'目标被控制或者减速时不使用'选项 | Darius: improve judgement for casting Q-Flash after manual Q, add 'combo Q-Flash judge own health' slider (Q-Flash now triggers when either menu condition is met), add 'do not use when target is controlled or slowed' option to combo WE
+- 岩雀: 优化W预判参数, 修复W后不E或者E的速度太慢的问题导致连招失败 | Taliyah: improve W Prediction parameters, fixed not casting E after W or E too slow causing combo failure
+- 船长: 优化Q/A桶速度(多人情况) | Gangplank: improve Q/AA barrel speed (multi-target)
+## 活化剂优化 | Activator

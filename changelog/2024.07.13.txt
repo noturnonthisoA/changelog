@@ -1,0 +1,8 @@
+# 2024.07.13
+## 通用功能 | General
+## 英雄优化 | Champions
+- 蒙多: 增加支持 | DrMundo: add support
+- 女枪: 修复'连招Q仅AA后使用'关闭后逻辑错误问题, 增加'骚扰Q仅AA后使用'选项 | MissFortune: fixed logic error when 'combo Q only after AA' is off, add 'Harass Q only after AA' option
+- 泰坦: 优化逃跑Q判定墙体的范围计算 | Nautilus: improve wall range calculation for escape Q judgement
+- 鳄鱼: 修复连招E抛错问题, 优化E2释放逻辑 | Renekton: fixed combo E throw error, improve E2 cast logic
+## 活化剂优化 | Activator

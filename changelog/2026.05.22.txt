@@ -1,0 +1,23 @@
+# 2026.05.22
+## 通用功能 | General
+## 英雄优化 | Champions
+- 安蓓萨: 技能逻辑优化 | Ambessa: improve skill logic
+- 艾希: R技能中断选项优化 | Ashe: improve R interrupt options
+- 伊泽瑞尔: 优化W逻辑；优化Q补刀预判 | Ezreal: improve W logic; improve Q Farm Prediction
+- 菲奥娜: 优化Q发育逻辑；新增"连招Q提前破绽"选项 | Fiora: improve Q Farm logic; add "combo Q prepare Vital" option
+- 普朗克: 桶子链接计算逻辑优化 | Gangplank: improve barrel chain calculation
+- 盖伦: W技能阻挡菜单新增 | Garen: add W SpellBlock menu
+- 格雷福斯: 技能逻辑优化 | Graves: improve skill logic
+- 俄洛伊: 技能逻辑优化 | Illaoi: improve skill logic
+- 贾克斯: 技能逻辑优化 | Jax: improve skill logic
+- 卡萨丁: 技能逻辑优化 | Kassadin: improve skill logic
+- 蕾欧娜: 技能逻辑优化 | Leona: improve skill logic
+- 拉克丝: 技能逻辑优化 | Lux: improve skill logic
+- 奈德丽: 技能逻辑优化 | Nidalee: improve skill logic
+- 斯莫德: Q发育优先级调整（AoE > AA小兵 > 其他小兵） | Smolder: adjust Q Farm priority (AoE > AA minion > other minions)
+- 维克托: 技能逻辑优化 | Viktor: improve skill logic
+- 亚索: 升级至v1.6版本；移除E目标模式；新增智能模式选项；新增"下次连招使用R"选项 | Yasuo: upgrade to v1.6; remove E target mode; add smart mode option; add "use R in next combo" option
+- 永恩: 技能逻辑优化 | Yone: improve skill logic
+- 芸阿娜: 技能逻辑优化 | Yunara: improve skill logic
+- 基兰: 技能逻辑优化 | Zilean: improve skill logic
+## 活化剂优化 | Activator

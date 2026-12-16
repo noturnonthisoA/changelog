@@ -1,0 +1,8 @@
+# 2024.08.12
+## 通用功能 | General
+- 反突进: 修复一堆技能突进位置终点判定错误问题 | AntiGapcloser: fixed wrong dash endpoint judgement for many skills
+## 英雄优化 | Champions
+- 诺狗: 优化R伤害计算(目前会自动计算天赋的额外增伤), 优化反突进E释放 | Darius: improve R damage calculation (now auto counts rune bonus damage), improve AntiGapcloser E cast
+- 刀妹: 修改E多人的预判参数 | Irelia: change E multi-target Prediction parameters
+- 瞎子: '摸眼按键'以及'摸眼闪现按键'移动到'W菜单'里面(需要重新设置), 移除'连招R'选项, 增加'明星连招'菜单 | LeeSin: 'ward hop key' and 'ward hop Flash key' moved to 'W menu' (need to reconfigure), remove 'combo R' option, add 'Star Combo' menu
+## 活化剂优化 | Activator

@@ -1,0 +1,24 @@
+# 2025.10.08
+## 通用功能 | General
+- 通用功能: 同步更新到25.20版本 | Update to 25.20 patch
+- 净化: 增加锤石Q单独选项 | Cleanse: added separate Thresh Q option
+- 格挡模块: 修复很多技能格挡失效问题 | SpellBlock: fixed Kennen Q/W Block not work issue
+- 目标选择: 增加选中提示框选项 | TargetSelector: added selected-target indicator box option
+- 伤害显示: 修复某些情况下会闪的问题 | DamageRender: fixed Flash failing in some cases
+## 英雄优化 | Champions
+- 酸辣粉: 修复抛错问题 | Seraphine: fixed error throw issue
+- 亚飞: 优化W切换判定 | Aphelios: improved W switch logic
+- 诺手: 修复W释放逻辑 | Darius: fixed W cast logic
+- 剑姬: 修复连招抛错问题 | Fiora: fixed combo error throw issue
+- 船长: 优化连桶判定逻辑 | Gangplank: improved barrel chaining logic
+- 泽丽: 优化清线VS宠物判定+修复W击杀抛错问题 | Zeri: fixed W Ks throw error issue
+- 金克斯: 优化R伤害计算 | Jinx: improved R damage calculation
+- 瞎子: 修复随机R闪问题 | LeeSin: fixed random R-Flash
+- 维克托: 优化E释放逻辑 | Viktor: improved E cast logic
+- 梅尔: 修复极限范围释放抽搐问题 | Mel: fixed max-range cast twitching
+- 塞拉斯: 修复偷妖姬R后抛错问题 | Sylas: fixed throw error after stealing LeBlanc R
+- 大嘴: 增加'AP模式'选项 (会同时改变R的菜单) | KogMaw: added 'AP mode' option (also changes R menu)
+- 锤石: 优化对于CC目标的释放逻辑 | Thresh: improved cast logic on CC targets
+- 亚索: 重做Q/E/R逻辑(测试版本) | Yasuo: reworked Q/E/R logic (test version)
+- 盖伦: 增加W格挡技能 | Garen: add W BlockSpell Menu
+## 活化剂优化 | Activator

@@ -1,0 +1,9 @@
+# 2026.04.30
+## 通用功能 | General
+## 英雄优化 | Champions
+- 安蓓萨: 技能逻辑优化 | Ambessa: improve skill logic
+- 伊泽瑞尔: 技能逻辑优化 | Ezreal: improve skill logic
+- 提莫: 技能逻辑优化 | Teemo: improve skill logic
+- 赵信: 技能逻辑优化 | XinZhao: improve skill logic
+- 泽丽: 技能逻辑优化 | Zeri: improve skill logic
+## 活化剂优化 | Activator

@@ -1,0 +1,10 @@
+# 2025.10.27
+## 通用功能 | General
+- 定身施法: 优化所有辅助英雄的施放 | Immobile Cast: improve for all support champion cast
+## 英雄优化 | Champions
+- 布里茨: 重做“Q Prediction Mode”选项 | Blitzcrank: rework 'Q Prediction Mode' option
+- 德莱文: 修复连招W抛错的问题，现在更强制朝鼠标位置接斧 | Draven: fixed Combo W Error throw issue, now more force on mouse pos to catch axe
+- 伊泽瑞尔: 优化连招目标强制逻辑 | Ezreal: improve combo target force logic
+- 卢锡安: 修改Q Extend施放逻辑 | Lucian: change Q Extend Cast logic
+- 锤石: 重做“Q Prediction Mode”选项 | Thresh: rework 'Q Prediction Mode' option
+## 活化剂优化 | Activator

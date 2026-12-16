@@ -1,0 +1,9 @@
+# 2025.10.06
+## 通用功能 | General
+- 技能格挡: 修复部分技能无法格挡的问题并新增更多技能格挡 | SpellBlock: fixed some skillshot cant block issue & add more skillshot block
+## 英雄优化 | Champions
+- 普朗克: 修改炸药桶连接计算逻辑 | Gangplank: change barrel link calc logic
+- 克格莫: 为KogMaw新增“AP Mode”选项 | KogMaw: add 'AP Mode' option for KogMaw
+- 梅尔: 修复抛错问题 | Mel: fixed error throw issue
+- 亚索: 重做Q/E/R逻辑并改用Q预判BETA版本 | Yasuo: Rework Q/E/R Logic & change Q Prediction BETA Version
+## 活化剂优化 | Activator

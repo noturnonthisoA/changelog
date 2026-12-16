@@ -1,0 +1,10 @@
+# 2024.02.12
+## 通用功能 | General
+- 通用功能: 预判移除一些选项 | General: remove some Prediction options
+- 通用功能: 走砍清线逻辑优化 | General: improve Orbwalker LaneClear logic
+## 英雄优化 | Champions
+- EZ: 优化W以及R的预判 | Ezreal: improve W and R Prediction
+- 武器: 优化摸眼间隔判定时间 | Jax: improve ward jump interval judgement timing
+- 女枪: 增加'释放R时打断手动移动指令' 选项 | MissFortune: add 'interrupt manual move command when casting R' option
+- 萨米拉: 秒S速度更快了现在 | Samira: instant S is now faster
+## 活化剂优化 | Activator

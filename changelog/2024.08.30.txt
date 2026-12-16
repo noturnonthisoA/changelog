@@ -1,0 +1,12 @@
+# 2024.08.30
+## 通用功能 | General
+- 预判: 增加'无限火力强制使用快速预判'选项 | Prediction: add 'URF force quick Prediction' option
+## 英雄优化 | Champions
+- 宝石: 新增支持 | Taric: add support
+- 小火龙: 修复抛错问题, 优化延长Q释放判定 | Smolder: fixed throw error, improve extended Q cast judgement
+- 奶妈/琴女: 修复W菜单显示错误 | Soraka & Sona: fixed W menu display error
+- 卢锡安: 优化磁吸R判定 | Lucian: improve magnet R judgement
+- 波比: 新增支持 | Poppy: add support
+- 狗头: 新增支持 | Nasus: add support
+- EZ: 增加'清线Q 仅对攻击范围外小兵使用'选项, 增加'显示预判状态'选项 | Ezreal: add 'LaneClear Q only on minions outside attack range' option, add 'show Prediction status' option
+## 活化剂优化 | Activator

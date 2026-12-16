@@ -1,0 +1,10 @@
+# 2023.10.10
+## 通用功能 | General
+- 通用功能: 1010.1 | General: 1010.1
+- 增加: 杰斯+反突击模块 | Added: Jayce + AntiGapcloser module
+- 修复: 格挡模块在某些情况失效问题 | Fixed: fixed SpellBlock module failing in some cases
+- 通用功能: 1010.2 | General: 1010.2
+- 增加: 永恩 | Added: Yone
+- 修复: 修复打包错误导致杰斯无法加载问题 | Fixed: fixed packaging error causing Jayce load failure
+## 英雄优化 | Champions
+## 活化剂优化 | Activator

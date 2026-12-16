@@ -1,0 +1,10 @@
+# 2024.04.03
+## 通用功能 | General
+- 通用功能: 月重心在于支持更多的英雄, 目标是一天一个, 目前3/30 | General: this month's focus is supporting more champions, goal is one per day, currently 3/30
+- 通用功能: 同步14.7版本改动 | General: sync 14.7 changes
+- 通用功能: 增加 阿木木 | General: add Amumu
+- 通用功能: 修复亚索加载失效问题 | General: fixed Yasuo loading failure
+## 英雄优化 | Champions
+- 刀妹: 优化R闪逻辑(还卡没撤, 建议换电脑) | Irelia: improve R-Flash logic (still laggy, recommend a better PC)
+- 卢锡安: 优化连招判定速度 | Lucian: improve Combo judgement speed
+## 活化剂优化 | Activator

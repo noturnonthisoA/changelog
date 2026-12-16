@@ -1,0 +1,14 @@
+# 2024.10.10
+## 通用功能 | General
+- 通用功能: 同步到14.20版本改动 | General: synced 14.20 changes
+- 反突进: 优化部分英雄的反突进判定位置出错问题(还有问题请下载录像回放一下看看对面什么英雄释放什么技能导致的) | AntiGapcloser: improved AntiGapcloser position errors for some champions (if still broken, download replay and report enemy champion/skill)
+## 英雄优化 | Champions
+- 卡米尔: 修复近距离并且有W的时候不会E抓墙的问题, 修复不加载躲避时会抛错的问题 | Camille: fixed not grabbing wall with E at close range with W available, fixed throw error when Dodge not loaded
+- 船长: 调整E预判, 修复多桶子时有几率抛错的问题 | Gangplank: adjusted E Prediction, fixed throw error with multiple barrels
+- 男枪: 增加低血量自动R逻辑(需要自行设置选项), 移除连招E突进选项, 修改连招E逻辑(仅无弹才使用), 此英雄目前正在重写部分逻辑, 有任何逻辑提供可以私聊 | Graves: added low-HP auto R logic (configure options manually), removed Combo E dash option, changed Combo E to use only without ammo; partial champion logic rewritten, DM any logic issues
+- 金克斯: 减少机枪切炮时A兵的问题(骚扰/清线模式), 优化连招R释放判定, 优化QAQ切换速度以及攻击速度(前期会A的更快一些) | Jinx: reduced AA on minions when switching minigun to cannon (Harass/LaneClear), improved Combo R cast logic, improved QAQ switch speed and attack speed (faster AAs early)
+- 卡莎: 调整Q的预判敌人范围判定参数(避免空Q) | Kaisa: adjusted Q Prediction enemy range parameter (avoid missed Q)
+- 卡特: 修复补刀Q抛错问题 | Katarina: fixed LastHit Q throw error
+- 瞎子: 修复明星连招抛错问题 | LeeSin: fixed star combo throw error
+- 塞拉斯: 增加新的Q预判参数(在预判菜单可自行设置) | Sylas: added new Q Prediction parameters (set in Prediction menu)
+## 活化剂优化 | Activator

@@ -1,0 +1,9 @@
+# 2026.04.07
+## 通用功能 | General
+- 伤害显示: 模块优化 | DamageRender: improve damage render module
+## 英雄优化 | Champions
+- 厄斐琉斯: 技能逻辑优化；优化连招白刀Q AoE逻辑；新增"连招中仅在连招模式切换枪"选项；修复低弹药时Q不施放的问题；优化绿刀Q闪击杀逻辑 | Aphelios: improve skill logic; improve combo Crescendum Q AoE logic; add "only switch gun in combo mode during combo" option; fixed Q not casting when ammo low; improve Calibrum mark Q Flash KS
+- 凯特琳: 技能逻辑优化；优化W预判 | Caitlyn: improve skill logic; improve W Prediction
+- 伊泽瑞尔: 技能逻辑优化 | Ezreal: improve skill logic
+- 亚索: 技能逻辑优化；新增"强制R指定目标"选项；优化EQ施法逻辑 | Yasuo: improve skill logic; add "force R on specified target" option; improve EQ cast logic
+## 活化剂优化 | Activator

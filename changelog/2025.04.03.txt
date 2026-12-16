@@ -1,0 +1,7 @@
+# 2025.04.03
+## 通用功能 | General
+- 通用功能: 同步更新到15.7版本 | Update to 15.7 game patch
+- 格挡模块: 修复部分技能格挡失效问题 | SpellBlock: fixed some spell cant be block issue
+- 通用功能: 一些小逻辑调整, 暂无详细更新内容说明 | some little change but no more detail in here (still on testing)
+## 英雄优化 | Champions
+## 活化剂优化 | Activator

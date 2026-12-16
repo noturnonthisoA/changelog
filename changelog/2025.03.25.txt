@@ -1,0 +1,11 @@
+# 2025.03.25
+## 通用功能 | General
+- 通用功能: 修复活化剂部分错误问题 | fixed Activator some error throw issue
+## 英雄优化 | Champions
+- 飞机: 优化近距离R预判释放命中 | Corki: improve closer range R Hitchance
+- 格温: 调整R预判参数+增加风墙检测 | Gwen: change R Prediction data + add Windwall Collision check
+- 纳亚菲利: 完整适配15.6版本改动+增加W的格挡菜单 | Naafiri: fully support 15.6 patch change + add w block spell logic
+- 奎因: 优化塔下E检测判定逻辑(上个版本已实装) | Quinn: improve E underturret check (compile in 0319 ver)
+- 瑞兹: 增加单独屏蔽攻击菜单 | Ryze: add Single Menu for Disable AA option
+- 泽拉斯: 击杀R提示增加'仅敌人在R范围才显示'选项 | Xerath: Ks R Tips add "Draw Only Target is in R Range" option
+## 活化剂优化 | Activator

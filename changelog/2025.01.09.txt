@@ -1,0 +1,9 @@
+# 2025.01.09
+## 通用功能 | General
+- 通用功能: 同步到15.1版本改动 | Update to 15.1 game patch change
+## 英雄优化 | Champions
+- 乌鸦: 修复抛错问题 | Swain: fixed error throw issue
+- 瞎子/武器/塞纳: 修复不会摸眼问题 | LeeSin & Jax & Senna: fixed not warding over walls
+## 活化剂优化 | Activator
+- 活化剂: 同步到15.1版本改动 | Update to 15.1 game patch change
+- 惩戒: 支持新野怪惩戒+入侵模式现在会无视野怪开关选项强制惩戒, 修复小龙惩戒失效问题 | Smite: support Atakhan smite + fixed new patch smite not work on dragon issue

@@ -1,0 +1,9 @@
+# 2024.03.31
+## 通用功能 | General
+## 英雄优化 | Champions
+- 男枪: 清野Q现在会检测墙体碰撞 | Graves: JungleClear Q now checks wall collision
+- 刀妹: 优化R闪的FPS占用率 | Irelia: reduce R-Flash FPS usage
+- 发条: 的球体显示可以自己来进行切换其他的显示效果 | Orianna: orb display can now be switched to other visual effects
+- 塞拉斯: 优化Q预判 | Sylas: improve Q Prediction
+- 男刀: W闪增加'仅击杀目标才使用' 开关 | Talon: W-Flash: add 'only use when it kills the target' toggle
+## 活化剂优化 | Activator

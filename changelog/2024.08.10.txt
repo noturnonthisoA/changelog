@@ -1,0 +1,13 @@
+# 2024.08.10
+## 通用功能 | General
+- 格挡模块: 修复蜘蛛格挡只会切换形态的问题 | SpellBlock: fixed Elise SpellBlock only switching form
+## 英雄优化 | Champions
+- 瞎子: 优化Q的预判参数 | LeeSin: improve Q Prediction parameters
+- 瑟提: 现在E菜单里面的'使用 E+W'属于强制绑定选项, 不需要打开连招W也能生效 | Sett: 'use E+W' in E menu is now a mandatory binding, works without enabling combo W
+- 诺手: 优化反突进E的判定范围以及释放位置, 增加'自动E 当敌人突进远离'选项, 优化自动R击杀的血量判定 | Darius: improve AntiGapcloser E judgement range and cast position, add 'auto E when enemy dashes away' option, improve auto R kill health judgement
+- 吴亦凡: 修复清线模式卡三刀乱切刀问题 | Aphelios: fixed random weapon switching in LaneClear 3-shot mode
+- 诺狗: 重写大部分逻辑, 目前所有设置已经恢复成默认状态, 需要重新设置 | Darius: rewritten most logic, all settings now reset to default and need to be reconfigured
+- 船长: 使用新的目标判定逻辑(感谢Fx), 修复某些情况下不A桶/Q桶的问题, 优化三连的判定逻辑, 优化磁吸火刀的判定逻辑 | Gangplank: use new target judgement logic (thanks Fx), fixed not AA/Q barrel in some cases, improve triple combo judgement, improve magnet fire blade judgement
+- 光辉: 优化Q的预判 | Lux: improve Q Prediction
+- 亚索: 优化Q/Q3的预判 | Yasuo: improve Q/Q3 Prediction
+## 活化剂优化 | Activator

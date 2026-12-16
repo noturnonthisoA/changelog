@@ -1,0 +1,14 @@
+# 2025.12.03
+## 通用功能 | General
+- 通用功能: 修复所有已知错误, 优化整体FPS以及脚本执行性能 | General: fixed all known errors, improve overall FPS and script performance
+## 英雄优化 | Champions
+- EZ: 优化R多人判定逻辑, 优化连招WQ释放速度 | Ezreal: improve R multi-target logic, improve combo WQ cast speed
+- 船长: 优化团战情况下桶子炸多人判定逻辑, 优化A桶判定 | Gangplank: improve barrel multi-target explosion logic in teamfights, improve A barrel logic
+- 男枪: 增加'连招E仅空弹用'选项 | Graves: add option 'combo E only when out of ammo'
+- 卢锡安: 重做E模式逻辑, 新增智能模式(根据鼠标位置以及当前目标进行自动选择最佳位置) | Lucian: rework E mode logic, add smart mode (auto-selects best position based on mouse position and current target)
+- 琪亚娜: 修复某些情况下距离特别远的情况下也会丢Q的问题, 优化Q预判 | Qiyana: fixed Q being cast at extreme range in some cases, improve Q Prediction
+- 小火龙: 优化Q释放逻辑(连招/清线) | Smolder: improve Q cast logic (combo/LaneClear)
+- 韦鲁斯: 新增'玩法流派'菜单, 各种玩法的设置都为单独设置, 不会覆盖到其他玩法上. QWE菜单同时也增加/删除了一些选项 | Varus: add 'Playstyle' menu, each playstyle has separate settings without overwriting others; QWE menu also has some options added/removed
+- 永恩: 优化连招W逻辑, 增加一些新的连招W选项 | Yone: improve combo W logic, add new combo W options
+- 泽丽: 重做清线/补刀Q逻辑, 现在会更加的丝滑(不支持第三方走砍) | Zeri: rework LaneClear/LastHit Q logic, now smoother (third-party orbwalkers not supported)
+## 活化剂优化 | Activator

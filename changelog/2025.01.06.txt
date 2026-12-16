@@ -1,0 +1,13 @@
+# 2025.01.06
+## 通用功能 | General
+- 核心: 修复技能对金身/复活甲失效问题 | Core: fixed skills not working on Zhonya's/GA targets
+## 英雄优化 | Champions
+- 女警: 增加手动E闪按键, 并且手动E以及手动E闪都会自动衔接W技能, 回调W的部分小改动 | Caitlyn: add 'Semi E Flash Key', Also 'Semi E' and 'Semi E Flash' will try to EW Cast in same time
+- 飞机: 优化R预判 | Corki: improve R Prediction
+- 船长: 修复没学Q之前近距离不连桶的问题 | Gangplank: fixed not chaining barrels at close range before learning Q
+- 死歌: 优化Q预判 | Karthus: improve Q Prediction
+- 光辉: 连招/骚扰E2增加延迟E选项 | Lux: Combo/Harass E2 both Add 'Delay E2 Cast' option
+- 萨米拉: 优化近距离会导致不秒S的bug | Samira: fixed too closer range it wont be instance S issue
+- 乌鸦: 新增支持 | Swain: Add Support
+- 辛德拉: 优化QE释放速度 | Syndra: improve QE Cast Speed
+## 活化剂优化 | Activator

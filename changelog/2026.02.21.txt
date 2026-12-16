@@ -1,0 +1,9 @@
+# 2026.02.21
+## 通用功能 | General
+## 英雄优化 | Champions
+- 阿克尚: 技能逻辑优化；新增"手动E"按键 | Akshan: improve skill logic; add "Semi E Gapcloser" keybind
+- 凯特琳: 技能逻辑优化；优化W预判 | Caitlyn: improve skill logic; improve W Prediction
+- 艾克: 技能逻辑优化 | Ekko: improve skill logic
+- 薇恩: 技能逻辑优化 | Vayne: improve skill logic
+- 亚索: 技能逻辑优化 | Yasuo: improve skill logic
+## 活化剂优化 | Activator

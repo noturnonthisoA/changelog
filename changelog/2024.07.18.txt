@@ -1,0 +1,13 @@
+# 2024.07.18
+## 通用功能 | General
+- 通用功能: 同步14.14版本所有改动 | General: sync all changes from patch 14.14
+- 预判: '新路径预判模式' 修改了一些判定内容 | Prediction: 'new path Prediction mode' adjusted some judgement content
+## 英雄优化 | Champions
+- 阿萝拉: 新增支持 | Aurora: add support
+- 厄斐琉斯: 优化副武器的判定速度, 增加'使用卡三刀控枪逻辑'选项(W菜单里面), 控枪菜单增加'恢复默认设置'按钮以及'使用摇了摇头的控枪逻辑'按钮 | Aphelios: improve secondary weapon judgement speed, add 'use 3-shot weapon control logic' option (in W menu), add 'restore default settings' and 'use shake head weapon control logic' buttons to weapon control menu
+- 船长: 修复连招R抛错问题 | Gangplank: fixed combo R throw error
+## 活化剂优化 | Activator
+- 屏障: 优化'必死时不放'的计算判定 | Barrier: improve 'don't cast when certain death' calculation
+- 治疗: 优化'必死时不放'的计算判定 | Heal: improve 'don't cast when certain death' calculation
+- 脚本检测: 优化判定判定, 现在基本5-10分钟左右可以判定敌方是否为脚本选手 | ScriptDetect: improve judgement logic, now roughly 5-10 min to detect whether enemy is a script user
+- 野区监控: 增加'我方/敌方/河道' 提示文字颜色选项(可以自行更改), 修复河道蟹提示问题位置不对问题, 修复除了召唤师峡谷外其他模式也会提示的问题, 提高触发频率 | JungleMonitor: add 'ally/enemy/river' hint text color options (customizable), fixed river crab hint position, fixed hints showing in modes other than Summoner's Rift, increase trigger rate

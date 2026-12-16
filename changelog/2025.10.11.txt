@@ -1,0 +1,6 @@
+# 2025.10.11
+## 通用功能 | General
+- 技能格挡: 优化部分突进技能格挡逻辑 | SpellBlock: improve some dash spell block logic
+## 英雄优化 | Champions
+- 亚索: 优化Q层数逻辑，新增“Force R with Select Target”选项，优化EQ施放逻辑。 | Yasuo: improve Q Stacks logic & add 'Force R with Select Target' option, improve EQ cast logic.
+## 活化剂优化 | Activator

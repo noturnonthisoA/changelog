@@ -1,0 +1,7 @@
+# 2023.11.14
+## 通用功能 | General
+- 通用功能: 1114-1 | General: 1114-1
+## 英雄优化 | Champions
+- 瞎子: 抛错问题 | LeeSin: error throw issue
+- 霞: 连招E闪现在不会打断其他E的逻辑释放 | Xayah: combo E flash now doesn't interrupt other E logic casting
+## 活化剂优化 | Activator

@@ -1,0 +1,24 @@
+# 2024.02.18
+## 通用功能 | General
+## 英雄优化 | Champions
+- 狐狸: 支持 | Ahri: support
+- 皇子: EQ闪的一些判定逻辑 | JarvanIV: some judgement logic for EQ flash
+- 卡牌: Q无法移动目标失效问题 | TwistedFate: fixed Q failing on immobile targets
+- 火男: 清野Q会释放的更加频繁 | Brand: Q in JungleClear will be cast more frequently
+- 诺手: 手动R按键以及自动过期R现在会检测目标是否存在无敌BUFF | Darius: manual R key and auto expire R now check if target has invincible buff
+- EZ: 快速清线Q模式增加Q召唤物 | Ezreal: add Q summon to fast LaneClear Q mode
+- 天使: 连招增加6J前以及6J后使用E情况逻辑 | Kayle: add E usage logic before and after level 6 in combo
+- 卡牌: 优化选牌判定 | TwistedFate: improve card pick judgement
+- 狐狸: 支持 | Ahri: support
+- 皇子: EQ闪的一些判定逻辑 | JarvanIV: some judgement logic for EQ flash
+- 卡牌: Q无法移动目标失效问题 | TwistedFate: fixed Q failing on immobile targets
+- 火男: 清野Q会释放的更加频繁 | Brand: Q in JungleClear will be cast more frequently
+- 诺手: 手动R按键以及自动过期R现在会检测目标是否存在无敌BUFF | Darius: manual R key and auto expire R now check if target has invincible buff
+- EZ: 快速清线Q模式增加Q召唤物 | Ezreal: add Q summon to fast LaneClear Q mode
+- 天使: 连招增加6J前以及6J后使用E情况逻辑 | Kayle: add E usage logic before and after level 6 in combo
+- 卡牌: 优化选牌判定 | TwistedFate: improve card pick judgement
+- 萨米拉: EQ判定逻辑 | Samira: EQ judgement logic
+- 尼拉: EQ判定逻辑, EAQA增加一些开关来进行使用判定 | Nilah: EQ judgement logic, add some switches for EAQA usage judgement
+- 萨米拉: EQ判定逻辑 | Samira: EQ judgement logic
+- 尼拉: EQ判定逻辑, EAQA增加一些开关来进行使用判定 | Nilah: EQ judgement logic, add some switches for EAQA usage judgement
+## 活化剂优化 | Activator

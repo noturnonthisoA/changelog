@@ -1,0 +1,8 @@
+# 2023.12.09
+## 通用功能 | General
+- 通用功能: 1209-1 | General: 1209-1
+## 英雄优化 | Champions
+- 盖伦: &刀妹&尼拉&萨米拉&亚索 格挡按键 | Garen: &Irelia&Nilah&Samira&Yasuo block key
+- 金克斯: R伤害计算 | Jinx: R damage calculation
+- 尼拉: Q逻辑 | Nilah: Q logic
+## 活化剂优化 | Activator

@@ -1,0 +1,10 @@
+# 2024.10.14
+## 通用功能 | General
+- 通用功能: 活化剂 9.2 | General: Activator 9.2
+- 通用功能: 增加自动进传送门功能 | General: added auto portal entry
+- 通用功能: 修复干锅使用范围判定不准确问题 | General: fixed inaccurate cleanse range check
+- 通用功能: 优化惩戒预判判定时间 | General: improved Smite Prediction timing
+- 通用功能: 优化中亚躲蔚大招的判定 | General: improved Zhonya's dodge Vi R logic
+- 通用功能: 自动净化的最大延迟时间的滑条减少到1000(避免无效情况出现), 修复延迟计算有时候会失效的问题 | General: reduced auto-clean max delay slider to 1000 (avoid invalid cases), fixed delay calculation sometimes failing
+## 英雄优化 | Champions
+## 活化剂优化 | Activator

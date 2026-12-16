@@ -1,0 +1,8 @@
+# 2024.08.11
+## 通用功能 | General
+## 英雄优化 | Champions
+- 诺狗: R伤害现在会正常计算屏障等罩子额外生命值, 连招Q闪会计算R避免乱放 | Darius: R damage now correctly counts barrier and other shields' extra health, combo Q-Flash now accounts for R to avoid random casts
+- 船长: 优化EQE释放流畅度以及成功率, 修复某些情况下强行EQE浪费桶的问题 | Gangplank: improve EQE cast smoothness and success rate, fixed wasting barrels from forced EQE in some cases
+- 金克斯: 修复击杀R近距离判定范围太小问题 | Jinx: fixed kill R close-range judgement range too small
+- 亚索: 移除调试信息 | Yasuo: remove debug info
+## 活化剂优化 | Activator

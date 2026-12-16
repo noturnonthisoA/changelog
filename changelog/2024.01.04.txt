@@ -1,0 +1,21 @@
+# 2024.01.04
+## 通用功能 | General
+- 通用功能: 0103-1 | General: 0103-1
+- 通用功能: 聪明的墨菲特 & 泰坦 支持 | General: Smart Malphite & Nautilus support
+- 通用功能: 反突进库会在某些特殊情况下抛错的问题 | General: fixed AntiGapcloser library throwing errors in some special cases
+- 通用功能: 内置目标选择优化 '最容易击杀' 的计算方式 | General: improve built-in target selection 'easiest to kill' calculation
+- 通用功能: 0104-2 | General: 0104-2
+- 通用功能: 不能使用Kornis的活化剂, 加载会他会打断大部分脚本的释放(不止我的) | General: cannot use Kornis's activator; loading it interrupts casts of most scripts (not just mine)
+- 通用功能: 还有一些活化剂或者某些功能合集也会打断(建议自行测试) | General: some other activators or feature collections also interrupt (test them yourself)
+- 通用功能: 现在技能的碰撞检测会有单独的风墙检测(同样也会检测萨米拉的W) | General: skill collision detection now has separate wind wall detection (also detects Samira W)
+- 通用功能: 聪明的墨菲特优化连招R击杀判定 | General: improve Smart Malphite combo R kill judgement
+## 英雄优化 | Champions
+- 永恩: 连招EQ闪逻辑 | Yone: combo EQ flash logic
+- 武器: 连招抛错的问题 | Jax: fixed combo throw error
+- 机器人: '自动Q敌人到自己塔下' 现在会释放的更加频繁 | Blitzcrank: 'auto Q enemy under own tower' now casts more often
+- EZ: 增加 R的判定击杀逻辑 (适用于连招R以及击杀R) | Ezreal: add R kill judgement logic (for combo R and kill R)
+- 锤石: 现在会优先Q左键选择的目标 | Thresh: now prioritizes Q on left-click selected target
+- 泽拉斯: 自动R以及手动R按键会优先R左键选择的目标 | Xerath: auto R and manual R keybind now prioritize left-click selected target
+- 萨米拉: 增加'连招E小兵击杀敌人'选项 | Samira: add 'combo E minion kill enemy' option
+- 杰斯: 现在会集中利用存在的门来进行强化Q释放 | Jayce: now focuses on using existing doors for empowered Q casts
+## 活化剂优化 | Activator

@@ -1,0 +1,10 @@
+# 2024.12.20
+## 通用功能 | General
+- 核心: 提高合集的FPS, 优化性能 | Core: improve FPS & performance
+## 英雄优化 | Champions
+- 女警: 优化EW/EQ的释放判定逻辑, EQ现在检测敌人血量避免浪费 | Caitlyn: improve EW/EQ Cast logic, also EQ now will check target health avoid to waste
+- 蒙多: 修复无法加载的问题 | DrMundo: fixed cant be load issue
+- 蜘蛛: 修复清野蜘蛛形态W切换过快导致浪费的问题 | Elise: fixed JungleClear W waste the buff issue
+- 人马: 增加连招E2选项(仅E锁定目标或者判定E2的时间) | Hecarim: add 'Combo E2' options (for only Select Target or check Buff Timer)
+- 卡莎: 修复一个bug会导致中期开始FPS占用过高的问题, 并且修复自动进化在某些情况下会导致失效的问题 | Kaisa: fixed an issue will make lower fps in middle game, also fixed auto evlove spell not work in some case issue
+## 活化剂优化 | Activator

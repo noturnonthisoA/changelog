@@ -7,3 +7,4 @@
 - 烬: 优化W预判 | Jhin: improve W Prediction
 ## 活化剂优化 | Activator
 - 海克斯数据: 更新到12.16日数据 | HexData: Update to 12.16 Date Data
+- 原力合剂: 增加攻击范围敌人数选项 | Elixir of Force: Add AA Range Check Option

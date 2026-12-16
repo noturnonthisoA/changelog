@@ -1,0 +1,10 @@
+# 2024.07.26
+## 通用功能 | General
+- 预判: 增加'斗魂模式强制快速预判' 选项 | Prediction: add 'Arena force quick Prediction' option
+## 英雄优化 | Champions
+- 泽丽: 调整控制普攻的判定逻辑, 现在QA释放会更加频繁, 优化连招 续R判定逻辑 | Zeri: adjust attack control judgement logic, QA cast now more frequent, improve combo continue-R judgement
+- 刀妹: 修复断Q伤害计算错误问题 | Irelia: fixed wrong damage calculation for interrupted Q
+- 阿克尚: 优化控制普攻的计算方式 | Akshan: improve attack control calculation method
+## 活化剂优化 | Activator
+- 屏障: 优化预判伤害判定计算逻辑 | Barrier: improve Prediction damage judgement calculation
+- 活化剂: 优化整体性能FPS | Activator: improve overall FPS performance

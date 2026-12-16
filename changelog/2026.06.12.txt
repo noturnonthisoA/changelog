@@ -7,4 +7,3 @@
 - 小炮: 修复锁定E目标失效 | Tristana: fixed E Logic Target error issue
 - 韦鲁斯: 优化Q蓄力判定 | Varus: improve Q charge cast logic
 - 劫: 优化Q预判 | Zed: improve Q Prediction
-## 活化剂优化 | Activator

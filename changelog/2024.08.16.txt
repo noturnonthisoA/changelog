@@ -1,0 +1,7 @@
+# 2024.08.16
+## 通用功能 | General
+## 英雄优化 | Champions
+- 船长: 移除多余的调试信息 | Gangplank: remove extra debug info
+- 阿萝拉: 优化连招/骚扰 目标判定逻辑 | Aurora: improve combo/Harass target judgement logic
+- 豹女: 优化清野豹形态Q释放 | Nidalee: improve JungleClear cougar form Q cast
+## 活化剂优化 | Activator

@@ -1,0 +1,6 @@
+# 2025.11.25
+## 通用功能 | General
+- 通用功能: 框架已重构，部分内容已重写, 新增一些新的功能 | General: framework refactored, some parts rewritten, add some new features
+- 通用功能: 请重新检查并配置您的设置 | General: please recheck and configure your settings
+## 英雄优化 | Champions
+## 活化剂优化 | Activator

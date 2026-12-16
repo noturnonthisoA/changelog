@@ -1,0 +1,21 @@
+# 2026.05.25
+## 通用功能 | General
+## 英雄优化 | Champions
+- 阿狸: 技能逻辑优化 | Ahri: improve skill logic
+- 安蓓萨: 技能逻辑优化 | Ambessa: improve skill logic
+- 艾尼维亚: 技能逻辑优化 | Anivia: improve skill logic
+- 布兰德: E技能小兵逻辑优化 | Brand: improve E minion logic
+- 伊泽瑞尔: 技能逻辑优化 | Ezreal: improve skill logic
+- 蕾欧娜: R技能AoE预判优化 | Leona: improve R AoE Prediction
+- 卢锡安: Q技能扩展施法逻辑优化 | Lucian: improve Q extended cast logic
+- 拉克丝: 技能逻辑优化 | Lux: improve skill logic
+- 玛尔扎哈: 技能逻辑优化 | Malzahar: improve skill logic
+- 梅尔: 技能逻辑优化 | Mel: improve skill logic
+- 奥恩: 技能逻辑优化 | Ornn: improve skill logic
+- 奎因: 技能逻辑优化 | Quinn: improve skill logic
+- 雷恩加尔: 技能逻辑优化 | Rengar: improve skill logic
+- 薇恩: 技能逻辑优化 | Vayne: improve skill logic
+- 劫: 技能逻辑优化 | Zed: improve skill logic
+- 婕拉: 技能逻辑优化 | Zyra: improve skill logic
+- 妮蔻: 技能逻辑优化 | Neeko: improve skill logic
+## 活化剂优化 | Activator

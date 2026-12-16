@@ -1,0 +1,9 @@
+# 2024.08.31
+## 通用功能 | General
+## 英雄优化 | Champions
+- 阿萝拉: 优化Q预判 | Aurora: improve Q Prediction
+- 剑姬: 增加'一秒四破使用闪现'选项 | Fiora: add 'use Flash for one-second four-vital' option
+- 狗头: 增加'补刀Q'选项, 增加'手动W'按键, 增加'连招E蓝量控制'选项 | Nasus: add 'LastHit Q' option, add 'manual W' key, add 'combo E mana control' option
+- 宝石: W列表增加自己 | Taric: add self to W list
+- 老鼠: 增加'开R后自动Q'选项(默认关闭) | Twitch: add 'auto Q after R' option (off by default)
+## 活化剂优化 | Activator

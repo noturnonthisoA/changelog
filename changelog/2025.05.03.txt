@@ -1,0 +1,6 @@
+# 2025.05.03
+## 通用功能 | General
+- 通用功能: 尝试修复斗魂部分英雄不会放技能的问题 | try to fix some champion not cast spell in Arena Mode issue
+## 英雄优化 | Champions
+- 瞎子: 调整部分逻辑 | LeeSin: modify some logic.
+## 活化剂优化 | Activator

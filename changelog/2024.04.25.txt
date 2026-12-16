@@ -1,0 +1,9 @@
+# 2024.04.25
+## 通用功能 | General
+## 英雄优化 | Champions
+- EZ: 预判菜单增加'另外一种Q参数' 选项 (不同的命中判定, 有需要可以自行打开) | Ezreal: Prediction menu: add 'alternative Q parameters' option (different hit logic, enable if needed)
+- 萨米拉: 秒S速度加快, 现在支持在各种情况下进行秒S (有W的情况下), 现在打开秒S后不会导致卡Q | Samira: faster instant S, now works in all situations (with W available), enabling it no longer blocks Q
+- 锤石: 修复闪现后会导致判定太慢把人推走的问题 | Thresh: fixed slow judgement after Flash pushing targets away
+- 薇古丝: 优化Q预判 | Vex: improve Q Prediction
+- 维克托: 优化E预判 | Viktor: improve E Prediction
+## 活化剂优化 | Activator

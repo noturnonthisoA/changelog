@@ -1,0 +1,9 @@
+# 2024.08.02
+## 通用功能 | General
+- 预判: 修改部分英雄的底层判定逻辑, 尝试优化命中率 | Prediction: change underlying judgement logic for some champions, attempt to improve hit rate
+## 英雄优化 | Champions
+- 机器人/泰坦/派克/锤石: 优化Q预判的一些判定 | Blitzcrank & Nautilus & Pyke & Thresh: improve some Q Prediction judgements
+- 日女: 优化E预判的一些判定 | Leona: improve some E Prediction judgements
+- 德莱文: 优化捡斧头的一些判定(现在斧头会更加的依据鼠标位置来进行掉落), 默认捡斧头范围加大, 增加'显示捡斧头状态'选项 | Draven: improve axe pickup judgement (axe now drops more based on mouse position), increase default axe pickup range, add 'show axe pickup status' option
+- 豹女: 优化Q预判参数 | Nidalee: improve Q Prediction parameters
+## 活化剂优化 | Activator

@@ -1,0 +1,20 @@
+# 2024.02.27
+## 通用功能 | General
+- 通用功能: 同步到14.4 所有改动 (看更新日志好像官方和谐了滑板鞋BUG, 未测试过此变化) | General: sync all 14.4 changes (patch notes suggest the Kalista bug was fixed officially, untested)
+- 通用功能: 走砍补刀优化现在经测试10分钟115刀, 并且目前在极限范围AA的时候会更加的流畅 (下次改动会优化在大乱斗模式的一些判定逻辑) | General: improve Orbwalker LastHit, now tested 115 CS in 10 min, smoother at max range AA (next update will improve some ARAM judgement logic)
+- 通用功能: 同步到14.4 所有改动 (看更新日志好像官方和谐了滑板鞋BUG, 未测试过此变化) | General: sync all 14.4 changes (patch notes suggest the Kalista bug was fixed officially, untested)
+- 通用功能: 走砍补刀优化现在经测试10分钟115刀, 并且目前在极限范围AA的时候会更加的流畅 (下次改动会优化在大乱斗模式的一些判定逻辑) | General: improve Orbwalker LastHit, now tested 115 CS in 10 min, smoother at max range AA (next update will improve some ARAM judgement logic)
+- 通用功能: 走砍2.0优化在大乱斗模式下会A的更快速, 召唤师峡谷下判定优化 | General: improve Orbwalker 2.0 AA speed in ARAM, improve judgement in Summoner's Rift
+- 通用功能: 预判优化 | General: improve Prediction
+- 通用功能: 走砍2.0优化在大乱斗模式下会A的更快速, 召唤师峡谷下判定优化 | General: improve Orbwalker 2.0 AA speed in ARAM, improve judgement in Summoner's Rift
+- 通用功能: 预判优化 | General: improve Prediction
+## 英雄优化 | Champions
+- 卡牌: 修复按V清线的时候切黄牌的bug | TwistedFate: fixed bug where pressing V to LaneClear switches to yellow card
+- 女枪: 延长Q优化一些判定逻辑 | MissFortune: improve some delayed Q judgement logic
+- 卡牌: 修复按V清线的时候切黄牌的bug | TwistedFate: fixed bug where pressing V to LaneClear switches to yellow card
+- 女枪: 延长Q优化一些判定逻辑 | MissFortune: improve some delayed Q judgement logic
+- 狮子狗: 优先Q模式会再某些特定情况下释放错误的问题 | Rengar: fixed Q priority mode casting wrong in some situations
+- 韦鲁斯: Q优化释放判定 | Varus: improve Q cast judgement
+- 狮子狗: 优先Q模式会再某些特定情况下释放错误的问题 | Rengar: fixed Q priority mode casting wrong in some situations
+- 韦鲁斯: Q优化释放判定 | Varus: improve Q cast judgement
+## 活化剂优化 | Activator

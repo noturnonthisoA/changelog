@@ -1,0 +1,9 @@
+# 2024.04.29
+## 通用功能 | General
+- 通用功能: 同步到14.9游戏改动 | General: sync 14.9 game changes
+- 通用功能: 修复瞎子在14.9版本失效问题 | General: fixed Lee Sin failing in 14.9
+## 英雄优化 | Champions
+- 狐狸: 优化E技能参数, R增加是否允许塔下释放按键 | Ahri: improve E parameters, add R key to allow casting under turret
+- 女警: 修复反突进E抛错问题 | Caitlyn: fixed AntiGapcloser E throw error
+- 萨米拉: 被动现在会在任意模式下自动A掉 | Samira: passive now auto-attacks in any mode
+## 活化剂优化 | Activator

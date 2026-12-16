@@ -1,0 +1,7 @@
+# 2023.11.21
+## 通用功能 | General
+- 通用功能: 1121-1 | General: 1121-1
+## 英雄优化 | Champions
+- 塞拉斯: 在偷某些技能会抛错的问题 | Sylas: fixed error throw when stealing some skills
+- 塞拉斯: 目前支持95%的英雄大招, 剩下的部分大概率不会增加支持(没啥用) | Sylas: currently supports 95% of champion ultimates, remaining likely won't be added (not useful)
+## 活化剂优化 | Activator

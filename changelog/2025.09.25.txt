@@ -1,0 +1,23 @@
+# 2025.09.25
+## 通用功能 | General
+- 通用功能: 同步更新到25.19版本 | Update to 25.19 patch
+- 大乱斗雪球: 增加二段释放血量判定 | ARAM Snowball: added second-cast HP check
+- 惩戒: 增加连招自动破盾选项 | Smite: added Combo auto shield-break option
+- 自动CC: 修复部分落点判定失效问题 | Auto CC: fixed some landing-point logic failures
+- 反突进: 修复某些情况会导致乱放的问题 | AntiGapcloser: fixed random casts in some cases
+## 英雄优化 | Champions
+- 船长: 优化连招桶子判定逻辑 | Gangplank: improved Combo barrel logic
+- 格温: 增加爆发连招按键 | Gwen: added burst combo key
+- 霞: 增加'使用延迟E闪'选项, 重写E闪判定逻辑 | Xayah: added 'use delayed E-Flash' option, rewrote E-Flash logic
+- 刀妹: 重做完毕 | Irelia: fixed Q damage calculate
+- 亚飞: 更新小湫切刀配置, 优化特殊连招释放逻辑, 优化击杀伤害计算判定, 手动R释放速度现在会更快, 优化折镜Q释放逻辑 | Aphelios: improve Crescendum Q Cast logic
+- 卡莎/梅尔/云阿娜/奥拉夫: 优化技能预判 | Kaisa & Mel & Yunara & Olaf: improved skill Prediction
+- 金克斯: 增加连招WPoke模式选项, 优化W/E预判+E逻辑, 增加手动E按键 | Jinx: added Combo WPoke mode option, improved W/E Prediction + E logic, added manual E key
+- 豹女: 修复豹形态下的W释放判定 | Nidalee: fixed cougar form W cast logic
+- 轮子妈: 增加Q预判模式切换选项 | Sivir: added Q Prediction mode switch option
+- 韦鲁斯: 重做QE释放逻辑 | Varus: reworked QE cast logic
+- 寒冰: 优化W逻辑(增加更多的选项来支持释放判定) | Ashe: improved W logic (more options for cast logic)
+- 发条: 增加'下次连招使用R'选项 | Orianna: added 'use R on next combo' option
+- 死歌/岩雀: 优化极限范围释放判定 | Karthus & Taliyah: improved max-range cast logic
+- 蛮王: 修复斗魂模式下会无脑暂停躲避的问题 | Tryndamere: fixed R Stop evade block in Arena Mode issue
+## 活化剂优化 | Activator

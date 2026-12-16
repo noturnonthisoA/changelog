@@ -1,0 +1,11 @@
+# 2025.02.12
+## 通用功能 | General
+- 通用功能: 重构部分底层框架, 提升整体脚本性能+运行速率 | overwrite some framework for FPS improve & execution speed.
+- 通用功能: 对于潘森E的格挡判定现在会更好一些 | For Pantheon E KS check now calc better
+- 通用功能: 现在清野的第一目标会优先对于当前攻击的目标释放技能 | in JungleClear first Target will choice current attack target first now (for all champion spell cast)
+## 英雄优化 | Champions
+- 烬: 优化AQ衔接判定逻辑(避免设置走砍后摇过低时会导致卡A问题) | Jhin: improve AQ Cast logic (avoid when orb->Windup time too lower will make champion stuck issue)
+- 金克斯: 优化R伤害计算判定 | Jinx: improve R damage calculate
+- 塞拉斯: 优化底层框架, 修复窃取兰博R单人时不会放的问题 | Sylas: improve framework for R steal, fixed after Steal Rumble R it wont be cast in single target issue (Semi R Key)
+- 泽丽: 增加'清野仅满被动平A'选项(默认关闭) | Zeri: add 'Jungle Only Full Passive Attack' option (default OFF)
+## 活化剂优化 | Activator

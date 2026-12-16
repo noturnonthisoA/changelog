@@ -1,0 +1,9 @@
+# 2026.04.21
+## 通用功能 | General
+- 技能阻挡: 模块优化 | SpellBlock: improve SpellBlock module
+## 英雄优化 | Champions
+- 安蓓萨: 技能逻辑优化 | Ambessa: improve skill logic
+- 伊泽瑞尔: 技能逻辑优化；优化Combo强制射击单个目标逻辑 | Ezreal: improve skill logic; improve Combo force-shoot single target logic
+- 卡莎: 技能逻辑优化 | Kaisa: improve skill logic
+- 泽丽: 技能逻辑优化 | Zeri: improve skill logic
+## 活化剂优化 | Activator

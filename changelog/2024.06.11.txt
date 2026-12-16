@@ -1,0 +1,8 @@
+# 2024.06.11
+## 通用功能 | General
+## 英雄优化 | Champions
+- 瞎子: 修复回旋踢报错问题 | LeeSin: fixed Insec kick throw error
+- EZ: 优化WQ的释放判定逻辑 | Ezreal: improve WQ cast logic
+- 塞拉斯: 修复窃取泽拉斯R抛错问题 | Sylas: fixed stealing Xerath R throw error
+- 船长: 修复在特殊模式下不A桶Q桶问题 | Gangplank: fixed not AA-ing or Q-ing barrels in special modes
+## 活化剂优化 | Activator

@@ -1,0 +1,10 @@
+# 2024.06.04
+## 通用功能 | General
+- 通用功能: 目前有些英雄会导致莫名其妙崩溃问题(经测试为核心问题, 已反馈官方), 暂时做了个临时处理来修复此bug, 此问题触发频率很低, 基本很难触发 | General: some champions currently crash for unknown reasons (tested as a core issue, reported to official); added a temporary workaround, very low trigger rate
+- 通用功能: 增加剑姬支持(全功能, 目前为测试版本, 有任何问题可以反馈) | General: add Fiora support (full features, currently in beta, feedback welcome)
+## 英雄优化 | Champions
+- 赛娜: 修复加载错误问题(0531-1已实装) | Senna: fixed loading error (implemented in 0531-1)
+- 金克斯: 优化Q切枪范围判定 | Jinx: improve Q gun-switch range logic
+- 奎因: 击杀E现在能正常判定AA伤害 | Quinn: Kill E now accounts for AA damage
+- 塞拉斯: 优化R释放速度 | Sylas: improve R cast speed
+## 活化剂优化 | Activator

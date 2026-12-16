@@ -1,0 +1,10 @@
+# 2025.01.15
+## 通用功能 | General
+- 通用功能: 所有支持推塔的技能现在会严格根据技能清线菜单里面的设置来检测敌人是否释放 | now All support BuildClear skillshot will check 'Spell Farm/Harass' Menu to check enemy nearby or not to choice cast
+- 反突进: 调整部分反突进技能终点位置计算错误问题 | AntiGapcloser: fixed some spell endPosition calc error issue
+## 英雄优化 | Champions
+- 亚飞: 优化Q/R预判逻辑, 调整部分连招切枪流畅度, 优化A通碧被动可能会导致磁吸的问题 | Aphelios: improve Q/R Prediction, improve some gun cast/switch logic make it more smooth, fixed sometimes attack caribrum passive will make champion magnet issue
+- 光辉: 优化Q穿透判定, 新增自动E2击杀选项 | Lux: improve Q extend hit logic, add Auto E Ks Option
+- 女枪: 优化延长Q拓展逻辑 | MF: improve Q extend calc logic
+- 泽丽: 修复清线/补刀模式下不会使用普攻补尾刀问题 | Zeri: fixed LaneClear/Lasthit wont be use AA lasthit issue
+## 活化剂优化 | Activator

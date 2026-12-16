@@ -1,0 +1,22 @@
+# 2025.11.26
+## 通用功能 | General
+- 技能格挡: 增加人性化菜单选项, 增加亚恒全技能格挡 | SpellBlock: add user-friendly menu options, add Zaahen full skill SpellBlock
+## 英雄优化 | Champions
+- 亚飞: 修复R闪抛错问题, 增加绿紫QRAQ特殊连招(击杀), 增加红R回血逻辑(预判伤害), 优化红白切换流畅度, 重写萤焰R多人爆炸逻辑, 增加折镜R多人逻辑(默认关闭) | Aphelios: fixed R Flash throw error, add green-purple QRAQ special combo (kill), add red R heal logic (predict damage), improve red-white weapon swap smoothness, rework Infernum R multi-target explosion logic, add Crescendum R multi-target logic (default off)
+- 剑姬: 修复抛错问题 + 优化连招E释放逻辑 | Fiora: fixed throw error + improve combo E cast logic
+- 船长: 提高走砍A桶优先级 | Gangplank: increase Orbwalker A barrel priority
+- 金克斯: 修复抛错问题 | Jinx: fixed error throw issue
+- 亚索: 优化Q3预判 + EQ释放范围判定 | Yasuo: improve Q3 Prediction + EQ cast range logic
+- 永恩: 优化R预判 | Yone: improve R Prediction
+- 梅尔: 优化Q/E预判 | Mel: improve Q/E Prediction
+- 狮子狗: 修复自动W抛错问题 | Rengar: fixed auto W throw error
+- 辛德拉: 重写完毕, 增加一些新的选项来提升Q/W/E逻辑, 优化W释放逻辑+W1的释放速度, 优化EAA释放逻辑 | Syndra: rewrite complete, add new options to improve Q/W/E logic, improve W cast logic + W1 cast speed, improve EAA cast logic
+- 大嘴: 增加清线/清野R逻辑 (无限火力可以自行打开) | KogMaw: add LaneClear/JungleClear R logic (can be enabled manually for URF)
+- 塞拉斯: 修复不放技能问题 | Sylas: fixed skills not being cast
+- EZ: 优化Q预判 | Ezreal: improve Q Prediction
+- 滑板鞋: 增加更多的翻墙点位 | Kalista: add more wall-jump spots
+- 死歌: 优化Q预判 | Karthus: improve Q Prediction
+- 老鼠: 修复击杀E判定抛错问题 | Twitch: fixed kill E logic throw error
+- 亚恒: 优化连招W逻辑, 修复打断技能会抛错的问题, 优化连招流畅度+技能释放度, 移除部分选项, 优化R逻辑, 增加W闪按键, 增加连招R总开关按键 | Zaahen: improve combo W logic, fixed InterruptSpell throw error, improve combo smoothness + skill cast rate, remove some options, improve R logic, add W Flash keybind, add combo R master toggle keybind
+## 活化剂优化 | Activator
+- 活化剂: 框架已重构，部分内容已重写, 新增一些新的功能(请重新检查并配置您的设置) | Activator: framework refactored, some parts rewritten, add new features (please recheck and configure your settings)

@@ -1,0 +1,10 @@
+# 2024.04.24
+## 通用功能 | General
+- 通用功能: 反突进修复部分技能检测失效问题 | General: AntiGapcloser: fixed detection failure for some skills
+## 英雄优化 | Champions
+- 皇子: 优化清野的判定逻辑 | JarvanIV: improve JungleClear logic
+- 瞎子: 优化Q预判 | LeeSin: improve Q Prediction
+- 卡牌: 连招以及反突进 在可直接W击杀敌人的时候 会直接秒切不会再进行人性化判定 | TwistedFate: Combo and AntiGapcloser now switch instantly when W can kill the enemy, skipping humanized judgement
+- 老鼠: 增加'R剩余时间显示' 选项 | Twitch: add 'R remaining time display' option
+- 琪亚娜: 增加新的技能碰撞检测判定逻辑(未测试, 有问题反馈) | Qiyana: add new skill collision detection logic (untested, report issues)
+## 活化剂优化 | Activator

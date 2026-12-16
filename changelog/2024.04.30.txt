@@ -1,0 +1,6 @@
+# 2024.04.30
+## 通用功能 | General
+## 英雄优化 | Champions
+- 德莱文: 在忽略捡斧头选项里面增加'躲避技能开关以及躲避危险级'选项 (来让你吃部分技能去捡斧头) | Draven: in ignore axe pickup options, add 'dodge skills toggle and dodge danger level' (to take some skills and pick up axes)
+- 韦鲁斯: 增加'手动Q蓄力时自动Q2'选项(默认关闭) | Varus: add 'auto Q2 while manually charging Q' option (off by default)
+## 活化剂优化 | Activator

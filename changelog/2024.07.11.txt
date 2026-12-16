@@ -1,0 +1,7 @@
+# 2024.07.11
+## 通用功能 | General
+## 英雄优化 | Champions
+- 蛇女: 优化连招R击杀判定逻辑, 修改Q预判数据 | Cassiopeia: improve combo R kill judgement logic, adjust Q Prediction data
+- 诺手: 增加'连招E直接放' 按键 | Darius: add 'combo E cast directly' key
+- 泰坦: 增加'使用 Q逃跑' 选项 | Nautilus: add 'use Q to escape' option
+## 活化剂优化 | Activator

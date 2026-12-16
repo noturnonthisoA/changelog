@@ -1,0 +1,8 @@
+# 2024.09.06
+## 通用功能 | General
+## 英雄优化 | Champions
+- 瑞兹: 新增支持 | Ryze: add support
+- 大虫子: 调整Q预判判定 | Chogath: adjust Q Prediction judgement
+- 光辉: 优化Q/E预判 | Lux: improve Q/E Prediction
+- 小火龙: 增加'手动W按键', 连招W增加范围设置 | Smolder: add 'manual W key', add range setting to combo W
+## 活化剂优化 | Activator

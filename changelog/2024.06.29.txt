@@ -1,0 +1,12 @@
+# 2024.06.29
+## 通用功能 | General
+- 目标选择: 现在EZ/德莱文/滑板鞋/老鼠 会根据技能伤害以及其他方面来快速选择目标 | TargetSelector: Ezreal/Draven/Kalista/Twitch now pick targets quickly based on skill damage and other factors
+## 英雄优化 | Champions
+- 卡密尔: 新增支持 | Camille: add support
+- 阿克尚: 优化逃跑E释放逻辑, 优化Q预判, 增加'连招E距离判定'选项, 增加'连招E下车'选项, 优化双A判定(避免浪费第二发A错目标) | Akshan: improve escape E logic, improve Q Prediction, add 'Combo E distance judgement' option, add 'Combo E dismount' option, improve double AA logic (avoid wasting the second AA on the wrong target)
+- 狗: 增加'手动Q按键', 增加多种Q2释放逻辑选项 | Nasus: add 'manual Q key', add multiple Q2 cast logic options
+- 豹女: 优化人形态清野W释放位置 | Nidalee: improve human-form JungleClear W cast position
+- 发条: 优化清线Q释放判定 | Orianna: improve LaneClear Q cast logic
+- 潘森: 优化Q预判 | Pantheon: improve Q Prediction
+- 老鼠: 增加'开R后自动切换目标来命中多个敌人'选项 | Twitch: add 'auto-switch targets after R to hit multiple enemies' option
+## 活化剂优化 | Activator

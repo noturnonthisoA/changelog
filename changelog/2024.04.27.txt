@@ -1,0 +1,10 @@
+# 2024.04.27
+## 通用功能 | General
+- 通用功能: 突进库修复武器E检测不完全问题 | General: Gapcloser list: fixed incomplete Jax E detection
+- 通用功能: 格挡库修复剑姬W对于某些技能会抛错问题 | General: SpellBlock list: fixed Fiora W throwing errors on some skills
+## 英雄优化 | Champions
+- 刀妹: 修复击杀Q不检测安全检测问题(导致断Q), 修复三相伤害检测 | Irelia: fixed kill Q skipping safety checks (causing Q to drop), fixed Trinity Force damage detection
+- 奎因: 修复连招抛错问题 | Quinn: fixed combo error throw issue
+- 维克托: 增加RW连招使用, 增加'手动W按键', 增加'R打断技能'选项 | Viktor: add RW combo, add 'manual W key', add 'R interrupt skills' option
+## 活化剂优化 | Activator
+- 活化剂: 净化增加'仅敌人在附近在净化' 选项, 修复梦魇E在此版本失效的问题 | Activator: Cleanse: add 'only Cleanse when enemies are nearby' option, fixed Nocturne E failing this patch

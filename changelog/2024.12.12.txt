@@ -1,0 +1,15 @@
+# 2024.12.12
+## 通用功能 | General
+- 通用功能: 同步到游戏14.24版本改动 | Compare with 14.24 patch change
+- 反突进/打断技能/自动CC: 修复在某些特殊情况下会乱丢/空掉的问题(只修复了可能的某些情况, 直至目前0录像反馈, 暂时无法完整修复) | AntiGapcloser/Interrupt/Auto CC: fixed random casts/misses in some cases (only some cases fixed; no replay feedback so far, cannot fully fix)
+## 英雄优化 | Champions
+- 飞机: 增加'锁定E面相'按键 (测试功能, 测试人员1个星期都没反馈结果, 有问题的话看情况调整) | Corki: add 'Lock E Facing Position' key (for E Max Damage)
+- 蒙多: 增加连招W2使用逻辑, 优化W1释放判定 | DrMundo: add 'Combo W2' logic option, improve Combo W1 Cast logic
+- EZ: 优化自动保持被动的判定逻辑(避免浪费), 优化清线/补刀Q 有可能会导致人物停顿的问题, 优化补刀血量判定避免浪费 | Ezreal: improve 'Auto Keep Passive' option, fixed LaneClear/LastHit Q sometimes will make player not move issue, improve lasthit prediction for avoid waste q
+- 船长: 深化三连桶的连桶位置计算逻辑, 优化抢桶的血量计算判定 | Gangplank: improve Thrid Barrel logic, improve Q/A to barrel prediction
+- 刀妹: 优化Q伤害计算判定(计算90%物品以及正常计算耀光效果), 优化E命中率 | Irelia: improve Q damage calculate, improve E hitchange
+- 杰斯: 修复一级不会放Q的问题 | Jayce: fixed wont be cast Q in lv1 issue
+- 薇古丝: 修复手动R按键对于刷新后/R2失效的问题 | Vex: fixed 'Semi R' not work with R2 and After Refresh issue
+- 维克托: 同步到14.24游戏改动 | Viktor: update to 14.24 patch change
+- 泽拉斯: 修复开R的时候有时候会移动一下导致取消的问题, 并且开R时会自动屏蔽躲避 | Xerath: fixed sometimes will cancel R issue, also it will disable evade when r active
+## 活化剂优化 | Activator

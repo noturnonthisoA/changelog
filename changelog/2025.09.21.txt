@@ -1,0 +1,9 @@
+# 2025.09.21
+## 通用功能 | General
+## 英雄优化 | Champions
+- 厄斐琉斯: 优化抢人头伤害检查，Semi R施放会更快 | Aphelios: improve KS Damage Check + Semi R Cast will more faster
+- 艾瑞莉娅: 重做完成 | Irelia: rework finish
+- 金克丝: 优化消耗模式W施放 | Jinx: improve Poke Mode W Cast
+- 卡莎: 优化RQ逻辑施放 | Kaisa: improve RQ logic cast
+- 奥拉夫: 优化Q预判 | Olaf: improve Q Prediction
+## 活化剂优化 | Activator

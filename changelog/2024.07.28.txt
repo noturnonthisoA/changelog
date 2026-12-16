@@ -1,0 +1,14 @@
+# 2024.07.28
+## 通用功能 | General
+- 格挡模块: 修复日女E格挡失效问题(如有其他格挡技能失效请反馈) | SpellBlock: fixed Leona E SpellBlock not working (report if other SpellBlock skills fail)
+## 英雄优化 | Champions
+- 凯南: 新增支持 | Kennen: add support
+- 劫: 新增支持 | Zed: add support
+- 泽丽: 新增QAQ 召唤物的逻辑 | Zeri: add QAQ summon logic
+- 蛇女/发条/泽丽: 增加 '防止空大' 选项 | Cassiopeia & Orianna & Zeri: add 'prevent wasting R' option
+- EZ/死歌/凯南/劫: 增加 '显示快速清线状态' 选项 | Ezreal & Karthus & Kennen & Zed: add 'show quick LaneClear status' option
+- 泽丽: 优化R的预判判定敌人逻辑 | Zeri: improve R Prediction enemy judgement
+- 亚索: 优化Q3的预判, 修复'显示连招E状态'文字过大问题(动过此选项的, 重新调一下大小即可恢复正常) | Yasuo: improve Q3 Prediction, fixed 'show combo E status' text being too large (readjust size once to restore)
+- EZ: Q菜单增加 快速预判的Q参数设置滑条 (给有足够能力调试的人使用, 不会的请勿乱动此选项) | Ezreal: add quick Prediction Q parameter sliders to Q menu (for capable debuggers; do not touch if unsure)
+## 活化剂优化 | Activator
+- 活化剂: 尝试修复面对地方是女警时有有几率导致崩溃的问题(如有此问题请截图崩溃的2个弹窗, 目前没有更多信息, 暂时无法完全修复) | Activator: attempt to fix crash chance when enemy is Caitlyn (if this happens, screenshot both crash popups; not enough info to fully fix yet)

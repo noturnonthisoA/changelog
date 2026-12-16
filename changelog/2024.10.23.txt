@@ -1,0 +1,16 @@
+# 2024.10.23
+## 通用功能 | General
+- 通用功能: 适配14.21版本更新，修复部分加载报错问题 | General: Update to 14.21 patch change & fixed some load error issue
+## 英雄优化 | Champions
+- 阿狸: 优化防突进E施放 | Ahri: improve AntiGapcloser E cast
+- 皇子: 优化Q/E预判 | J4: improve Q/E Prediction
+- 卡西奥佩娅: 优化连招目标选择，新增“可AoE命中时禁用连招R抢人头”选项 | Cassiopeia: improve combo target selector, Add 'Disable Combo R Ks if can Aoe Hits' option
+- 德莱厄斯: 连招Q闪现现在支持手动Q施放，修复部分情况导致W施放异常的问题 | Darius: Combo Q Flash now work with manual q cast, fixed some case will make W cast broken issue
+- 乐芙兰: 修复W2/R2法术格挡失效的问题 | Leblanc: fixed W2/R2 Spellblock not work issue
+- 奈德丽: 修复逃跑模式失效的问题 | Nidalee: fixed Flee Mode work fail issue
+- 劫: 优化E施放逻辑（连招/消耗模式） | Zed: improve e cast logic (combo/harass mode)
+- 泽丽: 安全检查滑块现在可设置更高数值 | Zeri: Safety check slider now can change more high value
+## 活化剂优化 | Activator
+- 活化剂: 优化AutoCleanese部分情况下失效的问题 | Activator: Improve AutoCleanese work fail in some case
+- 活化剂: 优化AutoSmite伤害预判 | Activator: Improve AutoSmite PredictDamage
+- 活化剂: 修复AutoZhonya部分情况下的拦截问题 | Activator: Fixed AutoZhonya block in some case

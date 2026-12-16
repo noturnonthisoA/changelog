@@ -1,0 +1,8 @@
+# 2024.11.11
+## 通用功能 | General
+- 通用功能: 所有英雄清线模式移除部分召唤物追踪（部分情况下不再浪费技能） | General: All Champion LaneClear Mode remove some pets trace (wont be waste spell in some case)
+## 英雄优化 | Champions
+- 艾瑞莉娅: 优化Q伤害计算 | Irelia: improve Q damage calculate
+- 奎因: 新增“Allow Under Turret E”选项，优化Q预判检查（现在可追踪AoE Q），并优化强制标记目标逻辑 | Quinn: add 'Allow Under Turret E' option, improve Q prediction check (will trace aoe q now), also improve force on mark target logic
+- 锐雯: 优化W预判范围，修复选中目标后orb失效的问题，修复Q1突进选项无法关闭的问题，优化部分连招逻辑施放，优化爆发连招逻辑施放，优化Q突进预判范围检查 | Riven: improve W pred range, fixed after select target will make orb not work issue, fixed Q1 dash option cant be disable issue, improve some combo logic cast, improve burst combo logic cast, improve q dash pred range check
+## 活化剂优化 | Activator

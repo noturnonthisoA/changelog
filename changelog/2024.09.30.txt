@@ -1,0 +1,15 @@
+# 2024.09.30
+## 通用功能 | General
+- 通用功能: 检测无敌BUFF或者其他状态等也支持终极魔典模式 | General: invincible buff and other status detection now supports Ultimate Spellbook mode
+## 英雄优化 | Champions
+- 阿木木: 优化Q预判 | Amumu: improve Q Prediction
+- 女枪: 优化反突进E判定 | MissFortune: improved AntiGapcloser E logic
+- 萨勒芬妮: 优化R预判延长判定逻辑 | Seraphine: improved R Prediction extended logic
+- 塞拉斯: 修复窃取维克托R后会导致无法正常跟随R的问题 | Sylas: fixed unable to follow R after stealing Viktor R
+- 维克托: 优化连招R选定目标后释放没法按照条件判定的问题 | Viktor: improved Combo R not respecting conditions after target selection
+## 活化剂优化 | Activator
+- 活化剂: 修复终极魔典下, 设置技能为F位置时会导致抛错&崩溃&功能失效的问题 | Activator: fixed throw error/crash/feature failure when setting skill to F slot in Ultimate Spellbook
+- 活化剂: 修复终极魔典下, 拿到阿萝拉/螳螂/阿卡丽R/时光R时会导致一直刷菜单的问题 | Activator: fixed menu spam when getting Aurora/Kha'Zix/Akali R/Zilean R in Ultimate Spellbook
+- 活化剂: 修复终极魔典下, 发条R/小鱼R/纳尔R/炸弹人R无法正常使用问题 | Activator: fixed Orianna R/Fizz R/Gnar R/Ziggs R not working in Ultimate Spellbook
+- 活化剂: 修复终极魔典下, 某些技能伤害不准确的问题 | Activator: fixed inaccurate skill damage for some skills in Ultimate Spellbook
+- 活化剂: 终极魔典增加是否使用技能总开关 | Activator: added master switch for Ultimate Spellbook skill use

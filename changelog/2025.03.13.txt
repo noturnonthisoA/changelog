@@ -1,0 +1,8 @@
+# 2025.03.13
+## 通用功能 | General
+- 通用功能: 活化剂 15.5 | General: Activator 15.5
+- 通用功能: 斗魂瑟提boss攻击更改为石桩 | General: changed Arena Sett boss attack to dummy
+- 通用功能: 涡轮罐更改为在净化菜单里面显示 | General: moved Turbo Chemtank display to Cleanse menu
+- 通用功能: 增加一些斗魂物品支持(如有缺少请反馈) | General: added support for some Arena items (report missing)
+## 英雄优化 | Champions
+## 活化剂优化 | Activator

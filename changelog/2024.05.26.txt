@@ -1,0 +1,10 @@
+# 2024.05.26
+## 通用功能 | General
+## 英雄优化 | Champions
+- 寒冰: 增加'连招E'逻辑 | Ashe: add 'Combo E' logic
+- 死歌: Q现在会释放的更加频繁(所有模式下) | Karthus: Q now casts more frequently (all modes)
+- 光辉: 修复'骚扰E'开关无效问题, 修复'连招QER'会R歪的问题, 修复R范围过大问题 | Lux: fixed 'Harass E' toggle not working, fixed 'Combo QER' casting R off-target, fixed R range being too large
+- 奎因: 增加'连招W'逻辑 | Quinn: add 'Combo W' logic
+## 活化剂优化 | Activator
+- 活化剂: '斗魂竞技场' 卡BUG增加延迟, 经过测试现在不会把钱卡没了 | Activator: Arena bug exploit: add delay, tested and gold is no longer lost
+- 活化剂: 修复自动中亚格挡技能菜单开关失效问题 | Activator: fixed auto Zhonya's spell-block menu toggle not working

@@ -1,0 +1,12 @@
+# 2024.07.05
+## 通用功能 | General
+## 英雄优化 | Champions
+- 阿克尚: 现在E的途中不会释放R(有需求可以自行手动R), 优化连招E3下车的判定逻辑, 优化延长Q的释放判定逻辑, 优化双A被动判定逻辑(针对清线/A塔) | Akshan: R is no longer cast during E (use manual R if needed), improve Combo E3 dismount logic, improve extended Q cast logic, improve double AA passive logic (for LaneClear/turret AA)
+- 死歌: 更换Q预判参数 | Karthus: change Q Prediction parameters
+- 卡米尔: 优化塔下检测判定 | Camille: improve under-turret detection
+- 诺手: 增加'开Q时禁止躲避' 选项 | Darius: add 'disable Evade while Q is active' option
+- 卢锡安: 优化R锁定塔下检测判定 | Lucian: improve R lock under-turret detection
+- 潘森: 优化E锁定塔下检测判定 | Pantheon: improve E lock under-turret detection
+- 永恩: 手动EQ闪修复不E问题 | Yone: manual EQ-Flash: fixed E not casting
+- 豹女: 修复清野抽搐问题, 修复清野R不会切换的bug, 现在清野人形态QW基本只对大野怪使用, 增加清线Q豹形态下快速AQ排眼逻辑 | Nidalee: fixed JungleClear stuttering, fixed JungleClear R not switching, human-form JungleClear QW now targets large monsters only, add fast AQ ward-clear logic for cougar-form LaneClear Q
+## 活化剂优化 | Activator

@@ -1,0 +1,10 @@
+# 2025.02.27
+## 通用功能 | General
+- 技能清野: 现在在这个菜单里面可以自己设置附近有小兵时不使用技能清野 | SpellFarm: Now you can change the value if any minion nearby Monster and then disable cast on it
+## 英雄优化 | Champions
+- 剑姬: 优化一些锁定破绽的小判定 | Fiora: improve some Lock Vital logic
+- 船长: 优化一键EQE释放逻辑 | Gangplank: improve 'Semi EQE Logic'
+- 金克斯: 调整了W的预判参数 | Jinx: change W Prediction data
+- 瞎子: 修复按键设置回旋踢位置失效问题, 增加'允许打断Q突进来进行摸眼回旋踢'选项 | LeeSin: fixed Insec Postion cant be set issue, add 'Allow Block Q Dashing to Use W/Others to Insec' option
+- 泰坦: 增加W格挡普攻选项 | Nautilus: add Auto W Block Attack options
+## 活化剂优化 | Activator

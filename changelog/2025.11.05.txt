@@ -1,0 +1,24 @@
+# 2025.11.05
+## 通用功能 | General
+- 通用功能: 同步更新到25.22游戏版本 | General: synced update to game patch 25.22
+- 技能格挡: 修复妮蔻R/大头E格挡 | SpellBlock: fixed Neeko R/Heimerdinger E SpellBlock
+- 内置目标选择: 修复无敌目标无法关闭的问题 | Internal TS: fixed invincible-target option not being disableable
+- 自动CC: 优化所有支持的英雄释放判定 | Auto CC: improved cast logic for all supported champions
+## 英雄优化 | Champions
+- 卢锡安: 重写拓展Q逻辑, 优化连招智能模式技能释放 | Lucian: rewrote extended Q logic, improved Combo smart mode skill cast
+- 男枪: 重写Q墙体碰撞检测, 优化QE/EQ释放 | Graves: rewrote Q wall collision detection, improved QE/EQ cast
+- 女枪: 重写拓展Q逻辑 | MissFortune: rewrote extended Q logic
+- 卡莎: 优化RW释放目标判定 | Kaisa: improve RW cast target logic
+- 铁男: 优化E预判 | Mordekaiser: improve E Prediction
+- 机器人/锤石: 重制'Q预判模式' | Blitzcrank & Thresh: rework 'Q Prediction Mode'
+- 维克托: 优化极限E释放逻辑 | Viktor: improve max-range E cast logic
+- EZ: 优化连招目标锁定逻辑, 修复自动RCC不工作问题, 优化反突进E判定 | Ezreal: improve combo target lock logic, fixed Auto R CC not working, improve AntiGapcloser E logic
+- 德莱文: 修复连招W抛错, 优化多斧头情况下判定逻辑(根据鼠标位置更优判定是否继续捡) | Draven: fixed combo W throw error, improved multi-axe logic (better mouse-based decision on whether to keep picking up)
+- 船长: 修复R抛错 | Gangplank: fixed R throw error
+- 烬: 优化W预判 | Jhin: improve W Prediction
+- 派克: 增加更多的满蓄力Q选项, 修复某些情况下会导致Q消失问题 | Pyke: add more full-charge Q options, fixed Q disappearing in some cases
+- 泽丽: 优化W预判 | Zeri: improve W Prediction
+- 金克斯: 优化连招QAQ重置判定逻辑 | Jinx: improve combo QAQ reset logic
+## 活化剂优化 | Activator
+- 惩戒: 优化血量预判判定 | Smite: improved HP Prediction logic
+- 屏障: 支持海克斯大乱斗的捣蛋鬼释放 | Barrier: added support for Hextech ARAM Trickster cast

@@ -1,0 +1,16 @@
+# 2024.02.24
+## 通用功能 | General
+- 通用功能: 活化剂净化移除束缚开关(因为目前已知的所有束缚效果使用净化等于没用, 还是粘着你跑不了) | General: remove Cleanse root option from Activator (Cleanse has no effect on all known roots, still stuck)
+- 通用功能: 活化剂净化移除束缚开关(因为目前已知的所有束缚效果使用净化等于没用, 还是粘着你跑不了) | General: remove Cleanse root option from Activator (Cleanse has no effect on all known roots, still stuck)
+## 英雄优化 | Champions
+- 奎因: 支持 | Quinn: support
+- 永恩: Q打断技能抛错问题 | Yone: fixed Q interrupt skill error throw
+- 泽丽: 部分翻墙点失败率较高的问题 | Zeri: fixed high failure rate for some wall jumps
+- 女枪: 骚扰延长Q优化判定(目前有2种判定逻辑同时计算 但是不会影响FPS) | MissFortune: improve Harass delayed Q judgement (2 judgement logics now computed together, no FPS impact)
+- 薇恩: 骚扰Q增加蓝量控制 | Vayne: add mana control to Harass Q
+- 奎因: 支持 | Quinn: support
+- 永恩: Q打断技能抛错问题 | Yone: fixed Q interrupt skill error throw
+- 泽丽: 部分翻墙点失败率较高的问题 | Zeri: fixed high failure rate for some wall jumps
+- 女枪: 骚扰延长Q优化判定(目前有2种判定逻辑同时计算 但是不会影响FPS) | MissFortune: improve Harass delayed Q judgement (2 judgement logics now computed together, no FPS impact)
+- 薇恩: 骚扰Q增加蓝量控制 | Vayne: add mana control to Harass Q
+## 活化剂优化 | Activator

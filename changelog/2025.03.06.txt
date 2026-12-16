@@ -1,0 +1,9 @@
+# 2025.03.06
+## 通用功能 | General
+- 通用功能: 同步到15.5版本改动 | Update to 15.4&15.5 game patch change
+- 通用功能: 活化剂重新开放斗魂竞技场支持(支持大部分物品使用) | Activator Support Arena again (Support almost item usage)
+- 通用功能: 合集预判优化在斗魂竞技场释放的判定逻辑 | Aio Prediction work will better in Arena Mode
+## 英雄优化 | Champions
+- 吸血鬼: 修复部分人开W后会导致躲避一直显示暂停问题 | Vladimir: fixed some case will make Evade show pause issue
+- 霞: 增加屏蔽E释放按键 | Xayah: Add 'Disable E Cast' key
+## 活化剂优化 | Activator

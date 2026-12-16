@@ -1,0 +1,9 @@
+# 2023.11.23
+## 通用功能 | General
+- 通用功能: 1123-1 | General: 1123-1
+## 英雄优化 | Champions
+- 卢锡安: 新增支持 | Lucian: add support
+- 男枪: 反突进逻辑 | Graves: AntiGapcloser logic
+- 塞拉斯: 偷'烬'以及'泽拉斯'大招会抛错的问题 | Sylas: fixed error throw when stealing Jhin and Xerath ultimates
+- 诺手: &EZ&尼菈&塞娜&霞 反突进逻辑 | Darius: &EZ&Nilah&Senna&Xayah AntiGapcloser logic
+## 活化剂优化 | Activator

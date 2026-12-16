@@ -1,0 +1,20 @@
+# 2024.02.21
+## 通用功能 | General
+- 通用功能: 打断技能库现在可以单独设置打断某个技能, 而不是全部都默认强制去打断了 | General: interrupt skill library now supports setting each skill individually instead of forcing all interrupts by default
+- 通用功能: 反突进库移除爆炸果子的开关(其他突进已经包括此效果) | General: remove blast cone switch from AntiGapcloser library (other gap closers already include this effect)
+- 通用功能: 打断技能库现在可以单独设置打断某个技能, 而不是全部都默认强制去打断了 | General: interrupt skill library now supports setting each skill individually instead of forcing all interrupts by default
+- 通用功能: 反突进库移除爆炸果子的开关(其他突进已经包括此效果) | General: remove blast cone switch from AntiGapcloser library (other gap closers already include this effect)
+## 英雄优化 | Champions
+- 发条: 支持 | Orianna: support
+- 天使: 连招Q现在会检测蓝量来进行使用 | Kayle: combo Q now checks mana before use
+- 女枪: 骚扰延长Q现在会判定更多目标 | MissFortune: Harass delayed Q now judges more targets
+- 尼拉: 优化连招R闪判定逻辑 | Nilah: improve combo R flash judgement logic
+- 狮子狗: 优化击杀判定(防止打乱连招顺序) | Rengar: improve kill judgement (prevent breaking combo order)
+- 泽丽: 增加反突进E开关 | Zeri: add AntiGapcloser E switch
+- 发条: 支持 | Orianna: support
+- 天使: 连招Q现在会检测蓝量来进行使用 | Kayle: combo Q now checks mana before use
+- 女枪: 骚扰延长Q现在会判定更多目标 | MissFortune: Harass delayed Q now judges more targets
+- 尼拉: 优化连招R闪判定逻辑 | Nilah: improve combo R flash judgement logic
+- 狮子狗: 优化击杀判定(防止打乱连招顺序) | Rengar: improve kill judgement (prevent breaking combo order)
+- 泽丽: 增加反突进E开关 | Zeri: add AntiGapcloser E switch
+## 活化剂优化 | Activator

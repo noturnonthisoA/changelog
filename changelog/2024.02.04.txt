@@ -1,0 +1,7 @@
+# 2024.02.04
+## 通用功能 | General
+- 通用功能: 近战英雄计算破败的伤害值太小的问题 | General: fixed Blade of the Ruined King damage too low for melee champions
+## 英雄优化 | Champions
+- 盖伦: 增加自动无限火力释放逻辑(直接丢QW) | Garen: add auto URF cast logic (just cast QW directly)
+- 小火龙: 优化Q补刀判定逻辑(更好的AOE清兵堆叠), 增加'连招 Q 225层后直接丢' 开关 | Smolder: improve Q LastHit judgement logic (better AOE minion stacking), add 'combo Q cast directly after 225 stacks' toggle
+## 活化剂优化 | Activator

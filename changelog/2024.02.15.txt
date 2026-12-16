@@ -1,0 +1,19 @@
+# 2024.02.15
+## 通用功能 | General
+- 通用功能: 活化剂 3.4 | General: activator 3.4
+- 通用功能: 自动眼位功能 | General: auto ward feature
+- 通用功能: 假身标记 | General: clone marker
+- 通用功能: 自动灯笼 | General: auto lantern
+- 通用功能: 有需要自行打开官方类似合集进行使用(官方要求移除) | General: enable the official similar collection if needed (officially required to remove)
+- 通用功能: 突进技能检测岩雀E失效问题 | General: fixed gapcloser skill detection failing for Taliyah E
+## 英雄优化 | Champions
+- 天使: & 轮子妈 支持 | Kayle: & Sivir support
+- 萨米拉: 秒E的时候可能会抛错的问题 | Samira: fixed instant E sometimes throwing errors
+- 韦鲁斯: 骚扰检测开关失效问题(仅学了W的开关) | Varus: fixed Harass detection toggle not working (only-learned-W toggle)
+- 诺手: 优化连招EQ二连判定(现在手动E不会强制执行EQ连招了) | Darius: improve combo EQ judgement (manual E no longer forces EQ combo)
+- EZ: W预判释放速度提升 | Ezreal: faster W Prediction casts
+- 女枪: 延长Q再度优化释放判定 | MissFortune: improve extended Q cast judgement again
+- 萨米拉: 击杀E也会检测目标位置是否安全 | Samira: kill E now also checks target position safety
+- 小火龙: 清线Q现在可以设置每一种层数的击杀数量, 骚扰W增加每一种层数的释放范围判定, 出了火炮后会智能判定逻辑来决定连招 | Smolder: LaneClear Q now lets you set kill count per stack level; Harass W adds cast range judgement per stack; smart logic decides combo after Rapid Firecannon
+- 霞: 移除狂风击杀, 现在只有连招闪现击杀(狂风移除) | Xayah: remove Galeforce kill; now only combo flash kill (Galeforce removed)
+## 活化剂优化 | Activator

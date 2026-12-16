@@ -1,0 +1,6 @@
+# 2024.01.28
+## 通用功能 | General
+- 通用功能: 活化剂 2.5 | General: activator 2.5
+- 通用功能: 自动眼位增加Ping眼功能 | General: add Ping ward to auto ward
+## 英雄优化 | Champions
+## 活化剂优化 | Activator

@@ -1,0 +1,14 @@
+# 2026.04.16
+## 通用功能 | General
+## 英雄优化 | Champions
+- 阿利斯塔: Q技能施放距离检测优化 | Alistar: improve Q cast range check
+- 安蓓萨: 技能逻辑优化 | Ambessa: improve skill logic
+- 菲奥娜: 技能逻辑优化；优化Q清线逻辑 | Fiora: improve skill logic; improve Q Farm logic
+- 梅尔: 技能逻辑优化 | Mel: improve skill logic
+- 瑞兹: 技能逻辑优化 | Ryze: improve skill logic
+- 莎弥拉: 技能逻辑优化；新增"使用短Q AoE"清线选项 | Samira: improve skill logic; add "use sword Q AoE" LaneClear option
+- 斯莫德: 技能逻辑优化 | Smolder: improve skill logic
+- 塔莉垭: 技能逻辑优化 | Taliyah: improve skill logic
+- 泰隆: 技能逻辑优化 | Talon: improve skill logic
+- 亚索: 技能逻辑优化 | Yasuo: improve skill logic
+## 活化剂优化 | Activator

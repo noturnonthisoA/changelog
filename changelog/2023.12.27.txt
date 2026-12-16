@@ -1,0 +1,16 @@
+# 2023.12.27
+## 通用功能 | General
+- 通用功能: 1227-1 | General: 1227-1
+- 通用功能: 目前M合集无法在斗魂竞技场使用（2v2），需要等待官方修复后才能在此模式游玩 | General: M Collection currently cannot be used in Arena (2v2); wait for official fix to play this mode
+- 通用功能: 预判增加一些逻辑让他释放的更快 | General: add Prediction logic to cast faster
+- 通用功能: 1227-2 | General: 1227-2
+- 通用功能: 斗魂竞技场(2v2模式) 下无法加载崩溃的问题 (记得更新最新的BOT) | General: fixed crash/loading failure in Arena (2v2 mode) (remember to update to the latest BOT)
+## 英雄优化 | Champions
+- 塞拉斯: 偷小法大招会导致抛错的问题 | Sylas: fixed stealing Veigar R causing throw error
+- 男枪: '连招EQ' 以及 '连招QE' 更改为按键激活 (按一下就会生效) | Graves: 'combo EQ' and 'combo QE' changed to key activation (press once to activate)
+- 杰斯: '连招 E 仅目标能被锤形态E击杀才使用' 更改为按键激活 (按一下就会生效) | Jayce: 'combo E only if target can be killed by hammer form E' changed to key activation (press once to activate)
+- 瞎子: 回旋踢目前应该会释放的更加频繁 | LeeSin: roundhouse kick now casts more frequently
+- 霞: E逻辑增加更多的判定来计算是否命中 | Xayah: add more E logic judgements to check hits
+- 凯隐: 连招现在会集中一个目标, 增加'惩戒+R 目标' 按键 | Kayn: combo now focuses a single target, add 'Smite + R target' keybind
+- 赛娜: 优化W预判, 并且连招W会释放的更加频繁 | Senna: improve W Prediction, combo W casts more often
+## 活化剂优化 | Activator

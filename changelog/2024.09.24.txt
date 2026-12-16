@@ -1,0 +1,7 @@
+# 2024.09.24
+## 通用功能 | General
+- 通用功能: 活化剂 8.7 | General: Activator 8.7
+## 英雄优化 | Champions
+## 活化剂优化 | Activator
+- 活化剂: 重构屏障/治疗的'受到伤害占比以及计算时间'的核心计算逻辑, 增加是否同时计算小兵伤害选项(设置已恢复默认, 需要自行重新调整), 假如把'受到伤害占比'调为0, 那么到血量后会直接触发 | Activator: reworked Barrier/Heal core calculation of damage share and calculation time, added option to include minion damage (settings reset to default, reconfigure manually); if damage share is set to 0 triggers immediately at HP threshold
+- 活化剂: 金身释放前会检测自身是否存在无敌BUFF | Activator: Zhonya's now checks for invincible buff before casting

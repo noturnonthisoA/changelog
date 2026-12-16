@@ -1,0 +1,9 @@
+# 2023.11.22
+## 通用功能 | General
+- 通用功能: 1122-1 | General: 1122-1
+- 通用功能: FPS | General: FPS
+## 英雄优化 | Champions
+- 男枪: (测试版本, 有问题反馈) | Graves: (test version, report any issues)
+- 塞拉斯: 在偷某些技能会抛错的问题 | Sylas: fixed error throw when stealing some skills
+- 卡莎: 连招逻辑 | Kaisa: combo logic
+## 活化剂优化 | Activator

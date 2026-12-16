@@ -1,0 +1,8 @@
+# 2024.12.21
+## 通用功能 | General
+- 核心: 修复卡顿问题 | Core: improve FPS & performance
+## 英雄优化 | Champions
+- 女警: 增加手动E按键(默认为空, 需要自己设置按键) | Caitlyn: add 'Semi E Key' (default nil, you need to set the key by yourself)
+- 亚飞: 修复红刀Q/蓝刀Q在某些情况下空放问题, 连招通碧增加QRAA击杀逻辑(需要同时打开连招通碧Q+连招通碧R才有效), 优化卡三刀的切枪判定 | Aphelios: improve Three Gun Q Control logic, fixed Severum Q and Infernum Q cast wrong in some case issue, Combo Calibrum add QRAA KS Logic
+## 活化剂优化 | Activator
+- 核心: 提高合集的FPS, 优化性能 | Core: improve FPS & performance

@@ -1,0 +1,10 @@
+# 2024.03.02
+## 通用功能 | General
+## 英雄优化 | Champions
+- 刀妹: , 永恩 部分开关会强制开启的问题 | Irelia: fixed some toggles being force-enabled for Yone
+- 泽丽: 基本彻底修复翻墙失效问题 | Zeri: basically fully fixed wall crossing failure
+- 奥拉夫: Q预判 | Olaf: Q Prediction
+- 锤石: Q预判 | Thresh: Q Prediction
+- VN: , 泽丽增加 '保持突进后最小距离' 选项(怕突脸可以调这个选项), 优化两个英雄的突进模式核心判断逻辑 | Vayne: add 'keep min distance after gapclose' option for Zeri (adjust if afraid of face-engage), improve core gapclose logic for both champions
+- 杰斯: 增加歪门炮开关(不喜欢的用户可以自己关闭掉) | Jayce: add off-angle cannon toggle (users who dislike it can turn it off)
+## 活化剂优化 | Activator

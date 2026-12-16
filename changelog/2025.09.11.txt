@@ -1,0 +1,21 @@
+# 2025.09.11
+## 通用功能 | General
+- 通用功能: 同步更新到25.18版本 | General: synced update to 25.18
+- 海克斯传送门: 修复即使关闭了之后仍然生效的bug | Hexgate: fixed feature still working after being turned off
+- 大乱斗雪球: 增加自动使用第二段开关(默认关闭） | Snowball: add the second cast HP% check option
+- 净化: 修复末日恐惧失效问题 | Cleanse: fixed R's fear logic failing
+- 中亚: 增加能使用中亚躲避的时候自动暂停躲避的闪现等使用选项 | Zhonya: added option to pause Dodge/Flash etc. while using Zhonya's to dodge
+## 英雄优化 | Champions
+- 厄斐琉斯: 优化折镜攻击的重置速度（快30%)+其他模式下的一些控枪判定逻辑+R预判+萤焰Q预判，增加仅连招控枪选项（默认关闭）+萤焰Q多人选项+少子弹时禁止放Q选项 | Aphelios: improve Crescendum reset Attack Speed, improve Harass/LaneClear auto control gun logic
+- 诺手: 修复EQ连招在某些情况下失效的问题 | Darius: fixed EQ combo failing in some cases
+- EZ: 优化清线/补刀时Q的使用释放判定(避免QA补刀卡顿问题） | Ezreal: improved Q cast logic in LaneClear/LastHit (avoid QA last-hit stutter)
+- 刀妹: 重构快速Q逻辑，增加新的E预判模式(从ENS上移植过来）大幅度优化整体代码运行速度+减少FPS下降问题 | Irelia: improve all logic run speed + FPS drop issue (HUGE), also add Q Evade Options (it will replace Evade3 Q logic)
+- 金克丝: 优化E预判 | Jinx: improve E Prediction
+- 卡莎: 增加W闪击杀连招逻辑（自行查看菜单选项） | Kaisa: added W-Flash kill combo logic (see menu options)
+- 萨米拉: 增加QAOE清线选项 | Samira: added QAOE LaneClear option
+- 塞拉斯: 增加手动W按脚 | Sylas: added manual W keybind
+- 卡牌: 优化Q释放逻辑(避免在某些情况下浪费/错误预判位置） | TwistedFate: improve Q Logic (avoid somecase cast fail)
+- 霞: 增加清线模式下有被动时自动A兵消耗敌人逻辑（跟亚飞萤焰一样没开关） | Xayah: add auto change target to hit enemy logic (if Passive Active), no option for this
+- 云阿娜: 优化W预判+连招W释放逻辑，增加爆发连招按键 | Yunara: improved W Prediction + Combo W cast logic, added burst combo key
+- 泽丽: 优化W+R状态下Q兵点人+Q清线释放判定+Q补刀逻辑+快速清线逻辑，修复无视野Q在特定情况下释放错误问题，增加QA补刀选项 | Zeri: improved Q minion-damage/champion-poke + Q LaneClear cast logic + Q LastHit logic + fast LaneClear logic in W+R state, fixed no-vision Q cast error in some cases, added QA LastHit option
+## 活化剂优化 | Activator

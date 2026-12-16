@@ -1,0 +1,5 @@
+# 2026.04.09
+## 通用功能 | General
+## 英雄优化 | Champions
+- 菲奥娜: 技能逻辑优化 | Fiora: improve skill logic
+## 活化剂优化 | Activator

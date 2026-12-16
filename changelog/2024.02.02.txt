@@ -1,0 +1,9 @@
+# 2024.02.02
+## 通用功能 | General
+- 通用功能: 这次改动优化FPS以及优化脚本速度后, 可能会导致一些抛错问题或者其他奇奇怪怪的问题, 假如碰到了可以直接私聊我反馈或者在群里头说都可以 | General: improve FPS and script speed; may cause some error throws or other strange issues, feel free to DM me or report in the group if encountered
+- 通用功能: 现在瞎子&武器&赛娜 放眼优先级改为 饰品眼 > 工资装 > 真眼 | General: Lee Sin & Jax & Senna ward priority is now trinket ward > support item > control ward
+- 通用功能: 预判优化部分英雄的命中 | General: improve Prediction hit rate for some champions
+## 英雄优化 | Champions
+- 小火龙: 补刀Q+清线Q优化(优先AOE清兵), 个人打了4吧, 不知道是哪方面问题, 觉得这玩意比较拉稀, 玩的话请适度游玩, 可能是出装或者逻辑上某些问题不对, 目前不确定 | Smolder: improve LastHit Q + LaneClear Q (prioritizes AOE clearing); I played 4 games and am unsure what's wrong — it feels weak, use moderately; may be build or logic issues, not sure yet
+- 火男: &金克斯&永恩抛错问题 | Brand: fixed Jinx & Yone throw error
+## 活化剂优化 | Activator

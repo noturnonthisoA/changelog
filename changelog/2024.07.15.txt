@@ -1,0 +1,12 @@
+# 2024.07.15
+## 通用功能 | General
+## 英雄优化 | Champions
+- 厄斐琉斯: 新增支持 | Aphelios: add support
+- 剑姬: 优化走位磁吸破绽的预判判定逻辑 | Fiora: improve Prediction judgement for movement magnet gap
+- 豹女: 优化连招Q豹形态的释放 | Nidalee: improve combo Q cougar form cast
+- 瑟提: 增加连招EW选项 | Sett: add combo EW option
+- 永恩: 增加'显示Q可击杀小兵' 选项 | Yone: add 'show Q killable minions' option
+## 活化剂优化 | Activator
+- 核心: 优化FPS占用+修复部分可能会导致崩溃的问题 | Core: improve FPS usage + fixed some possible crashes
+- 野区监控: 新增功能, 默认关闭(有需要自行打开) | JungleMonitor: add new feature, off by default (enable manually if needed)
+- 脚本检测: 增加一些新的判定逻辑, 减少误判程度 | ScriptDetect: add new judgement logic to reduce misjudgements

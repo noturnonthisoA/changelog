@@ -1,0 +1,15 @@
+# 2025.05.28
+## 通用功能 | General
+- 通用功能: 适配25.11游戏版本改动 | General: Update to 25.11 game patch change
+- 反突进模块: 修复部分技能会导致失效的问题 | AntiGapcloser Module: fixed some skillshot will make it fail issue
+## 英雄优化 | Champions
+- 凯特琳: 新增“Auto W To Return Back Skillshot Position”选项（Zed W/R、Leblanc W/R等），修复连招E部分情况下抛错的问题 | Caitlyn: add "Auto W To Return Back Skillshot Position" option(Zed W/R, Leblanc W/R ect), fixed Combo E throw error in some case issue
+- 伊莉丝: 优化R攻击速度 | Elise: improve R Attack Speed
+- 伊泽瑞尔: 优化W预判 | Ezreal: improve W Prediction
+- 金克丝: 连招QAQ现在应更流畅，连招QAQ新增追踪AttackSpeed选项，优化W预判和E预判，新增“Combo WE”选项 | Jinx: Combo QAQ should more smooth now, also Combo QAQ add option to trace AttackSpeed, improve W prediction + E prediction, add 'Combo WE' Option
+- 千珏: 现在目标在R范围内时会等待第三次攻击 | Kindred: now will wait for thrid attack when Target in R Range
+- 乐芙兰: 修复W/RW法术格挡失效的问题 | Leblanc: fixed W/RW block spell not work issue
+- 莎弥拉: 优化S施放速度 | Samira: improve instance S Speed
+- 泽丽: 优化Q施放与WallJump E施放逻辑 | Zeri: improve Q Cast + WallJump E Cast logic
+## 活化剂优化 | Activator
+- 活化剂: 并修复Cleanese在Brawl模式失效的问题 | Activator: also fixed Cleanese not work on Brawl mode issue

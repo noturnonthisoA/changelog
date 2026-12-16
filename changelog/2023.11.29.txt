@@ -1,0 +1,8 @@
+# 2023.11.29
+## 通用功能 | General
+- 通用功能: 1129-1 | General: 1129-1
+- 通用功能: 塞娜放R崩溃问题 | General: fixed Senna R crash
+- 通用功能: 优化 | General: improve
+## 英雄优化 | Champions
+- 泽丽: Q逻辑 | Zeri: Q logic
+## 活化剂优化 | Activator

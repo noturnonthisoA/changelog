@@ -1,0 +1,18 @@
+# 2025.07.16
+## 通用功能 | General
+- 通用功能: 同步更新到25.14版本 | Update to 25.14 Game Patch
+- 通用功能: 合集与活化剂大幅度调整底层以及逻辑层方面, 提升FPS | General: large overhaul of Collection & Activator core and logic, improved FPS
+## 英雄优化 | Champions
+- 亚飞: 手动R逻辑增加多种释放判定情况, 详情可查看菜单 | Aphelios: Semi R Logic Add a lots judgement case (just check the menu get more detail)
+- EZ: 优化WA的判定逻辑 | Ezreal: improve W + AA Logic
+- 杰斯: 增加自动E锤敌人进塔下逻辑, 增加AEA击杀逻辑 | Jayce: add 'Auto E Push Target to Turret' option, add 'Auto AEA Ks' Logic
+- 金克斯: 增加斗魂/大乱斗AQA打花逻辑 | Jinx: add AQA attack plants logic (Arena & ARAM Mode)
+- 凯隐: 优化W预判 | Kayn: improve W Prediction
+- 女枪: 优化清线切换目标刷被动逻辑 | MissFortune: improve LaneClear to refresh Passive Target logic
+- 豹女: 优化Q预判 | Nidalee: improve Q Prediction
+- 发条: 增加手动R按键(会自动QR或者ER尝试命中多人) | Orianna: add 'Semi R Key' (will try to use QR or ER to AOE hits)
+- 萨米拉: 增加E最小释放距离判定 | Samira: add 'Limit E Cast Range' option
+- 塞拉斯: 增加'自动 E 转向' 选项 | Sylas: add 'Auto E Turn Around' (Auto change direction after E cast)
+- 韦鲁斯: 优化Q释放逻辑, 增加连招丝滑程度 | Varus: improve Q Logic, improve combo speed more smooth
+- 泽丽: 优化Q极限范围释放判定逻辑, 增加'更快的Q释放速度'选项, 优化W预判 | Zeri: improve Q Chase Range Cast Logic, add 'More Faster Q Cast Speed' option, improve W Prediction
+## 活化剂优化 | Activator

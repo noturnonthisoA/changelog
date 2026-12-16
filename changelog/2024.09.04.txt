@@ -1,0 +1,18 @@
+# 2024.09.04
+## 通用功能 | General
+- 通用功能: 现在击杀释放会自动检测潘森E/凤凰被动/扎克被动(避免浪费) | General: kill R now auto-checks Pantheon E / Anivia passive / Zac passive (avoid waste)
+## 英雄优化 | Champions
+- 大虫子: 新增支持 | Chogath: add support
+- 千珏: 修复抛错问题 | Kindred: fixed error throw issue
+- 大嘴: 调整E/R预判参数 | KogMaw: adjust E/R Prediction parameters
+- 瞎子: 优化Q预判 | LeeSin: improve Q Prediction
+- 丽桑卓: 修复'自动Q无法移动目标'无法正常释放问题 | Lissandra: fixed 'auto Q cannot cast on moving target'
+- 纳亚菲利: 修复连招E在没有Q的情况下不会放的问题 | Naafiri: fixed combo E not casting when Q is unavailable
+- 小火龙: 优化Q延长Q的一些判定 | Smolder: improve some extended Q judgements
+- 宝石: 修复开R后不会A人的问题 | Taric: fixed not attacking after R
+- 韦鲁斯: 修复打开'连招Q AP模式'后没有R命中敌人时会导致不Q的问题 | Varus: fixed not casting Q when 'combo Q AP mode' is on and R does not hit an enemy
+- 亚飞: 优化Q预判 | Aphelios: improve Q Prediction
+- 龙王: 新增支持 | AurelionSol: add support
+## 活化剂优化 | Activator
+- 自动捡灯笼: 修复斗魂模式下有时候不会捡的问题 | Auto Lantern: fixed sometimes not picking up in Arena mode
+- 斗魂->攻击瑟提: 修复攻击范围没有敌人时不会A的问题, 增加'判定夫人范围同时计算自身攻击距离'选项 | Arena->Attack Sett: fixed not attacking when no enemy in attack range, add 'judge range also counts own attack range' option

@@ -1,0 +1,14 @@
+# 2024.05.18
+## 通用功能 | General
+## 英雄优化 | Champions
+- 机器人: 调整Q预判参数 | Blitzcrank: adjust Q Prediction parameters
+- 滑板鞋: 优化强制AE的释放判定逻辑 | Kalista: improve forced AE cast logic
+- 莉莉娅: 优化清野W判定 | Lillia: improve JungleClear W logic
+- 萨米拉: 秒S速度再度优化(ER以及3W的释放不会被FF阉割掉) | Samira: instant S speed improved again (ER and 3W casts won't be cut by FF)
+- 岩雀: 增加'当碰撞单位 <= x个时也允许释放Q' 选项 | Taliyah: add 'allow Q when colliding units <= x' option
+## 活化剂优化 | Activator
+- 活化剂: 增加单独的'斗魂竞技场'菜单内容 | Activator: add dedicated Arena menu section
+- 活化剂: '斗魂卡bug'按钮移动到'斗魂竞技场'菜单里面 - 卡BUG没返回钱需要退游戏重连 | Activator: move 'Arena bug exploit' button into Arena menu - if gold isn't returned, restart the game
+- 活化剂: '自动使用幸运骰子'选项移动到'斗魂竞技场'菜单里面 | Activator: move 'auto use Loaded Dice' option into Arena menu
+- 活化剂: '斗魂竞技场'菜单 增加 '月华咒刃, '爆炸果子', '海克斯传送门', '瑟提BOSS' 选项 (花的优先级永远最高) | Activator: Arena menu: add Moonflair Spellblade, Explosive Fruit, Hexgate, Sett Boss options (flower always has top priority)
+- 活化剂: 自动叠心之钢以及焚天在2v2模式下的优先级强制低于花 | Activator: auto-stack Heartsteel and Sundered Sky is forced to have lower priority than flower in 2v2

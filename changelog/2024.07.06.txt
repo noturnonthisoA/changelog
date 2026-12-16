@@ -1,0 +1,9 @@
+# 2024.07.06
+## 通用功能 | General
+## 英雄优化 | Champions
+- 天使: 修复2v2大招释放判定逻辑 | Kayle: fixed 2v2 R cast logic
+- 千珏: 新增支持 | Kindred: add support
+- 瞎子: 重写回旋踢逻辑 | LeeSin: rework kick logic
+- 豹女: 优化豹形态Q清野逻辑 | Nidalee: improve cougar form Q JungleClear logic
+- 蛮子: 修复大招结束后会导致躲避无法打开的问题 | Tryndamere: fixed issue where Dodge cannot be enabled after R ends
+## 活化剂优化 | Activator

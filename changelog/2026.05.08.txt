@@ -1,0 +1,8 @@
+# 2026.05.08
+## 通用功能 | General
+## 英雄优化 | Champions
+- 伊泽瑞尔: 技能逻辑优化 | Ezreal: improve skill logic
+- 艾瑞莉娅: 技能逻辑优化 | Irelia: improve skill logic
+- 瑞兹: 技能逻辑优化 | Ryze: improve skill logic
+- 塔莉垭: 技能逻辑优化 | Taliyah: improve skill logic
+## 活化剂优化 | Activator

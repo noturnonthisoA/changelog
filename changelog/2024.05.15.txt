@@ -1,0 +1,7 @@
+# 2024.05.15
+## 通用功能 | General
+- 通用功能: 同步到14.10所有改动, 并且移除部分游戏删除的物品 | General: sync all 14.10 changes, remove some items deleted from the game
+## 英雄优化 | Champions
+- 滑板鞋: 修复峡谷先锋以及虫子的E伤害计算错误问题 | Kalista: fixed E damage calculation for Rift Herald and void grubs
+## 活化剂优化 | Activator
+- 活化剂: 同步到14.10所有改动, 并且移除部分游戏删除的物品 | Activator: sync all 14.10 changes, remove some items deleted from the game

@@ -1,0 +1,14 @@
+# 2024.06.26
+## 通用功能 | General
+- 预判: 增加'使用新的路径判定模块'选项(测试模块, 打开后出现问题请反馈) | Prediction: add 'use new pathfinding module' option (test module, report issues if enabled)
+- 通用功能: 同步到14.13版本更新 | General: sync 14.13 update
+- 预判: 修复打开'使用新的路径判定模块' 会导致长时间不放技能问题(仍为测试选项) | Prediction: fixed enabling 'use new pathfinding module' causing skills not to cast for a long time (still a test option)
+## 英雄优化 | Champions
+- 蜘蛛: 新增支持 | Elise: add support
+- 锤石: 修复自动E会摆一些无法选定目标的问题 | Thresh: fixed auto E picking unselectable targets
+- 泽丽: 优化极限距离Q判定释放逻辑 | Zeri: improve max-range Q cast logic
+- EZ: 优化反钩子判定逻辑 | Ezreal: improve anti-hook judgement logic
+- 小炮: 优化反钩子判定逻辑 | Tristana: improve anti-hook judgement logic
+- 贝尔维斯: 现在可以直接加载使用了 | Belveth: can now be loaded directly
+- 泽丽: 修复控制普攻下, 按V有时候会导致不A的问题 | Zeri: fixed pressing V sometimes not AA-ing under controlled AA
+## 活化剂优化 | Activator

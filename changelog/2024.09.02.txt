@@ -1,0 +1,15 @@
+# 2024.09.02
+## 通用功能 | General
+## 英雄优化 | Champions
+- 酸辣粉: 新增支持 | Seraphine: add support
+- 皎月: 优化'连招E突进'的判定逻辑 | Diana: improve 'combo E dash' judgement logic
+- 德莱文/EZ/男枪/杰斯/金克斯/卡莎/萨米拉/小火龙/永恩: 优化技能衔接普通流畅度 | Draven & Ezreal & Graves & Jayce & Jinx & Kaisa & Samira & Smolder & Yone: improve smoothness of skill-AA weaving
+- 纳亚菲利: 修复'连招优先EQ'会导致Q冷却时不放E的问题 | Naafiri: fixed 'combo prioritize EQ' not casting E during Q cooldown
+- 波比: 优化打完'连招E闪'后的Q的释放判定(会留技能), E闪成功后开关现在会自动关闭 | Poppy: improve Q cast judgement after 'combo E-Flash' (saves skills), toggle now auto turns off after E-Flash succeeds
+- 萨米拉: 调整秒S在极低延迟情况下的成功率 | Samira: adjust instant-S success rate at very low ping
+- 宝石: 修复抛错问题 | Taric: fixed error throw issue
+- 赵信: 优化'连招W'释放判定逻辑 | XinZhao: improve 'combo W' cast judgement logic
+- 永恩: 优化Q3预判参数 | Yone: improve Q3 Prediction parameters
+- 狗头: 增加'显示Q可补刀小兵'选项 | Nasus: add 'show Q LastHit-able minions' option
+## 活化剂优化 | Activator
+- 活化剂: 自动捡灯笼现在也能在斗魂模式下生效 | Activator: auto lantern pickup now also works in Arena mode

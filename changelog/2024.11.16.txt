@@ -1,0 +1,21 @@
+# 2024.11.16
+## 通用功能 | General
+- 通用功能: 现在所有仅支持单一道具使用的英雄会自动禁用MasterActivator道具使用（不影响其他英雄） | General: Now all support single item usage champion will auto disable MasterActivator item usage (it wont be effect other champions)
+- 预判: 提高部分特殊英雄施放命中率，对突进目标现在会在终点位置施放（避免落空） | Predcition: improve some special champion cast hitrate, also for dash target it will cast on end position now (avoid miss)
+- 反突进: 优化施放位置判断 | AntiGapcloser: improve cast position judge
+## 英雄优化 | Champions
+- 凯特琳: 新增“Semi Q Key”选项 | Caitlyn: add 'Semi Q Key' option
+- 艾克: 优化“Auto R Save”部分情况下的逻辑（会更常触发），修复玩家被规避时失效的问题 | Ekko: improve 'Auto R Save' logic in some case(it will case more offen), fixed it doesnt work when player is evade
+- 普朗克: 修复上个版本E未连接炸药桶的问题，优化E施放预判（目前效果更好） | Gangplank: fixed last ver not use e connect barrel issue, improve e cast pred (better for now)
+- 俄洛伊: 修复Ghost状态下Attack/CastSpell失效的问题（14.22更新后） | Illaoi: fixed Attack/CastSpell in Ghost not work issue (after 14.22 update)
+- 李青: 优化Q预判，“Combo R AoE”改为按键绑定（可选使用Ward或Flash执行逻辑） | LeeSin: improve Q pred, 'Combo R AoE' change to Keybind(you can choice use Ward or Flash to run logic)
+- 波比: 优化E墙体定身逻辑 | Poppy: improve E Wall Condemn logic
+- 奎因: 任意模式新增E + Tiamat或其他道具逻辑 | Quinn: add E + Tiamat or other item in Any Mode logic
+- 锐雯: 优化爆发连招逻辑，现在应更流畅 | Riven: improve Burst Combo logic, now should be more smooth
+- 图奇: 新增“Semi W Key”选项 | Twitch: add 'Semi W Key' option
+- 韦鲁斯: 修改“Max Charge”Q模式判断逻辑（现在会延迟一小段时间再开始蓄力Q） | Varus: change 'Max Charge' Q mode judge logic (now will delay a little time to start cast charge q)
+- 泽丽: 修复随机E施放的问题（若仍出现该问题，请发送回复文件给我） | Zeri: fixed random E cast issue (if you still get this issue, just send me the reply file)
+## 活化剂优化 | Activator
+- 活化剂: AutoCleanese现在会忽略Blitzcrank技能（避免浪费） | Activator: AutoCleanese now will ignore Blitzcrank spell (avoid waste it)
+- 活化剂: “Beauty UI”新增“关闭Orb Auto-Spacing Permashow”选项 | Activator: 'Beauty UI' add 'Turn Off Orb Auto-Spacing Permashow' option
+- 活化剂: UltmateSpellBook修复部分技能失效或抛错的问题 | Activator: UltmateSpellBook fixed some spell not work or throw error issue

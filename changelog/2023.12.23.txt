@@ -1,0 +1,19 @@
+# 2023.12.23
+## 通用功能 | General
+- 通用功能: 1223-1 | General: 1223-1
+- 通用功能: 预判目前已经测试了2星期, 经过所有测试人员反馈, 此版本已经没啥问题, 命中率以及释放率也很好, 使用默认设置基本适配所有情况 | General: Prediction has now been tested for 2 weeks; per all testers' feedback this version has no issues, hit rate and cast rate are good, default settings suit almost all situations
+- 通用功能: 假如你想获得更高的命中率, 请在预判菜单里面打开'非常慢去释放技能'选项, 但是会导致释放速度变慢 | General: for higher hit rate, enable the 'cast skills very slowly' option in the Prediction menu, but it will slow casting
+- 通用功能: 非特殊情况请勿打开'计算核心频率'选项, 因为预判计算里面已经计算了一次, 除非你在某一把游戏一直都不中, 才建议打开自己微调(有动手能力自己调的话), 建议直接给我反馈 | General: don't enable 'calculate core frequency' unless necessary, as Prediction already calculates it once; only enable to tweak manually if a game keeps missing (if you can tweak it yourself) — better to give feedback directly
+- 释放模式: '快' = 原始BOT预判, '慢' = BOT预判 + Master预判 | Cast Mode: 'Fast' = original BOT Prediction, 'Slow' = BOT Prediction + Master Prediction
+## 英雄优化 | Champions
+- 诺手: 无法加载的问题 | Darius: fixed loading failure
+- 老鼠: 骚扰E抛错的问题 | Twitch: fixed Harass E throwing errors
+- 韦鲁斯: Q现在支持手动蓄力 (蓄力后按空格, 会优先最层数最高的目标释放, 然后再根据目标选择去判定其他的释放目标), 同时优化连招的释放速度 | Varus: Q now supports manual charge (press Space after charging to prioritize the target with the most stacks, then judge other targets based on target selection); also improved combo cast speed
+- 霞: 优化Q的释放判定 + E命中判定, 同时优化对线E的使用逻辑 | Xayah: improve Q cast judgement + E hit judgement, also improve laning E usage logic
+- EZ: 增加'更频繁使用连招W'选项, 优化整体连招逻辑, 目前更加丝滑 | Ezreal: add 'use combo W more often' option, improve overall combo logic for smoother casting
+- 诺手: 反突进E的逻辑释放 | Darius: AntiGapcloser E logic cast
+- 男枪: 反突进W | Graves: AntiGapcloser W
+- 金克斯: 反突进E | Jinx: AntiGapcloser E
+- 滑板鞋: E现在会计算符文伤害 | Kalista: E now calculates rune damage
+- 塞纳: 反突进W | Senna: AntiGapcloser W
+## 活化剂优化 | Activator

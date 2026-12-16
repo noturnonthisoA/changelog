@@ -1,0 +1,18 @@
+# 2024.05.30
+## 通用功能 | General
+- 通用功能: 反突进修复沙皇E判定位置错误问题 | General: AntiGapcloser: fixed Azir E position misjudgement
+- 通用功能: 修复'技能骚扰/清线' 修改后不显示的问题, 水印上显示为问号的问题 | General: fixed 'Skill Harass/LaneClear' not displaying after changes, and Permashow showing question marks
+- 通用功能: 活化剂 6.5 | General: Activator 6.5
+## 英雄优化 | Champions
+- 武器: 摸眼Q更加的灵活判定位置 | Jax: ward-hop Q position logic is now more flexible
+- 死歌: R优化被动状态下释放R的判定逻辑 | Karthus: R: improve R cast logic while passive is active
+- 凯隐: 优化清线W以及清野Q释放逻辑 | Kayn: improve LaneClear W and JungleClear Q cast logic
+- 赛娜: 增加'连招捡被动检测敌人范围'滑条(有敌人在范围内不捡), 现在所有R释放都会强制非塔下释放 | Senna: add 'Combo passive pickup enemy detection range' slider (won't pick up if enemies are in range), all R casts now forced to be outside turret range
+- 塞拉斯: 修复艾克R/大头R/卡尔玛R/蚂蚱R/兰博R/蔚R/狼人R 释放错误问题 | Sylas: fixed R cast errors for Ekko, Heimerdinger, Karma, Malzahar, Rumble, Vi and Warwick
+- 韦鲁斯: 优化秒Q释放判定逻辑(更加快速以及精准) | Varus: improve instant Q cast logic (faster and more accurate)
+- 泽拉斯: QWER预判全部修改参数以及优化命中率 | Xerath: adjust all QWER Prediction parameters and improve hit rate
+## 活化剂优化 | Activator
+- 活化剂: 现在支持最新的奥恩升级装备的使用 | Activator: now supports the latest Ornn upgraded items
+- 活化剂: 菜单显示精简, 部分功能需要自己手动重新设置 | Activator: menu display simplified, some features need to be reconfigured manually
+- 活化剂: 修复自动闪现远离判定方向错误问题 | Activator: fixed auto Flash-away direction being wrong
+- 活化剂: 增加金钱显示判定 | Activator: add gold display detection

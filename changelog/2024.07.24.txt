@@ -1,0 +1,10 @@
+# 2024.07.24
+## 通用功能 | General
+- 格挡模块: 释放频率现在会更加频繁 | SpellBlock: cast rate is now more frequent
+## 英雄优化 | Champions
+- 亚索: 增加'设置塔下E按键为鼠标左键'的按钮, 增加'塔下E'状态显示, 增加'连招E双模式'下的判定范围显示 | Yasuo: add 'set under-turret E key to left mouse' button, add 'under-turret E' status display, add judgement range display for 'combo E dual mode'
+- 泽丽: 修复石头怪那边穿墙有几率导致失败的问题 | Zeri: fixed chance of failure when wall-dashing near golems
+- 萨米拉: 更改秒S调用接口 | Samira: change instant-S call interface
+## 活化剂优化 | Activator
+- 净化: 现在水印/坩埚/召唤师技能的 释放延迟 以及 净化类型 都可以单独设置 | Cleanse: QSS/Crucible/summoner spell cast delays and cleanse types can now be set separately
+- 活化剂: 增加 '自动跟随宝石E磁吸' 功能 (队友是宝石的时候 开着E你自动去定人) | Activator: add 'auto follow Taric E magnet' feature (auto stuns when ally Taric casts E)

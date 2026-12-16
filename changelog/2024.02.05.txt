@@ -1,0 +1,12 @@
+# 2024.02.05
+## 通用功能 | General
+- 通用功能: 活化剂净化会对铁男R以及其他一些无法解除的技能释放问题 | General: fixed activator Cleanse being cast on Mordekaiser R and other uncleansable skills
+- 通用功能: 活化剂雪球增加最大释放范围滑条 | General: add max cast range slider to activator snowball
+- 通用功能: 预判菜单增加各种预判模式的说明, 慢速预判不一定适合部分英雄, 默认模式适合大部分英雄情况 | General: add descriptions for Prediction modes in menu; slow Prediction isn't always suitable, default mode suits most champions
+- 通用功能: 格挡模块增加贝蕾亚,奎桑提,狗子,慧,斯莫德的技能格挡(如有缺少某些技能可以直接跟我反馈) | General: add SpellBlock for Briar, K'Sante, Naafiri, Hwei, Smolder (report any missing skills directly)
+- 通用功能: 活化剂进草插眼释放速度加快 | General: activator ward-in-brush cast speed increased
+- 通用功能: 反钩子判定逻辑优化(仅当躲避加载时才使用优化方案去反钩子) | General: improve anti-hook judgement logic (only uses optimized anti-hook when dodge is loaded)
+## 英雄优化 | Champions
+- 瞎子: 回旋踢失效问题 | LeeSin: fixed roundhouse kick not working
+- 船长: 连招速度加快 | Gangplank: increase combo speed
+## 活化剂优化 | Activator

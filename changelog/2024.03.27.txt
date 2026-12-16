@@ -1,0 +1,12 @@
+# 2024.03.27
+## 通用功能 | General
+- 通用功能: 重构框架, 优化整体流畅度+降低FPS占用率, 菜单优化显示列表自动折叠, 增加更多支持内容(以后会改名为功能集) | General: rework framework, improve overall smoothness and reduce FPS usage, menu list auto-collapse, add more supported content (will be renamed Feature Set)
+- 通用功能: 增加自动叠心之钢&A焚天 | General: add auto-stack Heartsteel & Sundered Sky
+- 通用功能: 增加界面美化功能(菜单主题美化, 水印自定义修改-以后只加载活化剂即可, 无需单独加载自定义水印来进行调整修改) | General: add UI beautification (menu theme, custom Permashow edits — only load Activator from now on, no need to load a separate custom Permashow to adjust)
+- 通用功能: 闪现远离的技能现在可以单独设置(以前是通用开关, 会导致一些小问题) | General: Flash-away skills can now be set individually (previously a shared toggle that caused issues)
+- 通用功能: 增加自动发表情, 给队友打问号, 以及自动亮狗牌功能(各种模式基本适配大部分情况) | General: add auto emote, question-mark ping to teammates, and auto mastery emote (works in most modes)
+- 通用功能: 增加脚本检测助手(检测判定非常严格, 基本显示上去的用户都是同行) | General: add script detection helper (very strict logic; basically everyone flagged is a fellow scripter)
+## 英雄优化 | Champions
+- 男枪: 修复抛错问题 | Graves: fixed error throw issue
+- 萨米拉: /卡特/老鼠 优化击杀敌人后的判定逻辑(E出塔或者老鼠使用Q) | Samira: Katarina/Twitch: improve post-kill logic (E out of turret or Twitch uses Q)
+## 活化剂优化 | Activator

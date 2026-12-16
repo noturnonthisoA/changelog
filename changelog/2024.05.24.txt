@@ -1,0 +1,11 @@
+# 2024.05.24
+## 通用功能 | General
+## 英雄优化 | Champions
+- 金克斯: 修复骚扰Q切换的时候会用大炮A小兵的问题, 增加连招R击杀选项, 增加连招R最小/最大释放范围, 优化连招R多人判定 | Jinx: fixed Harass Q toggle casting cannon AAs on minions, add Combo R kill option, add Combo R min/max cast range, improve Combo R multi-target logic
+- 卢锡安: 现在会检测手动释放技能(避免浪费被动) | Lucian: now detects manual skill casts (avoid wasting passive)
+- 卡莎: W加大碰撞半径检测 | Kaisa: W now checks a larger collision radius
+- 皎月: 增加'连招 E+R命中多人'按键开关 | Diana: add 'Combo E+R hits multiple targets' toggle key
+- 梦魇: 增加小地图R显示选项, 增加'连招仅E左键选定目标'选项 | Nocturne: add minimap R display option, add 'Combo only E the left-click selected target' option
+- 飞机: &EZ&卢锡安&泽丽修复反突进位置有概率突脸的问题 | Corki: fixed Ezreal, Lucian and Zeri AntiGapcloser sometimes dashing into the enemy's face
+## 活化剂优化 | Activator
+- 活化剂: '斗魂竞技场' 卡BUG增加延迟(避免把钱卡没了需要重上游戏) | Activator: Arena bug exploit: add delay (to avoid losing gold and needing to relog)

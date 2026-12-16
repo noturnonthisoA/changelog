@@ -1,0 +1,7 @@
+# 2024.10.03
+## 通用功能 | General
+- 通用功能: 优化无限火力的预判技能释放速度 | General: improved Prediction skill cast speed in URF
+## 英雄优化 | Champions
+- 塞拉斯: 增加'连招是否判定被动'选项, 无限火力模式下会自动无视被动直接丢技能 | Sylas: added 'Combo checks passive' option; URF mode ignores passive and casts directly
+- 卡牌: 调整选牌判定(避免某个FF阉割导致出bug) | TwistedFate: adjusted card selection logic (avoid bug from certain FF crippling)
+## 活化剂优化 | Activator

@@ -1,0 +1,10 @@
+# 2024.10.05
+## 通用功能 | General
+## 英雄优化 | Champions
+- 牛头: 连招W优化释放逻辑(优先选择目标->WQ多人目标->WQ单人) | Alistar: improved Combo W cast logic (target priority -> WQ multi-target -> WQ single-target)
+- 卡米尔: 增加'释放E时自动屏蔽躲避'选项(防止躲避导致E抓墙失败问题) | Camille: added 'auto-disable Dodge when casting E' option (prevents Dodge causing E wall-grab failure)
+- 卡莎: 优化自动进化技能(按B自动进化, 没有任何开关也无需设置) | Kaisa: improved auto skill evolve (press B to evolve, no switch or setup needed)
+- 莫甘娜: 修复W预判极限范围释放判定 | Morgana: fixed W Prediction max-range cast logic
+- 赛娜: 增加W仅AA后使用开关 | Senna: added switch for using W only after AA
+- 韦鲁斯: 优化R预判参数 | Varus: improved R Prediction parameters
+## 活化剂优化 | Activator

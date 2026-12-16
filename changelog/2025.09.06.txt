@@ -1,0 +1,7 @@
+# 2025.09.06
+## 通用功能 | General
+## 英雄优化 | Champions
+- 卡莎: 新增“W Flash AA Combo Ks”逻辑（可在W菜单修改） | Kaisa: add 'W Flash AA Combo Ks' logic (you can change it in W Menu)
+- 泽丽: 优化Q清兵施放预判 | Zeri: improve Q Farm Cast Prediction
+- 厄斐琉斯: 修复Calibrum Q闪现抢人头抛错的问题，新增“Combo Infernum Q AoE”逻辑，新增“Only Switch Gun in Combo Mode”选项（面向熟练玩家） | Aphelios: fixed Calibrum Q Flash ks throw error issue, add 'Combo Infernum Q AoE' Logic, add 'Only Switch Gun in Combo Mode' option (for experienced people)
+## 活化剂优化 | Activator

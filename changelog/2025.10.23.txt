@@ -1,0 +1,12 @@
+# 2025.10.23
+## 通用功能 | General
+- 通用功能: 同步更新到25.21游戏版本 | Update to Game Patch 25.21
+## 英雄优化 | Champions
+- 剑姬: 修复使用最新皮肤会导致不打破绽的问题 | Fiora: fixed for latest skin wont be force vital issue
+- 船长: 优化A桶的优先级判定 | Gangplank: improve Attack Barrel Priority
+- 提莫: 修复加载错误问题 | Teemo: fixed load error issue
+- 锤石: 修复W技能会导致抽搐的问题 | Thresh: fixed Auto W will make twitch issue
+- 亚索: 优化Q3预判+优化清线/补刀Q使用判定逻辑 | Yasuo: improve Q3 Prediction + LaneClear/Lasthit Q usage logic
+- 永恩: 修复自动R/连招R 计算会导致卡FPS的问题 | Yone: fixed Auto R/Combo R make FPS drop issue
+## 活化剂优化 | Activator
+- 活化剂: 增加躲避优化菜单(英雄后自动提高某技能最高优先级躲避), 此功能不会污染菜单的设置 | Activator: add 'Evade Improve' Menus (after some hero flash auto trigger spell to VeryHigh DangerLevel)

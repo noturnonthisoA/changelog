@@ -1,0 +1,6 @@
+# 2025.09.15
+## 通用功能 | General
+## 英雄优化 | Champions
+- 艾希: 优化W逻辑（为其增加更多选项） | Ashe: improve W Logic (add more option for her)
+- 韦鲁斯: 优化E最大距离施放 | Varus: improve E for Max Range Cast
+## 活化剂优化 | Activator

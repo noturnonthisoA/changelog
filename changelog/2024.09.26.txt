@@ -1,0 +1,9 @@
+# 2024.09.26
+## 通用功能 | General
+- 通用功能: 同步到游戏14.19版本改动 | General: synced game patch 14.19 changes
+## 英雄优化 | Champions
+- 机器人/EZ/锤石: Q预判模式移动到预判菜单里面, 同时删除一些不必要的选项 | Blitzcrank & Ezreal & Thresh: moved Q Prediction mode into Prediction menu, removed some unnecessary options
+- 女警: 优化连招W对于突进目标的释放判定(避免与反突进冲突) | Caitlyn: improved Combo W cast logic on dashing targets (avoid conflict with AntiGapcloser)
+- 卡密尔: 优化E2的极限范围释放逻辑, 现在E1可以根据自身位置附近去E最近的墙(需要自行在E1模式下切换) | Camille: improved E2 max-range cast logic; E1 can now target nearest wall around self (switch manually in E1 mode)
+- 塞拉斯: 优化E2的碰撞检测逻辑 | Sylas: improved E2 collision detection logic
+## 活化剂优化 | Activator

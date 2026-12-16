@@ -1,0 +1,18 @@
+# 2023.12.14
+## 通用功能 | General
+- 通用功能: 1214-1 | General: 1214-1
+## 英雄优化 | Champions
+- 诺手: 增加'仅连招反突进'开关 | Darius: add 'AntiGapcloser only in combo' switch
+- 尼拉: 补刀Q失效问题 | Nilah: fixed LastHit Q not working
+- 塞拉斯: 清野Q失效问题 | Sylas: fixed JungleClear Q not working
+- 诺手: 连招Q逻辑 | Darius: combo Q logic
+- EZ: WQ逻辑 | Ezreal: WQ logic
+- 刀妹: E1逻辑 + 连招R闪逻辑 | Irelia: E1 logic + combo R flash logic
+- 杰斯: Q逻辑 | Jayce: Q logic
+- 金克斯: 骚扰逻辑+自动E逻辑+Q清线逻辑 | Jinx: Harass logic + auto E logic + Q LaneClear logic
+- 滑板鞋: 骚扰E逻辑 | Kalista: Harass E logic
+- 凯隐: 连招R现在会判定敌人是否无敌 | Kayn: combo R now checks if enemy is invincible
+- 瞎子: 回旋踢现在可以不选目标也生效, 优化R多人逻辑 | LeeSin: insec kick now works without selecting a target, improve R multi-target logic
+- 老鼠: 技能释放判定加快 | Twitch: faster skill cast judgement
+- 亚索: E逻辑 | Yasuo: E logic
+## 活化剂优化 | Activator

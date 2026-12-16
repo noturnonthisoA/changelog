@@ -1,0 +1,18 @@
+# 2026.01.08
+## 通用功能 | General
+- 通用功能: 同步到26.01版本所有改动 | General: sync to all changes in version 26.01
+## 英雄优化 | Champions
+- 蛇女: 优化E清线/补刀释放计算 | Cassiopeia: improve E LaneClear/LastHit cast calculation
+- 蜘蛛: 修复E闪失效问题 | Elise: fixed E Flash not working
+- EZ: 优化Q/W预判, 优化E反近战逻辑(菜单选项), 优化R逻辑 | Ezreal: improve Q/W Prediction, improve E anti-melee logic (menu option), improve R logic
+- 剑姬: 修复QW格挡失效问题 | Fiora: fixed QW SpellBlock not working
+- 船长: 优化A桶判定逻辑(现在会比以前更加频繁) | Gangplank: improve A barrel logic (now more frequent than before)
+- 俄洛伊: 重写攻击灵魂/释放技能给灵魂逻辑, 增加R格挡技能选项, 增加触手显示(默认关闭) | Illaoi: rework attack soul/cast skill on soul logic, add R SpellBlock option, add tentacle display (default off)
+- 卡萨丁: 增加R控制抵消 | Kassadin: add R AntiControl
+- 大嘴: 增加R预判参数切换选项(R菜单里面) | KogMaw: add R Prediction parameter switch option (in R menu)
+- 卢锡安: 增加手动W按键, 增加E+AA范围显示选项 | Lucian: add manual W keybind, add E+AA range display option
+- 小火龙: 优化Q补刀逻辑(尝试优先Q尾刀), 优化W多人逻辑 | Smolder: improve Q LastHit logic (tries Q last-hit first), improve W multi-target logic
+- 亚索: 升级为v1.5版本 (部分暂时仍未完成) | Yasuo: upgrade to v1.5 (some parts still incomplete)
+- 泽丽: 修复最后一次更新导致AA补刀缺陷的问题, 优化Q清线逻辑(会对更多目标使用) | Zeri: fixed AA LastHit bug from last update, improve Q LaneClear logic (used on more targets)
+## 活化剂优化 | Activator
+- 活化剂: 支持新物品使用, 更新惩戒伤害, 增加补刀助手功能(在走砍优化里面) | Activator: support new items, update Smite damage, add LastHit Helper (in Orbwalker options)

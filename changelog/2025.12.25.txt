@@ -1,0 +1,21 @@
+# 2025.12.25
+## 通用功能 | General
+- 技能格挡: 完全重写, 现在会工作的更佳好+更快速反应 | SpellBlock: fully rewritten, now works better + faster reactions
+## 英雄优化 | Champions
+- 亚飞: 新增预判选项来切换Q预判数据, 修复萤焰R抛错问题, 修改R预判参数 | Aphelios: add Prediction option to switch Q Prediction data, fixed Infernum R throw error, adjust R Prediction parameters
+- 皇子: 修复Q旗子的一些错误判定问题, 增加连招Q击飞多人选项 | JarvanIV: fixed some Q flag logic issues, add combo Q multi-knockup option
+- 女枪: 修改连招E逻辑(菜单有新的选项, 需要重新设置) | MissFortune: adjust combo E logic (new menu options, reconfigure needed)
+- 塞拉斯: 修复连招失效问题, 增加击杀前是否检查被动可击杀选项 | Sylas: fixed combo not working, add option to check if Passive can kill before killing
+- 瞎子: 修复回旋踢闪现后会乱丢眼的问题 | LeeSin: fixed random ward placement after insec Flash
+- 轮子妈: 增加手动Q水印显示开关 | Sivir: add manual Q Permashow toggle
+- 永恩: 优化连招Q闪击杀判定逻辑, 优化连招Q3堆叠范围判定, 增加连招Q闪击杀选项(仅Q1/Q2), 增加Q3命中多人选项, 优化Q3+R多人衔接 | Yone: improve combo Q Flash kill logic, improve combo Q3 stacking range logic, add combo Q Flash kill option (Q1/Q2 only), add Q3 multi-target hit option, improve Q3+R multi-target chaining
+- EZ: 修改连招W逻辑 | Ezreal: adjust combo W logic
+- 剑姬: 增加连招Q提前破绽选项, 优化部分情况下跟随破绽位置判定 | Fiora: add option to Q Vital early in combo, improve Vital position following in some cases
+- 亚索: 修改Q/Q3预判, 优化Q3命中多人判定, 优化R逻辑 | Yasuo: adjust Q/Q3 Prediction, improve Q3 multi-target logic, improve R logic
+- 德子: 优化捡斧头跟随位置判定 | Draven: improve axe pickup follow position logic
+- 纳亚菲利: 修复释放W后会导致不移动问题 | Naafiri: fixed not moving after casting W
+- 时光: 增加手动E按键(给队友) | Zilean: add manual E keybind (on ally)
+- 阿卡丽: 优化连招R2释放判定 | Akali: improve combo R2 cast logic
+- 阿克尚: 增加手动E追人按键 | Akshan: add manual E chase keybind
+## 活化剂优化 | Activator
+- 活化剂: 同步到最新核心改动+增加新的菜单风格 | Activator: sync to latest core changes + add new menu style

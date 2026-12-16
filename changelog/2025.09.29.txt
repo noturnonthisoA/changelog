@@ -1,0 +1,16 @@
+# 2025.09.29
+## 通用功能 | General
+- 通用功能: 修复Taliyah在场时抛错的问题 | General: fixed when Taliyah in game throw error issue
+- 技能格挡: 修复部分技能不格挡的问题 | SpellBlock: fixed some spells dont block issue
+- 净化: 新增“Thresh Q”单独选项 | Cleanese: add 'Thresh Q' Single Option
+- 自动插眼: 改进守卫施放位置判断 | AutoWard: better ward cast pos judgement
+- 伤害显示: 修复渲染闪烁问题 | DamageRender: fixed render flashing issue
+- 技能格挡: 修复Xerath技能不格挡的问题 | SpellBlock: fixed Xerath Skillshot dont block issue
+- 通用功能: 修复部分英雄的代码错误 | General: Some Champions fixed some code error
+## 英雄优化 | Champions
+- 厄斐琉斯: 优化W切换速度 | Aphelios: improve W switch speed
+- 德莱厄斯: 修复W施放逻辑 | Darius: fixed W cast logic
+- 菲奥娜: 修复抛错问题 | Fiora: fixed error throw issue
+- 泽丽: 优化清线时对召唤物的逻辑（Aphelios炮台与Zyra植物） | Zeri: improve laneclear vs pets logic (Aphelios turret & Zyra flowers)
+- 金克丝: 优化R伤害计算 | Jinx: improve R Damage Calculate
+## 活化剂优化 | Activator

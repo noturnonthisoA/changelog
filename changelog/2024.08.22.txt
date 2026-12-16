@@ -1,0 +1,9 @@
+# 2024.08.22
+## 通用功能 | General
+## 英雄优化 | Champions
+- 女警/EZ/卢锡安: 加大反突进E安全判定距离 | Caitlyn & Ezreal & Lucian: increase AntiGapcloser E safety judgement distance
+- 剑圣: 增加'连招 W 击杀敌人'判定选项 | MasterYi: add 'combo W kill enemy' judgement option
+## 活化剂优化 | Activator
+- 活化剂: 修复抛错问题 | Activator: fixed error throw issue
+- 屏障/治疗: 增加'仅连招使用'选项 | Barrier/Heal: add 'only use in combo' option
+- 自动吃药: 优化饼干的释放判定逻辑 | Auto Potion: improve biscuit cast judgement logic

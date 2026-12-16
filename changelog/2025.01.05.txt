@@ -1,0 +1,11 @@
+# 2025.01.05
+## 通用功能 | General
+## 英雄优化 | Champions
+- 寒冰: 优化Q释放时机 | Ashe: improve Q cast logic
+- 船长: 修复抛错问题 | Gangplank: fixed error throw issue
+- 刀妹: 修复Q对于无敌目标判定失效问题 | Irelia: fixed Q will cast on unkillable target
+- 金克斯: 连招E封路增加血量判定滑条 | Jinx: 'Combo E move to strange path' add HealthPercent Check Value
+- 铁男: 新增支持 | Mordekaiser: add support
+- 萨米拉: 优化从0到秒S的判定释放速度 | Samira: improve Instance S Speed
+- 劫: 优化W释放位置 | Zed: improve W Combo Cast Position
+## 活化剂优化 | Activator

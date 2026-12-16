@@ -1,0 +1,9 @@
+# 2024.03.08
+## 通用功能 | General
+- 通用功能: 走砍2.0优化所有选项 | General: Orbwalker 2.0: improve all options
+- 通用功能: 预判优化一些判定 | General: improve some Prediction judgements
+## 英雄优化 | Champions
+- 卢锡安: 骚扰Q释放会更加频繁 | Lucian: Harass Q casts more often
+- 凯隐: Q+物品使用逻辑失效问题 | Kayn: fixed Q + item usage logic not working
+- 诺狗: 快速E连招逻辑 | Darius: fast E combo logic
+## 活化剂优化 | Activator

@@ -1,0 +1,26 @@
+# 2024.08.09
+## 通用功能 | General
+- 框架: 重写了部分底层的框架逻辑 | Framework: rewritten some underlying framework logic
+- 格挡模块: 修复20多个英雄技能格挡失效问题(如有其他英雄失效请反馈) | SpellBlock: fixed SpellBlock not working for 20+ champion skills (report if other champions fail)
+- 格挡模块: 修复躲避交闪后也会继续格挡的bug | SpellBlock: fixed bug where SpellBlock continues after dodge flash
+- 格挡模块: 修复躲避交闪后也会继续格挡的bug | SpellBlock: fixed bug where SpellBlock continues after dodge flash
+## 英雄优化 | Champions
+- 机器人: 修改Q预判参数 | Blitzcrank: change Q Prediction parameters
+- 诺手: 优化磁吸Q判定逻辑 | Darius: improve magnet Q judgement logic
+- 船长: 现在目标选择的设置与其他英雄为单独分开(无需下次重复调整), 优化EQE连招判定逻辑, 优化多人情况下Q/A桶子爆炸判定逻辑, 优化E预判 | Gangplank: target selection settings are now separate from other champions (no need to re-adjust), improve EQE combo judgement, improve Q/AA barrel explosion judgement with multiple targets, improve E Prediction
+- 亚索: 修改Q预判参数 | Yasuo: change Q Prediction parameters
+- 剑姬: 优化W格挡判定释放时机 | Fiora: improve W SpellBlock cast timing
+- 劫: 优化Q的预判参数, 优化骚扰WEQ的最大伤害的释放位置 | Zed: improve Q Prediction parameters, improve max damage cast position of Harass WEQ
+- 卡牌: 移除清线W的蓝量监控, 增加推塔W选项(自动蓝牌) | TwistedFate: remove mana monitoring from LaneClear W, add turret push W option (auto blue card)
+- 凯南: 增加'手动R闪-仅针对选择目标使用'选项 | Kennen: add 'manual R flash - only for selected target' option
+- 船长: 优化连桶的一些细节判定, 提高EQE二连的释放频率 | Gangplank: improve some barrel chain judgement details, increase EQE double combo cast frequency
+- 诺手: 重写自动磁吸功能, 增加'显示磁吸状态'选项, 增加'自动E打断武器E'选项, 增加多个W的功能以及多个E的功能 | Darius: rewrite auto magnet feature, add 'show magnet status' option, add 'auto E to interrupt weapon E' option, add multiple W and E features
+- 劫: 优化Q的预判参数, 优化骚扰WEQ的最大伤害的释放位置 | Zed: improve Q Prediction parameters, improve max damage cast position of Harass WEQ
+- 卡牌: 移除清线W的蓝量监控, 增加推塔W选项(自动蓝牌) | TwistedFate: remove mana monitoring from LaneClear W, add turret push W option (auto blue card)
+- 凯南: 增加'手动R闪-仅针对选择目标使用'选项 | Kennen: add 'manual R flash - only for selected target' option
+- 船长: 优化连桶的一些细节判定, 提高EQE二连的释放频率 | Gangplank: improve some barrel chain judgement details, increase EQE double combo cast frequency
+- 诺手: 重写自动磁吸功能, 增加'显示磁吸状态'选项, 增加'自动E打断武器E'选项, 增加多个W的功能以及多个E的功能 | Darius: rewrite auto magnet feature, add 'show magnet status' option, add 'auto E to interrupt weapon E' option, add multiple W and E features
+- 亚索: 优化Q3的预判参数 | Yasuo: improve Q3 Prediction parameters
+- 蛇女: 增加 '显示屏蔽普攻状态' 选项 | Cassiopeia: add 'show attack-block status' option
+- 火男: 优化Q的预判参数, 增加'屏蔽普攻'逻辑, 增加 '显示屏蔽普攻状态' 选项 | Brand: improve Q Prediction parameters, add 'block attacks' logic, add 'show attack-block status' option
+## 活化剂优化 | Activator

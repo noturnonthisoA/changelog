@@ -1,0 +1,7 @@
+# 2024.05.17
+## 通用功能 | General
+## 英雄优化 | Champions
+- 萨米拉: 秒S按钮现在会利用BUG来进行秒S(必须得有QWER全技能才能正常使用漏洞, 按住空格自动生效), 增加第三种秒S判定方案来让你更快的打出来R(内置, 无选项) | Samira: instant S button now uses a bug for instant S (all QWER abilities required; hold Space to trigger), add a third instant S method for faster R (built-in, no option)
+- 滑板鞋: 现在连招突进也会判定敌方召唤物 | Kalista: Combo gapcloser now also targets enemy summons
+## 活化剂优化 | Activator
+- 活化剂: 其他设置里面增加'2v2斗魂竞技场一键卡bug' 按钮 | Activator: add '2v2 Arena one-click bug exploit' button in other settings

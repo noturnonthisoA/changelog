@@ -1,0 +1,8 @@
+# 2024.10.26
+## 通用功能 | General
+- 通用功能: 优化惩戒伤害预判计算 | General: just improve Smite Prediction Damage Calculate
+## 英雄优化 | Champions
+- 厄斐琉斯: 修复Calibrum连招Q在目标超出普攻范围时无法施放的问题 | Aphelios: fixed Calibrum Combo Q Wont cast when Target out of AA Range issue
+- 金克丝: 修复Rocket状态下有时不攻击目标的问题 | Jinx: fixed Rocket states sometimes wont be attack target issue
+- 薇恩: 重写Q风筝模式 | Vayne: rewrite Q Kite Mode
+## 活化剂优化 | Activator

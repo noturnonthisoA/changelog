@@ -1,0 +1,8 @@
+# 2023.12.11
+## 通用功能 | General
+- 通用功能: 1211-1 | General: 1211-1
+## 英雄优化 | Champions
+- 诺手: 前期不会放W的问题 | Darius: fixed W not casting early game
+- 尼拉: Q逻辑 | Nilah: Q logic
+- 泽丽: W墙逻辑, E逻辑 | Zeri: W wall logic, E logic
+## 活化剂优化 | Activator

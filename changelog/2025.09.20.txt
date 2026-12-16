@@ -1,0 +1,16 @@
+# 2025.09.20
+## 通用功能 | General
+- 反突进: 修复部分特殊突进施放判断 | AntiGapcloser: fixed for some special dash cast judgement
+- 定身施法: 修复部分特殊控制判断 | Immobile Cast: fixed for some special cc judgement
+- General: 反突进：修复部分特殊技能判定问题 | General: AntiGapcloser: fixed some special skill logic
+- General: 自动CC：修复部分特殊控制判定问题 | General: AutoCC: fixed some special control logic
+- General: 厄斐琉斯：优化特殊连招技能搭配 | General: Aphelios: improved special combo skill combinations
+- General: 金克斯：添加“连招 W 穿甲流专用”选项，优化E技能逻辑 + 增加手动E按键 | General: Jinx: added 'Combo W armor-pen build' option, improved E logic + added manual E key
+- General: 发条：添加“下次连招使用R”按键 | General: Orianna: added 'use R on next combo' key
+- General: 韦鲁斯：优化技能施法逻辑 | General: Varus: improved skill cast logic
+## 英雄优化 | Champions
+- 厄斐琉斯: 优化特殊连招施放逻辑 | Aphelios: improve Special Combo Cast Logic
+- 金克丝: 新增“Combo W Always Cast (if Poke Jinx Mode)”选项，优化E逻辑并新增“Semi E Keybind” | Jinx: add "Combo W Always Cast (if Poke Jinx Mode)" option, improve E Logic + add "Semi E Keybind"
+- 奥莉安娜: 新增“Use R in Next Combo”按键绑定 | Orianna: add "Use R in Next Combo" keybind
+- 韦鲁斯: 优化Varus技能施放逻辑 | Varus: improve Varus Spell Cast logic
+## 活化剂优化 | Activator

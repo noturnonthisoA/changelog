@@ -1,0 +1,9 @@
+# 2024.08.18
+## 通用功能 | General
+- 通用功能: 修复大部分崩溃问题(测试了2个月目前差不多已全部解决, 只解决我脚本可能会导致的问题, 其他脚本导致的崩溃问题与我无关) | General: fixed most crash issues (tested 2 months, nearly all resolved; only resolves issues that may be caused by my script, crashes from other scripts are not my concern)
+- 通用功能: 增加防破解措施(无性能损耗, 只是脚本大小产生变化) | General: add anti-crack measures (no performance cost, only script size changes)
+## 英雄优化 | Champions
+- 卢锡安: 打开 Q菜单的'预判Q'选项后会尝试优化穿兵Q的命中率 | Lucian: enabling 'Prediction Q' in Q menu now attempts to improve hit rate of Q through minions
+## 活化剂优化 | Activator
+- 活化剂: 修复大部分崩溃问题(测试了2个月目前差不多已全部解决, 只解决我脚本可能会导致的问题, 其他脚本导致的崩溃问题与我无关) | Activator: fixed most crash issues (tested 2 months, nearly all resolved; only resolves issues that may be caused by my script, crashes from other scripts are not my concern)
+- 活化剂: 增加防破解措施(无性能损耗, 只是脚本大小产生变化) | Activator: add anti-crack measures (no performance cost, only script size changes)

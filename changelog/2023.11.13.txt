@@ -1,0 +1,14 @@
+# 2023.11.13
+## 通用功能 | General
+- 通用功能: 1113-1 | General: 1113-1
+## 英雄优化 | Champions
+- 永恩: 连招Q叠Q逻辑(仅限高攻速下生效) | Yone: combo Q stack Q logic (high attack speed only)
+- EZ: '集中只对一个目标连招'开关 | Ezreal: 'combo only one target' switch
+- 皇子: 'EQ闪范围'显示开关 | JarvanIV: 'EQ flash range' display switch
+- 卡莎: '隐藏W动画'开关, '快速进化'开关 | Kaisa: 'hide W animation' switch, 'fast evolution' switch
+- 亚索: E'在AA范围检测' 开关无效问题 | Yasuo: fixed E 'check in AA range' switch not working
+- 亚索: EQ闪计算逻辑 | Yasuo: EQ flash calculation logic
+- 霞: E闪计算逻辑 | Xayah: E flash calculation logic
+- 永恩: R逻辑 | Yone: R logic
+- 尼菈: E反突进判定 | Nilah: E AntiGapcloser judgement
+## 活化剂优化 | Activator

@@ -1,0 +1,24 @@
+# 2025.12.18
+## 通用功能 | General
+- 技能格挡: 修复部分技能无法格挡-躲避变动 | SpellBlock: fixed some skills unable to SpellBlock - dodge changes
+## 英雄优化 | Champions
+- 阿卡丽: 重做部分,增加手动ER按键,增加RE连招,优化E/R突进判定 | Akali: partially reworked, add manual ER keybind, add RE combo, improve E/R gapclose logic
+- 亚飞: 修复萤焰RAOE判定,优化R预判,修复绿刀QR抛错,优化绿刀目标切换,优化蓝刀清线A兵消耗 | Aphelios: fixed Infernum R AOE logic, improve R Prediction, fixed green gun QR throw error, improve green gun target switching, improve blue gun LaneClear AA minion harass
+- 剑姬: 修复破绽显示不会跟随设置的角度变化而变化,增加连招R当目标低血量选项,修复QW连招击杀抛错 | Fiora: fixed Vital display not following configured angle, add option to use combo R when target is low health, fixed QW combo kill throw error
+- 皇子: 重写连招+修复EQ,修复Q比E更先 | JarvanIV: rework combo + fixed EQ, fixed Q being cast before E
+- 卡萨丁: 修复反突进+打断技能失效 | Kassadin: fixed AntiGapcloser + InterruptSpell not working
+- 瞎子: 优化回旋踢判定 | LeeSin: improve insec kick logic
+- 卢锡安: 修复E失效,优化最大E判定 | Lucian: fixed E not working, improve max-range E logic
+- 露露: 修复EQ连招失效 | Lulu: fixed EQ combo not working
+- 塞拉斯: 修复琪亚娜/奥恩大招抛错,优化连招技能 | Sylas: fixed Qiyana/Ornn R throw error, improve combo skills
+- 提莫: 优化手动Q按键 | Teemo: improve manual Q keybind
+- VN: v2版本发布,优化智能Q模式判定,优化鼠标Q侧身判定 优化Q危险检测,增加2个手动E按键,修复E闪失效,优化隐身判定,增加RQ躲避 | Vayne: v2 release, improve Smart Q mode logic, improve mouse Q angle logic, improve Q danger detection, add 2 manual E keybinds, fixed E Flash not working, improve stealth detection, add RQ dodge
+- 霞: 修复清线模式下A兵消耗敌人失效 | Xayah: fixed AA minion harass on enemy in LaneClear mode not working
+- 泽丽: 优化Q/RQ/W预判, 增加调整炮车的补刀判定选项, 修复清线模式下无法远距离Q建筑物 | Zeri: improve Q/RQ/W Prediction, add option to adjust cannon LastHit logic, fixed unable to Q structures at long range in LaneClear mode
+- 时光: 新增支持,修复Q特殊状态失效 | Zilean: add support, fixed Q not working in special states
+- 船长: 优化A桶锁定判定 | Gangplank: improve A-barrel lock judgement
+- 萨米拉: 修复连招/击杀E抛错 | Samira: fixed combo/kill E throw error
+- 男刀: 加大Q范围 | Talon: increase Q range
+- 小炮: 增加屏蔽R使用按键,优化R击杀计算 | Tristana: add keybind to block R usage, improve R kill calculation
+## 活化剂优化 | Activator
+- 活化剂: 修复亵渎九头蛇失效,优化风筝助手目标获取,修复炮台落点对友军失效,修复猫咪自动加点失效,中亚增加部分R格挡,优化惩戒判定,增加惩戒伤害显示,修复惩戒左键无法正常选中 | Activator: fixed Profane Hydra not working, improve Kite Helper target acquisition, fixed turret placement on allies not working, fixed Yuumi auto skill leveling, added some R SpellBlock for Zhonya's, improve Smite logic, add Smite damage display, fixed Smite left-click selection

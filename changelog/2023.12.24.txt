@@ -1,0 +1,10 @@
+# 2023.12.24
+## 通用功能 | General
+- 通用功能: 1224-1 | General: 1224-1
+## 英雄优化 | Champions
+- 金克斯: 大招伤害计算不对的问题 | Jinx: fixed incorrect R damage calculation
+- 韦鲁斯: 在中期抛错的问题 | Varus: fixed throw error in mid game
+- 诺手: , 刀妹, 杰斯 增加 '自动E打断技能' 选项 | Darius: , Irelia, Jayce add 'auto E interrupt skills' option
+- 亚索: , 永恩 增加 '自动Q3打断技能' 选项 | Yasuo: , Yone add 'auto Q3 interrupt skills' option
+- 霞: 的E命中判定优化 | Xayah: improve E hit judgement
+## 活化剂优化 | Activator

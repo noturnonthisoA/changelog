@@ -1,0 +1,10 @@
+# 2024.09.23
+## 通用功能 | General
+- 反突进: 修复部分英雄反突进判定出错问题(太远释放也会导致触发反突进逻辑) | AntiGapcloser: fixed AntiGapcloser logic errors for some champions (casting too far still triggered AntiGapcloser logic)
+## 英雄优化 | Champions
+- EZ: 修复'快速预判'以及'精准预判'反了的问题 | Ezreal: fixed 'quick Prediction' and 'precise Prediction' being reversed
+- 妖姬: 修复格挡模块无法正常加载问题 | Leblanc: fixed SpellBlock module failing to load
+- 米利欧: 修复R乱放问题 | Milio: fixed random R casts
+- 豹女: 优化Q预判 | Nidalee: improve Q Prediction
+- 霞: 优化E命中判定 | Xayah: improved E hit logic
+## 活化剂优化 | Activator

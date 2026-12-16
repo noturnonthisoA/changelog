@@ -1,0 +1,8 @@
+# 2024.09.28
+## 通用功能 | General
+- 通用功能: 活化剂 8.8 | General: Activator 8.8
+- 通用功能: 增加终极魔典技能的支持(每次更换技能后, 菜单也会同步显示最新的技能使用逻辑, 需要自行设置) | General: added Ultimate Spellbook skill support (menu updates latest skill logic after each swap, configure manually)
+- 通用功能: 优化即将受到预判伤害计算 | General: improved incoming predicted damage calculation
+- 通用功能: 检测无敌BUFF或者其他状态等也支持终极魔典模式 | General: invincible buff and other status detection now supports Ultimate Spellbook mode
+## 英雄优化 | Champions
+## 活化剂优化 | Activator

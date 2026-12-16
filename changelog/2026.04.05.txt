@@ -1,0 +1,6 @@
+# 2026.04.05
+## 通用功能 | General
+## 英雄优化 | Champions
+- 厄斐琉斯: 技能逻辑优化；优化Q预判；新增"弹药低且非第一把枪时禁用Q"选项 | Aphelios: improve skill logic; improve Q Prediction; add "disable Q when ammo low and not on first gun" option
+- 杰斯: 技能逻辑优化 | Jayce: improve skill logic
+## 活化剂优化 | Activator

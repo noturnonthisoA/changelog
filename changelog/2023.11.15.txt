@@ -1,0 +1,10 @@
+# 2023.11.15
+## 通用功能 | General
+- 通用功能: 1115-1 | General: 1115-1
+## 英雄优化 | Champions
+- 凯隐: & 武器 | Kayn: & Jax
+- 格温: 清线时有时候会无法移动的bug | Gwen: fixed bug where sometimes cannot move during LaneClear
+- 诺手: 清线逻辑 | Darius: LaneClear logic
+- 格温: 清线逻辑 | Gwen: LaneClear logic
+- 赵信: 清线逻辑 | XinZhao: LaneClear logic
+## 活化剂优化 | Activator

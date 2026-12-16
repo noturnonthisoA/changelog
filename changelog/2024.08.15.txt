@@ -1,0 +1,13 @@
+# 2024.08.15
+## 通用功能 | General
+- 通用功能: 同步14.16 版本改动 | General: sync 14.16 changes
+- 框架: 优化部分底层框架逻辑 | Framework: improve some low-level framework logic
+## 英雄优化 | Champions
+- 库: 优化目标被控制的判定逻辑 | KogMaw: improve target-controlled judgement logic
+- 船长: 优化目标选择判定逻辑, 优化打团时目标获取的判定逻辑, 优化R释放逻辑, 修复EQE三连的释放逻辑失效问题 | Gangplank: improve target selection judgement logic, improve target acquisition in teamfights, improve R cast logic, fixed EQE triple combo cast logic not working
+- 琪亚娜: 优化连招技能释放速度 | Qiyana: improve combo skill cast speed
+## 活化剂优化 | Activator
+- 活化剂: 同步14.16 版本改动 | Activator: sync 14.16 changes
+- 框架: 优化部分底层框架逻辑 | Framework: improve some low-level framework logic
+- 净化: 优化释放频率 | Cleanse: improve cast rate
+- 活化剂: 崩溃问题并未处理 目前反馈仍不足以能解决此问题, 只尝试修复了部分崩溃的点 | Activator: crash issue not fixed; feedback still insufficient to solve it, only attempted to fix some crash points

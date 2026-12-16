@@ -1,0 +1,15 @@
+# 2024.10.30
+## 通用功能 | General
+- 通用功能: 优化惩戒预判计算时间 | General: Improve Smite Prediction Calculate Time
+- 通用功能: Barrier新增“追踪附近敌人数量”选项 | General: Barrier Add 'Trace Enemy Nearby Count' option
+- 预判: 优化[AurelionSol W] [Akshan E] [Nunu W] [Yasuo E]预判施放 | Predicion: improve [AurelionSol W] [Akshan E] [Nunu W] [Yasuo E] Prediction Cast
+- 预判: 提高Akshan E摆荡施放命中率 | Predicion: improve for Akshan E swing cast hitrate
+## 英雄优化 | Champions
+- 塞拉斯: 修复窃取Rumble R后抛错的问题 | Sylas: fixed after steal Rumble R will throw error issue
+- 泽拉斯: 修复自动抢人头会取消R的问题 | Xerath: fixed Auto Ks will cancel R issue
+- 泽丽: 修复启用“Control AA”后不攻击炸药桶的问题 | Zeri: fixed after enabled 'Control AA' wont be attack barrel issue
+- 李青: 修复Insec失效的问题 | LeeSin: fixed Insec not work issue
+- 波比: 优化连招E闪现预判距离范围 | Poppy: improve Combo E Flash Prediction Distance Range
+- 塞拉斯: 新增“Aurora”和“KSante”的R使用逻辑，现“Semi R Key”改为“Semi R1 Key”和“Semi R2 Key” | Sylas: add 'Aurora' & 'KSante' R Usage logic, now 'Semi R Key' change to 'Semi R1 Key' and 'Semi R2 Key'
+- 艾瑞莉娅: 改进连招Q逻辑（更流畅） | Irelia: better combo q logic (more smooth)
+## 活化剂优化 | Activator

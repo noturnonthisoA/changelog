@@ -1,0 +1,7 @@
+# 2024.02.13
+## 通用功能 | General
+- 通用功能: 预判修复钩子类英雄抽风问题, 优化泽拉斯等命中率 | General: fixed Prediction acting weird for hook champions, improve Xerath and others' hit rate
+## 英雄优化 | Champions
+- 女枪: 延长Q现在会释放的更加频繁 | MissFortune: extended Q now casts more often
+- 锤石: E好的时候 按连招或者骚扰现在不会直接A人 会等到E完后才A | Thresh: with E ready, pressing combo or Harass no longer auto attacks; waits until E completes before attacking
+## 活化剂优化 | Activator

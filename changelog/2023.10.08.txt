@@ -1,0 +1,12 @@
+# 2023.10.08
+## 通用功能 | General
+- 注意: 泽丽目前只适配于老走砍, 新走砍可能会导致Q或者AA出现问题 | Note: Zeri currently only supports old Orbwalker, new Orbwalker may cause Q or AA issues
+- 修复: 所有英雄在某些情况下抽搐的问题(仅新走砍+逃跑模式下) | Fixed: fixed all champions stuttering in some cases (new Orbwalker + escape mode only)
+- 优化: 在慢速模式下技能释放频率增加 | Improved: increase skill cast frequency in slow mode
+- 优化: 技能预判的一些计算判定 | Improved: some skill Prediction calculation judgement
+- 通用功能: 1007.2 | General: 1007.2
+- 通用功能: 修复加载躲避后抛错问题 | General: fixed error throw after loading dodge
+- 通用功能: 1008.1 | General: 1008.1
+- 通用功能: 修复所有支持的英雄WER不放的问题 | General: fixed all supported champions not casting WER
+## 英雄优化 | Champions
+## 活化剂优化 | Activator

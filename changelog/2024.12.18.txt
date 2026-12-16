@@ -1,0 +1,8 @@
+# 2024.12.18
+## 通用功能 | General
+## 英雄优化 | Champions
+- 厄运小姐: 修改Extend Q逻辑，新增“Switch Target Menu”（用于连招/清线切换目标刷新被动，默认关闭） | MissFortune: change Extend Q logic, add 'Switch Target Menu' (for Combo/LaneClear switch Target refresh passive, default OFF)
+- 奥莉安娜: 修复R闪现失效的问题（连招与Semi），并优化部分逻辑使施放更流畅 | Orianna: fixed R flash not work issue (Combo & Semi), also improve some logic make it cast more smooth
+- 锐雯: 修复普通消耗模式Q1突进失效的问题 | Riven: fixed Normal Harass Mode Q1 dash not work issue
+- 凯特琳: 优化连招E+W逻辑，优化连招AWA流畅度 | Caitlyn: improve Combo E+W Logic, improve Combo AWA smooth
+## 活化剂优化 | Activator

@@ -1,0 +1,9 @@
+# 2024.03.30
+## 通用功能 | General
+- 通用功能: 突进英雄以及其他带有安全检测的, 现在针对躲避3.0只会判定你打开的技能(关闭的技能并不会判定), 没有在躲避打开的情况下不会进行检测 | General: gapcloser champions and others with safety checks now only check skills enabled in Evade 3.0 (disabled skills are ignored); no detection when Evade is off
+## 英雄优化 | Champions
+- 武器: 增加手动Q按键(只针对英雄, 最接近鼠标的那位) | Jax: add manual Q key (champions only, nearest to cursor)
+- 杰斯: 优化反突进R以及打断技能R的切换(防止太远也会切) | Jayce: improve switching between AntiGapcloser R and R interrupt (avoid switching when too far)
+- 赵信: 清野E现在也会检测W的印记 | XinZhao: JungleClear E now also checks W mark
+- 泽丽: 优化连招QE&骚扰QE的释放逻辑, 增加BUGQ按键开关(不会影响你正常的逻辑), 现在禁止普攻的低血量开关可以自行调整血量去判定 | Zeri: improve Combo QE and Harass QE cast logic, add BUG Q key toggle (doesn't affect normal logic), the low-HP no-AA toggle now lets you customize the HP threshold
+## 活化剂优化 | Activator

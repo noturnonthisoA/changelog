@@ -1,0 +1,7 @@
+# 2024.11.01
+## 通用功能 | General
+## 英雄优化 | Champions
+- 辛德拉: 新增 | Syndra: Added
+- 拉克丝: 修复清线E法力限制无法修改的问题 | Lux: fixed LaneClear E ManaLimit cant be change issue
+- 艾瑞莉娅: Q速度更快更流畅 | Irelia: Q Speed more faster & more smooth
+## 活化剂优化 | Activator

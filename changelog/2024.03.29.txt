@@ -1,0 +1,11 @@
+# 2024.03.29
+## 通用功能 | General
+- 通用功能: 现在打开菜单后会自动显示脚本提示文字的位置(方便调整位置) | General: opening the menu now shows the script hint text position (for easy adjustment)
+- 通用功能: 脚本检测助手优化计算逻辑(瞎几把按的玩家也会提示 这个没撤, 但是对于阉割的也能检测出来(需要很长时间)) | General: Script Detection Helper: improve calculation logic (random button mashers are still flagged — that stays — but stripped-down versions can also be detected, though it takes a long time)
+- 通用功能: 所有英雄的AA模块更换为自写模块来进行调用判定逻辑(官方部分接口其他由于未知原因出了bug导致失效), 此BUG导致男枪不会清野等其他问题出现 | General: replace the AA module for all champions with a custom module (some official APIs bugged out for unknown reasons); this bug made Graves not JungleClear etc.
+- 通用功能: 自带目标选择现在不会自动移除目标选择的线圈颜色以及备用按键(方便某些需要其他模式的用户) | General: built-in target selection no longer removes the selection circle color and alternate keys (for users needing other modes)
+## 英雄优化 | Champions
+- EZ: 增加'远距离的时候使用慢速Q预判' 选项(默认关闭, 有需要自行打开) | Ezreal: add 'use slow Q Prediction at long range' option (off by default, enable if needed)
+- 刀妹: 优化多人E模式的判定逻辑以及预判参数 | Irelia: improve multi-target E mode logic and Prediction parameters
+- 瞎子: 调整Q技能参数 | LeeSin: adjust Q parameters
+## 活化剂优化 | Activator

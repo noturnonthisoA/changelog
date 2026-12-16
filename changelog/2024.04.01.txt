@@ -1,0 +1,9 @@
+# 2024.04.01
+## 通用功能 | General
+- 通用功能: 新增德莱文 | General: add Draven
+- 通用功能: 本月重心在于支持更多的英雄 | General: this month's focus is supporting more champions
+- 通用功能: 月重心在于支持更多的英雄 | General: this month's focus is supporting more champions
+## 英雄优化 | Champions
+- 德莱文: 增加'临时屏蔽捡斧头' 按键 | Draven: add 'temporarily disable axe pickup' key
+- 滑板鞋: &老鼠修复E计算符文天赋伤害错误问题 | Kalista: fixed Twitch E rune/mastery damage calculation error
+## 活化剂优化 | Activator

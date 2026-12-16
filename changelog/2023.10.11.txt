@@ -1,0 +1,7 @@
+# 2023.10.11
+## 通用功能 | General
+- 通用功能: 1011.1 | General: 1011.1
+- 通用功能: 支持13.20版本 | General: support 13.20 patch
+- 通用功能: 修复部分随机错误问题 | General: fixed some random error issues
+## 英雄优化 | Champions
+## 活化剂优化 | Activator

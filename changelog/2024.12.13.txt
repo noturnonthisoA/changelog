@@ -1,0 +1,6 @@
+# 2024.12.13
+## 通用功能 | General
+## 英雄优化 | Champions
+- 船长: 深化二连桶释放判定位置, 优化一桶的释放判定逻辑, 优化引爆桶的判定时间 | Gangplank: improve double barrel cast psition, improve first barrel cast position check, improve Q/A explode barrel judgement
+- 维克托: 修复新版维克托打开禁止普攻后会屏蔽QA的问题 | Viktor: fixed when turn on 'Disable AA' it will pause Q attack issue
+## 活化剂优化 | Activator

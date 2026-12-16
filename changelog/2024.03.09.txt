@@ -1,0 +1,10 @@
+# 2024.03.09
+## 通用功能 | General
+- 通用功能: 预判优化一些判定以及命中率 | General: improve some Prediction judgements and hit rate
+## 英雄优化 | Champions
+- 酒桶: E躲避格挡问题等待官方下个版本修复即可, 已反馈 | Gragas: E dodge/SpellBlock issue will be fixed by official next version; reported
+- 派克: 增加'开W后不Q' 开关选项 | Pyke: add 'no Q after W' toggle option
+- 锤石: QE打断技能的判定时间延长(避免重复释放) | Thresh: extended QE interrupt judgement timing (to avoid repeated casts)
+- 老鼠: 增加'E击杀多人'按键(打开后只会根据设定的人数去击杀敌人, AP老鼠或者收坤者老鼠可以使用此开关) | Twitch: add 'E multi-kill' keybind (only kills enemies according to set count; AP Twitch or Collector Twitch can use this toggle)
+- 卢锡安: 增加'E 模式'选项(3种E模式), 增加WE推塔开关 | Lucian: add 'E mode' option (3 E modes), add WE turret push toggle
+## 活化剂优化 | Activator

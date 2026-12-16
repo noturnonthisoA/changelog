@@ -1,0 +1,6 @@
+# 2024.03.26
+## 通用功能 | General
+- 通用功能: 预判增加'在普攻范围内快速释放技能'选项(默认关闭, 有需要自行打开即可) | General: add 'cast skills quickly within attack range' option to Prediction (off by default, enable if needed)
+## 英雄优化 | Champions
+- 女警: 骚扰Q判定小兵碰撞失效问题(骚扰敌人同时清线) | Caitlyn: fixed Harass Q minion collision logic (harass enemy while LaneClear)
+## 活化剂优化 | Activator

@@ -1,0 +1,8 @@
+# 2025.01.22
+## 通用功能 | General
+## 英雄优化 | Champions
+- 卡特: 优化多目标情况下磁吸匕首的判定 | Katarina: improve multi target magnet dragger logic
+- 梅尔: 修复R伤害计算过多问题, W/R增加更多的选项来进行逻辑调整, 加快E释放速度 | Mel: fixed R damage calc wrong issue, W/R Add more option for some logic, improve E cast speed
+- 瑞兹: 优化连招目标锁定逻辑(减少乱打人问题) | Ryze: improve Combo Target Select Logic
+- 泽拉斯: 修复Q蓄力失败问题 | Xerath: fixed Q not charge issue
+## 活化剂优化 | Activator

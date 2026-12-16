@@ -1,0 +1,10 @@
+# 2025.01.12
+## 通用功能 | General
+## 英雄优化 | Champions
+- 皎月: 连招R增加使用白名单 | Diana: Combo R add Use Target List
+- 蜘蛛: 修复抛错问题 | Elise: fixed some error throw issue
+- 金克斯: 优化击杀W血量判定 | Jinx: improve KillSteal W target health check
+- 女枪: 调整AQ释放速度 | MissFortune: improve AQ cast speed
+## 活化剂优化 | Activator
+- 活化剂: 血玫瑰小地图显示现在会显示所有花的位置 | Demon Flowers Position MiniMap Render now will render all flowers
+- 风筝助手: 现在会更加的根据鼠标位置来进行判定拉扯 | KiteHelper: improve Kite Position judgement logic

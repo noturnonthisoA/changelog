@@ -1,0 +1,8 @@
+# 2024.05.21
+## 通用功能 | General
+## 英雄优化 | Champions
+- 武器: 修复抛错问题(0520-1已处理) | Jax: fixed throw error (handled in 0520-1)
+- 滑板鞋: 连招突进现在也会A防御塔来进行突进, 优化突进的判定目标逻辑 | Kalista: Combo gapcloser now also attacks turrets to gapclose, improve gapcloser target logic
+## 活化剂优化 | Activator
+- 活化剂: '斗魂竞技场'菜单 增加 '遁入隐形'的剩余时间显示 | Activator: Arena menu: add 'Vanish' remaining time display
+- 活化剂: '斗魂竞技场' -> '腕豪BOSS' 增加'连招仅附近没有目标才A'选项, 修复部分人按V不A的问题 | Activator: Arena -> Sett Boss: add 'Combo only AA when no nearby targets' option, fixed pressing V not attacking for some users

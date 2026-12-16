@@ -1,0 +1,7 @@
+# 2024.01.30
+## 通用功能 | General
+- 通用功能: 活化剂修复与某些合集冲突的问题 | General: fixed activator conflicting with some collections
+- 通用功能: 真身显示优化 | General: improve true form display
+- 通用功能: 英雄合集无限火力模式自动适配 | General: champion collection now auto-adapts to URF mode
+## 英雄优化 | Champions
+## 活化剂优化 | Activator

@@ -1,0 +1,21 @@
+# 2026.03.05
+## 通用功能 | General
+## 英雄优化 | Champions
+- 安妮: 技能逻辑优化 | Annie: improve skill logic
+- 厄斐琉斯: 技能逻辑优化；优化Q预判；优化白刀Q施法 | Aphelios: improve skill logic; improve Q Prediction; improve Crescendum Q casting
+- 菲奥娜: 技能逻辑优化 | Fiora: improve skill logic
+- 格温: 技能逻辑优化 | Gwen: improve skill logic
+- 凯尔: 技能逻辑优化 | Kayle: improve skill logic
+- 李青: 技能逻辑优化 | LeeSin: improve skill logic
+- 莉莉娅: 技能逻辑优化 | Lillia: improve skill logic
+- 梅尔: 技能逻辑优化 | Mel: improve skill logic
+- 雷恩加尔: 技能逻辑优化 | Rengar: improve skill logic
+- 赛娜: 技能逻辑优化 | Senna: improve skill logic
+- 斯维因: 技能逻辑优化 | Swain: improve skill logic
+- 塞拉斯: 技能逻辑优化 | Sylas: improve skill logic
+- 辛德拉: 技能逻辑优化 | Syndra: improve skill logic
+- 塔莉垭: 技能逻辑优化 | Taliyah: improve skill logic
+- 韦鲁斯: Q/W/E逻辑选项优化；修复手动Q充能不生效问题 | Varus: improve Q/W/E logic options; fixed manual Q charge not working
+- 薇恩: 技能逻辑优化 | Vayne: improve skill logic
+- 基兰: 技能逻辑优化 | Zilean: improve skill logic
+## 活化剂优化 | Activator

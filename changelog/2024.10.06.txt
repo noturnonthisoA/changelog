@@ -1,0 +1,10 @@
+# 2024.10.06
+## 通用功能 | General
+## 英雄优化 | Champions
+- 寒冰: 增加仅AA后使用W选项(连招&骚扰, 默认关闭) | Ashe: added option to use W only after AA (Combo & Harass, off by default)
+- 武器: 增加直接W开关(连招&骚扰, 默认关闭) | Jax: added direct W switch (Combo & Harass, off by default)
+- 金克斯: 优化炮形态切机枪形态速度, 加快炮切机枪的平A速度(比之前更快更流畅) | Jinx: improved cannon-to-minigun switch speed, faster AAs after switching (faster and smoother)
+- 老鼠: 击杀E增加计算收集者伤害选项 | Twitch: added Collector damage calculation option to E-on-kill
+## 活化剂优化 | Activator
+- 活化剂: 增加风筝助手(测试版本, 有问题反馈) | Activator: added kite assistant (test version, report issues)
+- 活化剂: 修复终极魔典部分技能抛错问题 | Activator: fixed throw errors for some skills in Ultimate Spellbook

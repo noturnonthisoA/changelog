@@ -1,0 +1,6 @@
+# 2025.01.10
+## 通用功能 | General
+- 预判: 优化部分技能的判定释放 + 部分技能对于近身/复活甲释放过早问题 | Prediction: improve some spell prediction cast + fixed some spell not work good for Zhonya & Revive issue
+## 英雄优化 | Champions
+## 活化剂优化 | Activator
+- 活化剂: 增加血花瓣位置显示 | Add Demon Flowers Position Render

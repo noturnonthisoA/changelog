@@ -1,0 +1,22 @@
+# 2026.02.03
+## 通用功能 | General
+- 技能阻挡: 模块优化 | SpellBlock: improve SpellBlock module
+## 英雄优化 | Champions
+- 厄斐琉斯: 技能逻辑优化；优化Q预判；修复特殊情况下Q不施放的问题；优化蓝刀Q预判 | Aphelios: improve skill logic; improve Q Prediction; fixed Q not casting in special cases; improve Infernum Q Prediction
+- 德莱文: 优化接斧头移动位置判断 | Draven: improve axe catch movement position judgement
+- 伊泽瑞尔: 技能逻辑优化；修复自动 R CC不生效问题；优化反突进E判断 | Ezreal: improve skill logic; fixed Auto R CC not working; improve AntiGapcloser E logic
+- 菲奥娜: 技能逻辑优化 | Fiora: improve skill logic
+- 赫卡里姆: 技能逻辑优化 | Hecarim: improve skill logic
+- 艾瑞莉娅: 技能逻辑优化 | Irelia: improve skill logic
+- 杰斯: 技能逻辑优化 | Jayce: improve skill logic
+- 凯隐: 技能逻辑优化 | Kayn: improve skill logic
+- 李青: 技能逻辑优化 | LeeSin: improve skill logic
+- 梅尔: 技能逻辑优化；修复最大距离施放抖动问题 | Mel: improve skill logic; fixed max-range cast jitter
+- 锐雯: 技能逻辑优化 | Riven: improve skill logic
+- 瑞兹: 技能逻辑优化 | Ryze: improve skill logic
+- 赛娜: 技能逻辑优化 | Senna: improve skill logic
+- 韦鲁斯: 技能逻辑优化 | Varus: improve skill logic
+- 薇恩: 技能逻辑优化 | Vayne: improve skill logic
+- 永恩: 技能逻辑优化 | Yone: improve skill logic
+- 泽丽: 技能逻辑优化 | Zeri: improve skill logic
+## 活化剂优化 | Activator

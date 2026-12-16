@@ -1,0 +1,6 @@
+# 2026.03.29
+## 通用功能 | General
+## 英雄优化 | Champions
+- 艾瑞莉娅: E技能预判优化 | Irelia: improve E Prediction
+- 亚索: E技能评分系统重构 | Yasuo: rework E skill scoring
+## 活化剂优化 | Activator

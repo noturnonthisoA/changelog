@@ -1,0 +1,15 @@
+# 2023.12.06
+## 通用功能 | General
+- 通用功能: 1206-1 | General: 1206-1
+- 通用功能: 这段时间甲流以及支原体横行, 希望各位注意身体, 别中招了, 身体健康好吧 | General: flu and mycoplasma are prevalent lately, please take care and stay healthy
+- 通用功能: 反突进翻译漏掉一些的问题 | General: fixed missing translations in AntiGapcloser
+- 通用功能: 优化 | General: improve
+## 英雄优化 | Champions
+- 小炮: 加载错误问题 | Tristana: loading error issue
+- 塞拉斯: 加载错误问题 | Sylas: loading error issue
+- 老鼠: 自动Q失效问题 | Twitch: fixed auto Q not working
+- 永恩: 手动R按键对单一目标失效问题 | Yone: fixed manual R key not working on single target
+- EZ: &男枪&金克斯&卡莎&尼菈&萨米拉&塞娜&霞 自动CC逻辑 | Ezreal: &Graves&Jinx&Kai'Sa&Nilah&Samira&Senna&Xayah auto CC logic
+- 瞎子: 增加'连招 Q2 仅在结束时候放' 开关 | LeeSin: add 'combo Q2 only cast at end' switch
+- 尼菈: E反控制逻辑 | Nilah: E AntiControl logic
+## 活化剂优化 | Activator

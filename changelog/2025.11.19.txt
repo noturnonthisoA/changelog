@@ -1,0 +1,27 @@
+# 2025.11.19
+## 通用功能 | General
+- 通用功能: 同步更新到25.23游戏版本 | General: sync update to game version 25.23
+- 技能格挡: 增加一些延迟来对应部分技能(避免格挡失效) | SpellBlock: add some delays for certain skills (to avoid SpellBlock failure)
+## 英雄优化 | Champions
+- 酸辣粉: 优化Q/E预判 | Seraphine: improve Q/E Prediction
+- 亚飞: 加大红刀Q范围判定, 优化R预判+伤害计算 | Aphelios: increase red gun Q range logic, improve R Prediction + damage calculation
+- 琪亚娜: 增加下次连招强制E先手选项, 优化Q预判+连招释放逻辑, 优化WQ释放速度 | Qiyana: add option to force E first in next combo, improve Q Prediction + combo cast logic, improve WQ cast speed
+- 蛇女: 增加使用E击杀跑车/超级兵补刀 | Cassiopeia: add using E to kill cannon minion/super minion for LastHit
+- 金克斯: 增加W/R白名单列表选项, 增加R多人血量检测 | Jinx: add W/R whitelist option, add R multi-target health check
+- 滑板鞋: 增加使用E击杀跑车/超级兵选项, 增加E击杀状态显示 | Kalista: add option to use E to kill cannon/super minion, add E kill status display
+- 鳄鱼: 优化闪现后W晕人释放逻辑 | Renekton: improve W stun cast logic after Flash
+- 亚索: 限制Q释放频率避免过高 | Yasuo: limit Q cast frequency to avoid excessive use
+- EZ: 优化Q补刀血量计算逻辑 | Ezreal: improve Q LastHit health calculation
+- 烬: 增加W/R白名单列表选项 | Jhin: add W/R whitelist option
+- 小火龙: 优化Q逻辑+Q伤害计算, 增加延长Q击杀逻辑, 增加W多人逻辑 | Smolder: improve Q logic + Q damage calculation, add extended Q kill logic, add W multi-target logic
+- 卡牌: 优化W释放逻辑(提前检查护盾), 增加连招AD卡牌逻辑 | TwistedFate: improve W cast logic (check shield in advance), add combo AD Twisted Fate logic
+- 亚恒: 优化W/E一些释放逻辑, 优化部分连招逻辑 | Zaahen: improve some W/E cast logic, improve some combo logic
+- 牛头: 优化Q范围判定 | Alistar: improve Q range logic
+- 石头人: 优化E预判 | Malphite: improve E Prediction
+- 铁男: 新增W技能格挡逻辑 (菜单自行设置) | Mordekaiser: add W SpellBlock logic (configure in menu)
+- 狮子狗: 优化QWE施法逻辑，新增Q/E菜单选项 | Rengar: improve QWE cast logic, add Q/E menu options
+- 辛德拉: 优化 W 释放速度 | Syndra: improve W cast speed
+- 赵信: 修复水印菜单丢失问题 | XinZhao: fixed missing Permashow menu
+- 劫: 优化连招/骚扰逻辑，重做一部分交换逻辑 + 优化R伤害计算 | Zed: improve combo/Harass logic, rework part of weapon swap logic + improve R damage calculation
+## 活化剂优化 | Activator
+- 活化剂: 优化自动闪现远离判定逻辑, 暂时移除屏蔽普攻逻辑(直至BOT核心修复) | Activator: improve auto Flash away logic, temporarily removed block basic attack logic (until BOT core is fixed)

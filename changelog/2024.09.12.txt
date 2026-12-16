@@ -1,0 +1,13 @@
+# 2024.09.12
+## 通用功能 | General
+- 通用功能: 同步到14.18版本改动 | General: sync changes from patch 14.18
+## 英雄优化 | Champions
+- 米利欧/莫甘娜/露露: 新增支持 | Milio & Morgana & Lulu: add support
+- 机器人: Q菜单增加两个预判设置选项 | Blitzcrank: add two Prediction setting options to Q menu
+- 剑姬: 增加'连招四破闪现'按键 | Fiora: add 'combo four-vital Flash' key
+- 杰斯: 增加'打断R/反突进R'选项, 现在打断以及反突进不会与连招技能冲突(先完成打断或者反突进, 再进行连招) | Jayce: add 'interrupt R / AntiGapcloser R' option, interrupt and AntiGapcloser no longer conflict with combo skills (finish interrupt or AntiGapcloser first, then combo)
+- 天使/千珏/光辉/娜美/发条/奶妈/锤石: 优化保护判定逻辑 | Kayle & Kindred & Lux & Nami & Orianna & Soraka & Thresh: improve protection judgement logic
+- 赛娜: 调整W预判判定逻辑 | Senna: adjust W Prediction judgement logic
+- 霞: 优化E拉矛的预判判定逻辑 | Xayah: improve E spear pull Prediction judgement logic
+## 活化剂优化 | Activator
+- 中亚/物品/屏障/治疗: 现在预判技能伤害只计算大概率会吃的技能, 处于远距离时不计算此技能血量 | Zhonya/Item/Barrier/Heal: Prediction skill damage now only counts skills likely to be hit; at long range does not count that skill's damage

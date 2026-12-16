@@ -1,0 +1,12 @@
+# 2024.10.16
+## 通用功能 | General
+## 英雄优化 | Champions
+- 吴亦凡: 修复绿红刀双Q连招搭配不正常的问题 | Aphelios: fixed green/red gun double Q combo not working
+- 卡密尔: 增加"当敌人低血量时不磁吸"以及"当附近敌人过多时不磁吸"选项 | Camille: added 'no magnetize at low enemy HP' and 'no magnetize with too many nearby enemies' options
+- EZ: 自动保持被动层数增加新的选项来支持适配所有情况来进行续被动, 增加续被动蓝量控制选项 | Ezreal: added new option to auto-maintain passive stacks for all cases, added mana control option for passive maintenance
+- 金克丝: 调整击杀W的非攻击判定范围(比原来的会更远) | Jinx: adjusted W-on-kill non-attack range (longer than before)
+- 卡莎: 修复刚好能进化技能时按B或者按E无法自动进化的bug | Kaisa: fixed unable to auto-evolve via B or E exactly when skill can evolve
+- 滑板鞋: 优化FPS性能 | Kalista: improved FPS performance
+- 发条: 优化Q的预判判定逻辑+W的预判判定范围 | Orianna: improved Q Prediction logic + W Prediction range
+- 泽丽: 移除大乱斗/斗魂模式下会显示穿墙点的问题(不支持这2个模式) | Zeri: removed wall-pass points shown in ARAM/Arena mode (unsupported modes)
+## 活化剂优化 | Activator

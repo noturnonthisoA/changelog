@@ -1,0 +1,12 @@
+# 2024.12.25
+## 通用功能 | General
+- 核心: 优化所有英雄的技能骚扰时释放判定(减少与补刀之间冲突&增加流畅度), 调整直线技能对突进技能释放的判定, 调整部分技能压起身的延迟时间 | Core: improve all champion SpellHarass logic (more smooth now), change Line Spell to Dash Target Prediction, improve Immobile Spell cast judge
+## 英雄优化 | Champions
+- 寒冰: 优化W释放命中判定+优化Q的释放衔接速度 | Ashe: improve W hitchange and Q cast more faster in some case
+- 青钢影: 增加连招E2开关 | Camille: add 'Combo E2' option
+- 诺手: 优化所有Q释放的血量检测判定(能R优先R避免浪费) | Darius: improve Q logic (trace r damage first)
+- 蒙多: 修复连招W1血量检测失效问题 | DrMundo: fixed Combo W1 Health Trace not work issue
+- 卡莎: 优化FPS性能 | Kaisa: fixed FPS drop issue
+- 发条: 优化连招/骚扰W 释放判定逻辑 | Orianna: improve Combo/Harass W Cast logic
+- 永恩: 调整Q3预判 | Yone: change Q3 Predcition
+## 活化剂优化 | Activator

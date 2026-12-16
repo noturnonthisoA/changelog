@@ -1,0 +1,25 @@
+# 2025.12.15
+## 通用功能 | General
+- 伤害显示: 修复4K屏幕下错位问题 | DamageRender: fixed misalignment on 4K screens
+- 目标选择: 支持走砍最新的改动 | TargetSelector: support latest Orbwalker changes
+- 技能骚扰: 修复塔下判定开关失效问题 | Spell Harass: fixed under-turret check toggle not working
+- 伤害显示: 修复部分情况下有概率会导致抛错问题 | DamageRender: fixed random throw error in some cases
+## 英雄优化 | Champions
+- 阿卡丽: 重做被动/W/E逻辑, 增加手动ER按键, 增加RE连招 | Akali: rework Passive/W/E logic, add manual ER keybind, add RE combo
+- 亚飞: 优化R预判 + 修复绿刀QR抛错问题 | Aphelios: improve R Prediction + fixed green gun QR throw error
+- 剑姬: 修复QW连招击杀抛错问题 | Fiora: fixed QW combo kill throw error
+- 船长: 优化A桶锁定判定 | Gangplank: improve A-barrel lock judgement
+- 卢锡安: 优化最大E释放判定 | Lucian: improve max-range E cast logic
+- 萨米拉: 修复连招/击杀E 抛错问题 | Samira: fixed combo/kill E throw error
+- 塞拉斯: 重做R逻辑, 现在已经完整支持所有英雄R技能, 优化连招技能释放速度 | Sylas: rework R logic, now fully supports all champion R skills, improve combo skill cast speed
+- 男刀: 加大Q范围显示 | Talon: increase Q range display
+- 小炮: 增加屏蔽R使用按键, 优化R击杀伤害计算 | Tristana: add keybind to block R usage, improve R kill damage calculation
+- VN: v2版本发布(完全重做) | Vayne: v2 release (full rework)
+- 火男: 优化E小兵判定逻辑 | Brand: improve E minion logic
+- EZ: 优化骚扰W释放逻辑 | Ezreal: improve Harass W cast logic
+- 瞎子: 修改明星连招部分选项, 增加仅清线时使用骚扰Q选项 | LeeSin: adjust some Star combo options, add option to use Harass Q only during LaneClear
+- 瑞兹: 重做 连招/骚扰 逻辑 | Ryze: rework combo/Harass logic
+- 锤石: 优化Q逻辑 | Thresh: improve Q logic
+- 云阿娜: 修复抛错问题 | Yunara: fixed error throw issue
+## 活化剂优化 | Activator
+- 活化剂: 优化惩戒释放判定, 增加惩戒伤害显示(默认关) | Activator: improve Smite cast logic, add Smite damage display (default off)

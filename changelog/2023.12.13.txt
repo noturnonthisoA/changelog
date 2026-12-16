@@ -1,0 +1,15 @@
+# 2023.12.13
+## 通用功能 | General
+- 通用功能: 1213-1 | General: 1213-1
+- 通用功能: 所有英雄现在都增加了按键设置(关于各种模式, 有需要自己调整跟走砍按键相同) | General: all champions now have key settings (for various modes, adjust as needed; same as Orbwalker keys)
+- 通用功能: 某些走砍的bug导致不放技能或者延迟放的问题 | General: fixed some Orbwalker bugs causing skills not cast or delayed
+- 通用功能: 1213-2 | General: 1213-2
+- 通用功能: 总体性能提升 | General: improve overall performance
+- 通用功能: 1213-2 | General: 1213-2
+- 通用功能: 总体性能提升 | General: improve overall performance
+## 英雄优化 | Champions
+- 萨米拉: 连招速度加快 | Samira: increase combo speed
+- 卢锡安: 延迟Q预判 | Lucian: delay Q Prediction
+- 萨米拉: 连招速度加快 | Samira: increase combo speed
+- 卢锡安: 延迟Q预判 | Lucian: delay Q Prediction
+## 活化剂优化 | Activator
