@@ -1,0 +1,8 @@
+# 2026.12.18
+## 通用功能 | General
+- 预判: 优化Master预判判定 | Prediction: improve MasterPrediction Judgement
+- 走砍: 优化走砍流畅度 | Orbwalker: improve Orbwalker Smooth
+## 英雄优化 | Champions
+## 活化剂优化 | Activator
+- 回城监控: 新增 | RecallTracker: New Added
+- 净化: 修复小炮R会使用净化 | Cleanese: fixed Tristana R will cleanese issue
