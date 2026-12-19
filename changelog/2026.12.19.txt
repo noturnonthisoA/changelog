@@ -1,0 +1,5 @@
+# 2026.12.19
+## 通用功能 | General
+## 英雄优化 | Champions
+## 活化剂优化 | Activator
+- 海克斯数据: 更新到12.19日 | HexData: Update to 12.19
