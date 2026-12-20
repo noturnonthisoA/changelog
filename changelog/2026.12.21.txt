@@ -1,0 +1,12 @@
+# 2026.12.21
+## 通用功能 | General
+- 预判: 优化Master预判判定 | Prediction: improve MasterPrediction Judgement
+## 英雄优化 | Champions
+- 卡密尔: 提升E释放速度, 调整E预判释放位置 | Camille: improve E Cast Speed, adjust E cast pos
+- 卡牌: 增加AD模式, 黄牌下附近有敌人的情况下禁止AA非英雄目标 | TwistedFate: Add ADMode Option, After Pick GoldCard Disable AA Other Object
+- 霞: 优化E判定 | Xayah: improve E Adjust
+- EZ: 优化补刀Q逻辑 | Ezreal: improve Q Lasthit Logic
+## 活化剂优化 | Activator
+- 回程提示: 修复敌人死亡后复活会提示 | RecallTips: fixed After Enemy Reborn will show tips issue
+- 救赎: 增加释放对象选项设置 | Redemption: Add Use Target Option
+- 米凯尔的坩埚: 防御物品里新增使用逻辑(回血), 净化DEBUFF还是在净化菜单设置 | Mikaels Blessing: Add in Defensive Menu (for Heal), for Cleanese still in Cleanese MENU
