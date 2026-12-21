@@ -1,0 +1,6 @@
+# 2026.12.22
+## 通用功能 | General
+- 预判: 优化Master预判判定 | Prediction: improve MasterPrediction Judgement
+- 蓄力技能: 修复范围判定失效导致无法释放问题 | ChargeSpell: fixed Range Judgement error make wont cast issue
+## 英雄优化 | Champions
+## 活化剂优化 | Activator
