@@ -4,4 +4,5 @@
 - 蓄力技能: 修复范围判定失效导致无法释放问题 | ChargeSpell: fixed Range Judgement error make wont cast issue
 - 走砍: 现在为单独插件, 不再合并到AIO里面选择 | Orbwalker: now it's single Plugin, no merge into AIO Plugin
 ## 英雄优化 | Champions
+- 卡米尔: 磁吸W增加躲避时不磁吸选项 | Camille: Add Disable W Merge if Evading Option
 ## 活化剂优化 | Activator

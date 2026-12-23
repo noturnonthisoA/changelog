@@ -1,0 +1,6 @@
+# 2026.12.23
+## 通用功能 | General
+- 预判: 优化Master预判判定 | Prediction: improve MasterPrediction Judgement
+## 英雄优化 | Champions
+- 派克: 优化E闪时间判定, 增加手动磁吸按键, 增加E跟闪逻辑 | Pyke: improve Combo EFlash Cast Time, Add Semi E Magent Key, Add E Follow Flash Option
+## 活化剂优化 | Activator
