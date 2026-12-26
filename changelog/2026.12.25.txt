@@ -1,0 +1,5 @@
+# 2026.12.25
+## 通用功能 | General
+- 技能释放: 修复技能库冲突导致无法正常释放技能的问题 | SpellCast: fixed SpellCore throw error make wont cast spell issue
+## 英雄优化 | Champions
+## 活化剂优化 | Activator

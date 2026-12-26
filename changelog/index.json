@@ -1,12 +1,34 @@
 {
-  "generatedAt": "2026-12-23T21:27:21+08:00",
-  "count": 353,
+  "generatedAt": "2026-12-26T12:21:43+08:00",
+  "count": 355,
   "versions": [
+    {
+      "id": "2026.12.26",
+      "file": "2026.12.26.txt",
+      "date": "2026.12.26",
+      "latest": true,
+      "mode": "rift",
+      "badge": null,
+      "version": null,
+      "summary": null,
+      "count": 5
+    },
+    {
+      "id": "2026.12.25",
+      "file": "2026.12.25.txt",
+      "date": "2026.12.25",
+      "latest": false,
+      "mode": "rift",
+      "badge": null,
+      "version": null,
+      "summary": null,
+      "count": 1
+    },
     {
       "id": "2026.12.23",
       "file": "2026.12.23.txt",
       "date": "2026.12.23",
-      "latest": true,
+      "latest": false,
       "mode": "rift",
       "badge": null,
       "version": null,

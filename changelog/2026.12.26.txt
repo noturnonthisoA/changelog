@@ -1,0 +1,9 @@
+# 2026.12.26
+## 通用功能 | General
+## 英雄优化 | Champions
+- 金克丝: 优化R伤害计算, 重构清线Q逻辑, 重构连招QAQ逻辑, 重构E释放位置 | Jinx: improve R Damage Calculate, Rework LaneClear Q Logic, Rework Combo QAQ Logic, Rework E Cast Position
+- VN: 重构连招钉墙目标判定(E菜单有选项可以直接设置优先级) | Vayne: Rework Combo E Wall Target Logic (in E Menu have an option to select)
+- 诺手: 优化E逻辑, 修复部分E选项无效, 优化Q磁吸目标判定 | Darius: impove E Logic, fixed Some E Option not work, improve Q Magent Target Judgement
+- 维克托: 增加残血自动Q逻辑, 优化E逻辑, 增加自动E逻辑 | Viktor: Add Auto Q Shield When Lethal Option, improve E Logic, Add Auto E CC Logic
+- 亚索: 重构连招E智能模式 (基于新逻辑, 会E的更频繁) | Yasuo: Rework Combo E Smart Mode (basic on New Logic, will E More Offen)
+## 活化剂优化 | Activator
