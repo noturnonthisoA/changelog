@@ -1,0 +1,7 @@
+# 2026.12.30
+## 通用功能 | General
+## 英雄优化 | Champions
+- VN: 增加快速E选项 | Vayne: Add Fast E Option
+- 卡牌: 修复抛错问题 | TwistedFate: fixed Error throw issue
+- 狮子狗: 增加清野WE红怒使用选项 | Rengar: Add Jungle W/E Max Engine Usage Option
+## 活化剂优化 | Activator

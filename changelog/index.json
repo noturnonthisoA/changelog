@@ -1,12 +1,23 @@
 {
-  "generatedAt": "2026-12-26T12:21:43+08:00",
-  "count": 355,
+  "generatedAt": "2026-12-30T04:53:18+08:00",
+  "count": 356,
   "versions": [
+    {
+      "id": "2026.12.30",
+      "file": "2026.12.30.txt",
+      "date": "2026.12.30",
+      "latest": true,
+      "mode": "rift",
+      "badge": null,
+      "version": null,
+      "summary": null,
+      "count": 3
+    },
     {
       "id": "2026.12.26",
       "file": "2026.12.26.txt",
       "date": "2026.12.26",
-      "latest": true,
+      "latest": false,
       "mode": "rift",
       "badge": null,
       "version": null,
