@@ -4,4 +4,5 @@
 - VN: 增加快速E选项 | Vayne: Add Fast E Option
 - 卡牌: 修复抛错问题 | TwistedFate: fixed Error throw issue
 - 狮子狗: 增加清野WE红怒使用选项 | Rengar: Add Jungle W/E Max Engine Usage Option
+- 阿卡丽: 增加R1Q释放逻辑, 增加反向EQ按键 | Akali: Add R1Q Cast Logic, Add Reverse EQ Key
 ## 活化剂优化 | Activator
