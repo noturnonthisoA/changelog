@@ -1,0 +1,9 @@
+# 2026.12.31
+## 通用功能 | General
+## 英雄优化 | Champions
+- 阿卡丽: 增加E闪按键 | Akali: Add E Flash Key
+- 男枪: 移除连招EQ选项, 只保留AQE逻辑 | Graves: Remove Combo AEQ Logic, only Keep AQE Logic
+- 辛德拉: 重构完毕 | Syndra: Rework Finish
+- 韦鲁斯: 增加没学W的时候仅AA后使用E选项 | Varus: Add Use E Only After Attack if W Level = 0 Option
+- 轮子妈: 增大Q技能判定 | Sivir: Change Q Hit Judgement
+## 活化剂优化 | Activator
